@@ -1,0 +1,29 @@
+{
+  "source": "https://huggingface.co/datasets/Morrison1025/MOT17",
+  "checked_at": "2026-10-06T09:40:37.686902+00:00",
+  "id": "6a5ec9669a11ad103b47580e",
+  "sha": "18fea9c0394dafc611032c5d419ff50b2b28af3f",
+  "siblings_count": 16660,
+  "tags": [
+    "task_categories:object-detection",
+    "language:en",
+    "license:other",
+    "size_categories:10K<n<100K",
+    "format:imagefolder",
+    "modality:image",
+    "modality:video",
+    "library:datasets",
+    "library:mlcroissant",
+    "arxiv:2010.07548",
+    "region:us",
+    "computer-vision",
+    "video",
+    "multi-object-tracking",
+    "pedestrian-tracking",
+    "object-detection",
+    "motchallenge",
+    "mot17",
+    "tracking",
+    "datasets"
+  ]
+}

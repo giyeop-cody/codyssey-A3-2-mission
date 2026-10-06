@@ -40,3 +40,7 @@ MISSION_STRICT=1 pytest -q
 - 앱의 불필요한 grayscale helper를 제거했다.
 - scipy 의존성을 `requirements.txt`에 추가했다.
 - 테스트·컴파일·strict 게이트를 다시 실행한다.
+
+## 외부 출처 접근 확인
+
+2026-10-06에 Hugging Face MOT17 API에 접근해 저장소 메타데이터와 revision을 확인했다. 결과는 `reports/mot17-source-check.json`에 저장했다. 이는 출처 접근성 확인이지 원본 2GB+ 이미지 전체 다운로드·실측 완료를 의미하지 않는다.

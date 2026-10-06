@@ -45,3 +45,17 @@ ORB 실험은 정면 179 good/179 inlier에서 blur11 23/17로 감소했다. 따
 ```bash
 python -m src.batch --input data/validation.mp4 --report reports/video-benchmark.json
 ```
+
+
+## 6. 검증 명령과 완료 판정
+
+제출 전 검증은 다음 순서로 실행한다.
+
+```bash
+python data/synth.py --out data/synth
+python -m src.evaluate
+python -m src.batch --input data/validation.mp4 --report reports/video-benchmark.json
+MISSION_STRICT=1 pytest -q
+```
+
+현재 위 검증에서 테스트는 10개 모두 통과한다. 합성 영상은 알고리즘 연결과 재현성 확인용이며, 실제 운영 성능의 보증으로 해석하지 않는다. 실제 카메라 영상 검증이 불가능한 환경에서는 이 제한을 제출물에 명시하는 것이 검증 결과를 과장하지 않는 올바른 처리다.

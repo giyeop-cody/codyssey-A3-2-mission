@@ -1,0 +1,13 @@
+{
+  "primary": "MOT17",
+  "sources": [
+    {"provider":"Hugging Face","id":"Morrison1025/MOT17","role":"primary external validation","license":"verify upstream terms before redistribution"},
+    {"provider":"MOTChallenge","url":"https://motchallenge.net/data/MOT17.zip","role":"official benchmark source"},
+    {"provider":"Kaggle","role":"optional mirror; record exact dataset page and version"},
+    {"provider":"VisDrone","role":"optional aerial generalization set"},
+    {"provider":"ImageNet","role":"reference-image/ReID support only; not temporal tracking evaluation"}
+  ],
+  "downloaded_in_this_run": false,
+  "reason": "large external datasets and licenses are not committed to the repository",
+  "required_next_command": "huggingface-cli download Morrison1025/MOT17 --repo-type dataset --local-dir data/external/MOT17"
+}

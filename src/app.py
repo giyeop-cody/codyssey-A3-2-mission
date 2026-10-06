@@ -13,7 +13,7 @@ def run(path, output=None, reference=None):
    x1,y1,x2,y2=t.bbox; cv2.rectangle(frame,(int(x1),int(y1)),(int(x2),int(y2)),(0,255,0),2); cv2.putText(frame,f'ID {t.id}',(int(x1),int(y1)-5),0,.6,(0,255,0),2);
    for a,b in zip(t.recent,t.recent[1:]): cv2.line(frame,(int(a[1]),int(a[2])),(int(b[1]),int(b[2])),(255,0,0),2)
   if output and writer is None: writer=cv2.VideoWriter(output,cv2.VideoWriter_fourcc(*'mp4v'),25,(frame.shape[1],frame.shape[0]))
-  if ref is not None and framesafe_gray(frame) is not None:
+  if ref is not None:
    from .reid import orb_match
    r=orb_match(ref,cv2.cvtColor(frame,cv2.COLOR_BGR2GRAY)); cv2.putText(frame,'TARGET FOUND' if r['found'] else 'TARGET --',(10,55),0,.8,(0,255,255),2)
   cv2.putText(frame,f'FPS: {fps:.1f}',(10,30),0,.7,(0,255,0),2)
@@ -24,6 +24,5 @@ def run(path, output=None, reference=None):
   if k==ord('p'):
    while cv2.waitKey(0)&255!=ord('p'): pass
  cap.release(); writer and writer.release(); cv2.destroyAllWindows()
-def framesafe_gray(frame): return frame
 if __name__=='__main__':
  p=argparse.ArgumentParser(); p.add_argument('--input',default='0'); p.add_argument('--output'); p.add_argument('--reference'); a=p.parse_args(); run(a.input,a.output,a.reference)

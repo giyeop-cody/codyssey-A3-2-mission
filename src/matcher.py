@@ -27,3 +27,13 @@ def iou_match(old,new,min_iou=.1):
   if score<min_iou or i in [x for x,_ in out] or j in [y for _,y in out]:continue
   out.append((i,j))
  return out
+
+def hungarian_manual(old,new,max_dist=50):
+    """Exact assignment for small educational batches without scipy."""
+    import itertools
+    if not old or not new:return []
+    D=distance_matrix(old,new); best=None
+    for cols in itertools.permutations(range(len(new)), min(len(old),len(new))):
+        n=min(len(old),len(new)); cost=sum(D[i,cols[i]] for i in range(n))
+        if best is None or cost<best[0]: best=(cost,cols)
+    return [(i,int(j)) for i,j in enumerate(best[1]) if D[i,j]<=max_dist]

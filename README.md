@@ -60,6 +60,12 @@ python -m src.batch --input data/validation.mp4 --report reports/video-benchmark
 
 150프레임 검증 영상에서 배경 차분·검출·Tracker 전체 파이프라인을 실행했으며, 측정값은 `reports/video-benchmark.json`에 기록한다. 이번 실행은 2.565 ms/frame이었다. 이 수치는 해당 샌드박스와 합성 영상 기준이며, 실서비스 FPS 보장은 별도 환경 측정이 필요하다.
 
+## 과제 범위
+
+이 레포는 A3-2의 **단일 영상·단일 CCTV 사람 검출과 추적 과제**를 구현한다. 임베딩·Re-ID와 지하철 다중 CCTV 구조는 학습 확장 문서와 소규모 실험 범위로만 다룬다. 수천 명 규모 검색, 다중 역사 운영, FPGA Re-ID 이식, 실명·교통카드 연계는 이 과제의 제출 범위가 아니다.
+
+상세: [`docs/a3-2-embedding-track-extension.md`](docs/a3-2-embedding-track-extension.md), [`docs/subway-project-scope.md`](docs/subway-project-scope.md)
+
 ## 외부 데이터 검증 상태
 
 외부 데이터 원본은 용량과 라이선스 문제로 저장소에 포함하지 않는다. `reports/dataset-manifest.json`에 출처와 재현 명령을 기록하고, 다운로드 후 `scripts/convert_mot.py`로 MOT annotation을 표준화한다. 현재 저장소 검증은 합성 데이터와 독립적인 150프레임 MP4 파이프라인까지 완료되었고, MOT17은 다운로드 후 동일한 평가기에 연결하는 어댑터와 변환기까지 준비되어 있다.

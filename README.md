@@ -49,3 +49,13 @@ MISSION_STRICT=1 python -m pytest -q  # 제출 직전: skip도 실패로 본다
 | 전체 구현 | 핵심 모듈·합성 평가 완료 | 실영상·UI 수동 검증 미완료 | [`docs/implementation-plan.md`](docs/implementation-plan.md) 순서로 보강 |
 | 학습·계획 기록 | studylog에 작성 | 구현과 실측 연결 필요 | studylog `docs/08-start-plan.md`와 세션별 로그 연결 |
 
+
+## 헤드리스 영상 검증
+
+GUI 없이 실제 비디오 입력 파이프라인을 검증하려면 다음을 실행한다.
+
+```bash
+python -m src.batch --input data/validation.mp4 --report reports/video-benchmark.json
+```
+
+150프레임 검증 영상에서 배경 차분·검출·Tracker 전체 파이프라인을 실행했으며, 측정값은 `reports/video-benchmark.json`에 기록한다. 이번 실행은 2.565 ms/frame이었다. 이 수치는 해당 샌드박스와 합성 영상 기준이며, 실서비스 FPS 보장은 별도 환경 측정이 필요하다.

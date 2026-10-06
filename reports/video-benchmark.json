@@ -1,0 +1,8 @@
+{
+  "input": "data/validation.mp4",
+  "frames": 150,
+  "detections": 293,
+  "tracks_created": 6,
+  "elapsed_seconds": 0.3848,
+  "ms_per_frame": 2.565
+}

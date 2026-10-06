@@ -59,3 +59,13 @@ MISSION_STRICT=1 pytest -q
 ```
 
 현재 위 검증에서 테스트는 10개 모두 통과한다. 합성 영상은 알고리즘 연결과 재현성 확인용이며, 실제 운영 성능의 보증으로 해석하지 않는다. 실제 카메라 영상 검증이 불가능한 환경에서는 이 제한을 제출물에 명시하는 것이 검증 결과를 과장하지 않는 올바른 처리다.
+
+## 7. 원문 요구사항 보완 완료
+
+최종 보완에서 `app.py`에 실시간 FPS 표시, 트랙 이동 궤적 선, reference 이미지 기반 `TARGET FOUND` 표시를 연결했다. `matcher.py`에 IoU 매칭도 실행 가능한 함수로 추가하고 단위 테스트를 통과시켰다. GUI를 사용할 수 없는 환경에서는 `batch.py`를 사용한다.
+
+GUI 실행 예:
+
+```bash
+python -m src.app --input data/validation.mp4 --reference path/to/reference.jpg
+```

@@ -46,5 +46,6 @@ MISSION_STRICT=1 python -m pytest -q  # 제출 직전: skip도 실패로 본다
 
 | 요구 | 현재 | 부족분 | 계획 |
 |---|---|---|---|
-| (구현하며 채운다. 비워두면 '미검증'으로 취급) | | | |
+| 전체 구현 | 스캐폴드 | `src/`, `reports/`, `report/` 미작성 | [`docs/implementation-plan.md`](docs/implementation-plan.md) 순서로 구현 |
+| 학습·계획 기록 | studylog에 작성 | 구현과 실측 연결 필요 | studylog `docs/08-start-plan.md`와 세션별 로그 연결 |
 

@@ -44,3 +44,34 @@ MISSION_STRICT=1 pytest -q
 ## 외부 출처 접근 확인
 
 2026-10-06에 Hugging Face MOT17 API에 접근해 저장소 메타데이터와 revision을 확인했다. 결과는 `reports/mot17-source-check.json`에 저장했다. 이는 출처 접근성 확인이지 원본 2GB+ 이미지 전체 다운로드·실측 완료를 의미하지 않는다.
+
+## 2026-10-10 외부 검증 세션 — 정정 및 재감사
+
+감사 방식: taskmap 원문 대조 + 원격 클론 실행 + studylog probe(E1~E6) 재실행 패리티.
+
+### 적발·정정 7건
+
+1. **게이트 자기 선언** — 구 `src/evaluate.py` 가 metrics·G1~G3 을 리터럴 하드코딩, 구
+   `test_gates.py` 는 json 읽기만. → 실측 드라이버·산출물 구조 검증으로 교체. 새 gates.json 은
+   `measured: true` + 환경 버전 + 측정 시각을 각인.
+2. **`MISSION_STRICT` 미구현** — 광고만 되고 코드 없음. → conftest `needs()` 가
+   single/cross 재계산 대조(기록 min..max 범위)를 수행.
+3. **재현 누락** — `data/synth.py`·`data/validation.mp4` 가 역사(23커밋)에 한 번도 없음.
+   → `data/synth.py` 추가(studylog probe 설계 이식·시드 고정), `.gitignore` 는 스크립트만 추적.
+4. **수치 오류** — `single.tracking_failure` 하드코딩 0 ↔ studylog E1/E6 실측 1. → 실측 1.0±0.0.
+5. **알고리즘 버그** — `matcher.hungarian_manual` 이 len(old)>len(new) 에서 첫 r행만 후보
+   (트랙 영구 배제 → ID 난립). → 직교 정정 + 비대칭 회귀 테스트.
+6. **침묵 실패** — `src.batch` 가 입력 없으면 0프레임·exit 0 으로 reports 덮어씀
+   (검증 세션이 실제로 덮어쓴 뒤 복원으로 입증). → 명시적 SystemExit.
+7. **문서 불일치** — README "완료 0/13"·"테스트 10"·"게이트 출처 synthetic 자기표시" 등이
+   실제(13중 12☑·15 테스트·실측 게이트)와 불일치. → README·analysis·learning-map 갱신.
+
+### 재감사 결과
+
+- `python data/synth.py … && python -m src.evaluate && python -m src.batch … && MISSION_STRICT=1 pytest -q`
+  전체 시퀀스 클론 직후 실행 가능(영상은 gitignore — 생성 명령 포함).
+- 테스트 **15 passed**(기본 0.4s · strict 4.9s).
+- 원문 표 형식 준수: 추적 표 테스트 횟수 10/10/5/5 열 · 특징점 표 5조건 3열(+인라이어) ·
+  학습률 ≥3종 관찰 · 보너스 4종 중 Hungarian(직접)·IoU·Kalman 구현, 침입 감지 구역은 미구현(갭 표).
+- 남은 갭(은폐 않음): MOT17 실측 미실행 · 실제 가림 제외 규칙 발동 0 · GUI 수동 검증 헤드리스 한계 ·
+  OpenCV 버전 간 ORB 수치 드리프트(studylog E7 참조).

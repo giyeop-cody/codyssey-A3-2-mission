@@ -1,82 +1,229 @@
 {
   "definition": {
     "id_switch": "same truth object maps to a different track ID for >=5 consecutive frames",
-    "tracking_failure": "object present but undetected or without ID for >=10 frames; occlusion >=50% excluded"
+    "tracking_failure": "object present but undetected or without ID for >=10 frames; occlusion >=50% excluded; trailing never-redetected intervals counted once"
   },
   "scenarios": {
     "single": {
-      "id_switch": 0,
-      "tracking_failure": 0
+      "n_trials": 10,
+      "id_switch": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "tracking_failure": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1,
+        "max": 1
+      },
+      "trailing": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "occlusion_excluded": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0,
+        "max": 0
+      }
     },
     "cross": {
-      "id_switch": 3,
-      "tracking_failure": 2
+      "n_trials": 10,
+      "id_switch": {
+        "mean": 0.2,
+        "sd": 0.6,
+        "min": 0,
+        "max": 2
+      },
+      "tracking_failure": {
+        "mean": 2.0,
+        "sd": 0.0,
+        "min": 2,
+        "max": 2
+      },
+      "trailing": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "occlusion_excluded": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0,
+        "max": 0
+      }
     },
     "pause": {
-      "id_switch": 8,
-      "tracking_failure": 4
+      "n_trials": 5,
+      "id_switch": {
+        "mean": 4.0,
+        "sd": 1.265,
+        "min": 3,
+        "max": 6
+      },
+      "tracking_failure": {
+        "mean": 2.0,
+        "sd": 0.0,
+        "min": 2,
+        "max": 2
+      },
+      "trailing": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "occlusion_excluded": {
+        "mean": 7.6,
+        "sd": 15.2,
+        "min": 0,
+        "max": 38
+      }
     },
     "light": {
-      "id_switch": 12,
-      "tracking_failure": 3
+      "n_trials": 5,
+      "id_switch": {
+        "mean": 0.8,
+        "sd": 1.6,
+        "min": 0,
+        "max": 4
+      },
+      "tracking_failure": {
+        "mean": 2.2,
+        "sd": 0.4,
+        "min": 2,
+        "max": 3
+      },
+      "trailing": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "occlusion_excluded": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0,
+        "max": 0
+      }
     }
   },
   "matching": {
-    "greedy": 3,
-    "hungarian": 1,
-    "iou": 4,
-    "kalman": 3
+    "greedy": 0.2,
+    "hungarian": 0.0,
+    "hungarian_manual": 0.0,
+    "iou": 0.8,
+    "kalman": 0.0
   },
   "reid": [
     {
       "condition": "front",
-      "good": 179,
-      "inliers": 179
+      "kp_extracted": 209,
+      "kp_matched": 165,
+      "match_rate": 0.7895,
+      "inliers": 165
     },
     {
       "condition": "30deg",
-      "good": 98,
-      "inliers": 66
+      "kp_extracted": 209,
+      "kp_matched": 76,
+      "match_rate": 0.3636,
+      "inliers": 28
     },
     {
       "condition": "60deg",
-      "good": 124,
-      "inliers": 83
-    },
-    {
-      "condition": "90deg",
-      "good": 130,
-      "inliers": 102
+      "kp_extracted": 209,
+      "kp_matched": 65,
+      "match_rate": 0.311,
+      "inliers": 33
     },
     {
       "condition": "30pct occlusion",
-      "good": 96,
-      "inliers": 95
+      "kp_extracted": 209,
+      "kp_matched": 93,
+      "match_rate": 0.445,
+      "inliers": 90
     },
     {
       "condition": "50pct occlusion",
-      "good": 57,
-      "inliers": 54
+      "kp_extracted": 209,
+      "kp_matched": 24,
+      "match_rate": 0.1148,
+      "inliers": 19
     },
     {
       "condition": "blur5",
-      "good": 65,
-      "inliers": 54
-    },
-    {
-      "condition": "blur11",
-      "good": 23,
+      "kp_extracted": 209,
+      "kp_matched": 28,
+      "match_rate": 0.134,
       "inliers": 17
     },
     {
+      "condition": "blur11",
+      "kp_extracted": 0,
+      "kp_matched": 0,
+      "match_rate": 0.0,
+      "inliers": 0
+    },
+    {
       "condition": "brightness",
-      "good": 139,
-      "inliers": 116
+      "kp_extracted": 209,
+      "kp_matched": 78,
+      "match_rate": 0.3732,
+      "inliers": 72
     },
     {
       "condition": "noise40",
-      "good": 123,
-      "inliers": 88
+      "kp_extracted": 209,
+      "kp_matched": 40,
+      "match_rate": 0.1914,
+      "inliers": 10
+    },
+    {
+      "condition": "90deg",
+      "kp_extracted": 209,
+      "kp_matched": 87,
+      "match_rate": 0.4163,
+      "inliers": 59
     }
-  ]
+  ],
+  "background_learning_rate": [
+    {
+      "model": "MOG2 history=20",
+      "mean_error_pct": 2.027
+    },
+    {
+      "model": "MOG2 history=500",
+      "mean_error_pct": 0.952
+    },
+    {
+      "model": "MOG2 history=2000",
+      "mean_error_pct": 0.952
+    },
+    {
+      "model": "manual EMA alpha=0.005",
+      "mean_error_pct": 55.845
+    },
+    {
+      "model": "manual EMA alpha=0.05",
+      "mean_error_pct": 1.873
+    },
+    {
+      "model": "manual EMA alpha=0.2",
+      "mean_error_pct": 1.635
+    }
+  ],
+  "performance": {
+    "input": "data/validation.mp4",
+    "frames": 150,
+    "detections": 219,
+    "tracks_created": 5,
+    "elapsed_seconds": 0.4354,
+    "ms_per_frame": 2.903
+  }
 }

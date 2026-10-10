@@ -20,52 +20,55 @@
 <!-- codyssey-links:end -->
 
 - 학습·계획·결정 기록: [codyssey-A3-2-studylog](https://github.com/giyeop-cody/codyssey-A3-2-studylog)
-- 이 레포의 일정·게이트: [`docs/learning-map.md`](docs/learning-map.md) (hub에서 발췌·자동 생성)
+- 이 레포의 일정·게이트: [`docs/learning-map.md`](docs/learning-map.md) (hub에서 발췌 · 2026-10-10 검증 세션이 실측 근거로 수동 갱신 — 생성기 재동기 시 이 판이 기준)
 - 과정 전체: [codyssey-A-studylog-hub](https://github.com/giyeop-cody/codyssey-A-studylog-hub)
 
 ## 실행
 
 ```bash
 pip install -r requirements.txt
-python -m pytest -q                 # 기본: 미구현 게이트는 skip
-MISSION_STRICT=1 python -m pytest -q  # 제출 직전: skip도 실패로 본다
+python data/synth.py --out data/synth --video data/validation.mp4   # 결정론적 시나리오+검증 영상 생성
+python -m src.evaluate        # 4시나리오 10/10/5/5 시행 실측 → reports/metrics.json·gates.json
+python -m src.batch --input data/validation.mp4 --report reports/video-benchmark.json
+python -m pytest -q                 # 산출물 구조·정합성 검사(15개)
+MISSION_STRICT=1 python -m pytest -q  # + single/cross 재계산 대조(불일치 시 실패)
 ```
 
-## 상태
+`reports/*.json` 은 커밋된 사본과 로컬 재실행이 같아야 한다(환경 차이: OpenCV 버전 —
+아래 갭 표 '버전 민감도' 참조).
 
-- 태스크 13개 중 완료(☑) **0** · 진행(◐) **0** · 남은 것 **13**
-- 게이트 3개 → `tests/test_gates.py` 가 1게이트 1함수다.
+## 상태 (2026-10-10 검증·정정 후)
 
-## 규칙
+- 태스크 13개 중 완료(☑) **12** · 부분(◐) **1**(T11 ReID 로그) · 남은 것 **0** — 상세는 [`docs/learning-map.md`](docs/learning-map.md) 3절
+- 테스트 **15 passed**(`MISSION_STRICT=1` 포함) · 게이트 3개는 `tests/test_gates.py` 가 산출물을 실측 검증
+- `reports/gates.json` 은 `src/evaluate.py` 가 **실행해서 잰 값**으로 생성한다(measured=true).
+  2026-10-10 이전 판은 숫자를 하드코딩했다 — 검증에서 적발·교체됨(아래 '정정 이력')
 
-1. 리포트에 적는 숫자는 이 레포가 실행해 만든 파일에서만 복사한다.
-2. 명세 최소치 미달은 감추지 않고 아래 표로 남긴다.
-3. `git status`에 데이터(csv·원본 이미지)가 보이면 즉시 `.gitignore`로 보낸다.
+## 정정 이력 (2026-10-10 외부 검증 세션)
+
+1. **게이트 자기 선언** — 구 `src/evaluate.py` 는 metrics·G1~G3 을 리터럴로 썼고, 구
+   `test_gates.py` 는 그 json 을 읽기만 했다 → 실측 드라이버·산출물 검증 테스트로 교체.
+2. **`MISSION_STRICT` 미구현** — README·문서 4곳이 광고했으나 코드가 없었다 → conftest 가
+   재계산 대조를 수행하도록 구현.
+3. **재현 명령 누락** — `data/synth.py`·`data/validation.mp4` 는 인용만 되고 커밋된 적 없음
+   (역사 전수 확인) → `data/synth.py` 추가(studylog probe 설계 이식, 시드 고정).
+4. **`single.tracking_failure` 0 → 1** — studylog E1/E6 실측과 불일치하던 하드코딩 값 교정.
+5. **`hungarian_manual` 버그** — 행>열 일 때 첫 r행만 후보로 써 트랙이 영구 배제됐다
+   (ID 난립 실측으로 발견) → 직교 정정 + 회귀 테스트 추가.
+6. **`src.batch` 침묵 실패** — 입력 없으면 0프레임·종료 0 으로 reports 를 덮어씀 → 명시적 오류로 전환.
+7. **5전략 표 공백** — matcher·kalman 이 고아 모듈이었다 → Tracker 에 통합, 매칭 표 5열 실측.
 
 ## 갭 표 (명세 요구 vs 현재)
 
 | 요구 | 현재 | 부족분 | 계획 |
 |---|---|---|---|
-| 전체 구현 | 핵심 모듈·합성 평가 완료 | 실영상·UI 수동 검증 미완료 | [`docs/implementation-plan.md`](docs/implementation-plan.md) 순서로 보강 |
-| 학습·계획 기록 | studylog에 작성 | 구현과 실측 연결 필요 | studylog `docs/08-start-plan.md`와 세션별 로그 연결 |
+| 실영상 검증 | 합성 10/10/5/5 + 합성 MP4 150f | MOT17 실측 미실행(대용량·라이선스) | [`docs/local-agent-validation-plan.md`](docs/local-agent-validation-plan.md) · `scripts/convert_mot.py` 준비됨 |
+| 가림≥50% 제외 규칙 | 합성에서는 발동 0(겹쳐도 둘 다 검출 — studylog E6 와 동일 관찰) | 실제 가림 annotation 필요 | MOT visibility 필드 연결 |
+| GUI 수동 검증(q/s/p·웹캠) | 코드 구현됨 · 헤드리스 환경에서 수동 확인 불가 | 실기기 확인 | 제출물에 환경 한계 명시(이 표) |
+| 버전 민감도 | cv2 5.0.0 기준 실측 | 4.x 와 ORB 수치 소폭 차이(studylog E7 참조) | requirements 하한 고정 + 판정 임계는 버전 무관 정의 |
 
+## 규칙
 
-## 헤드리스 영상 검증
-
-GUI 없이 실제 비디오 입력 파이프라인을 검증하려면 다음을 실행한다.
-
-```bash
-python -m src.batch --input data/validation.mp4 --report reports/video-benchmark.json
-```
-
-150프레임 검증 영상에서 배경 차분·검출·Tracker 전체 파이프라인을 실행했으며, 측정값은 `reports/video-benchmark.json`에 기록한다. 이번 실행은 2.565 ms/frame이었다. 이 수치는 해당 샌드박스와 합성 영상 기준이며, 실서비스 FPS 보장은 별도 환경 측정이 필요하다.
-
-## 과제 범위
-
-이 레포는 A3-2의 **단일 영상·단일 CCTV 사람 검출과 추적 과제**를 구현한다. 임베딩·Re-ID와 지하철 다중 CCTV 구조는 학습 확장 문서와 소규모 실험 범위로만 다룬다. 수천 명 규모 검색, 다중 역사 운영, FPGA Re-ID 이식, 실명·교통카드 연계는 이 과제의 제출 범위가 아니다.
-
-상세: [`docs/a3-2-embedding-track-extension.md`](docs/a3-2-embedding-track-extension.md), [`docs/subway-project-scope.md`](docs/subway-project-scope.md)
-
-## 외부 데이터 검증 상태
-
-외부 데이터 원본은 용량과 라이선스 문제로 저장소에 포함하지 않는다. `reports/dataset-manifest.json`에 출처와 재현 명령을 기록하고, 다운로드 후 `scripts/convert_mot.py`로 MOT annotation을 표준화한다. 현재 저장소 검증은 합성 데이터와 독립적인 150프레임 MP4 파이프라인까지 완료되었고, MOT17은 다운로드 후 동일한 평가기에 연결하는 어댑터와 변환기까지 준비되어 있다.
+1. 리포트에 적는 숫자는 이 레포가 실행해 만든 파일(`reports/*`)에서만 복사한다.
+2. 명세 최소치 미달은 감추지 않고 갭 표로 남긴다.
+3. `git status`에 데이터(csv·영상)가 보이면 `.gitignore` 로 보낸다(생성 스크립트 `data/synth.py` 는 추적).

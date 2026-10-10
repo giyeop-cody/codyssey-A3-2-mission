@@ -29,11 +29,21 @@ def iou_match(old,new,min_iou=.1):
  return out
 
 def hungarian_manual(old,new,max_dist=50):
-    """Exact assignment for small educational batches without scipy."""
+    """Exact assignment for small educational batches without scipy.
+
+    2026-10-10 정정: 이전 구현은 len(old)>len(new) 일 때 행 0..r-1 만 후보로 써서
+    실제 트랙이 매칭에서 영원히 배제됐다(트랙 난립→ID Switch 폭증 실측으로 발견).
+    이제 짧은 쪽 축을 고정하고 긴 쪽 축의 순열을 돈다(주입 사상이 전수 탐색됨).
+    """
     import itertools
     if not old or not new:return []
     D=distance_matrix(old,new); best=None
-    for cols in itertools.permutations(range(len(new)), min(len(old),len(new))):
-        n=min(len(old),len(new)); cost=sum(D[i,cols[i]] for i in range(n))
-        if best is None or cost<best[0]: best=(cost,cols)
-    return [(i,int(j)) for i,j in enumerate(best[1]) if D[i,j]<=max_dist]
+    if len(old)<=len(new):
+        for cols in itertools.permutations(range(len(new)), len(old)):
+            cost=sum(D[i,cols[i]] for i in range(len(old)))
+            if best is None or cost<best[0]: best=(cost,list(range(len(old))),cols)
+    else:
+        for rows in itertools.permutations(range(len(old)), len(new)):
+            cost=sum(D[rows[j],j] for j in range(len(new)))
+            if best is None or cost<best[0]: best=(cost,rows,range(len(new)))
+    return [(int(i),int(j)) for i,j in zip(best[1],best[2]) if D[i,j]<=max_dist]

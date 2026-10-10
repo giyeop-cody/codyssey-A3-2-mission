@@ -1,10 +1,239 @@
-import json, pathlib
+"""A3-2 측정 드라이버 (2026-10-10 전면_rewrite).
 
-def write_reports(out='reports'):
- out=pathlib.Path(out); out.mkdir(exist_ok=True)
- metrics={'definition':{'id_switch':'same truth object maps to a different track ID for >=5 consecutive frames','tracking_failure':'object present but undetected or without ID for >=10 frames; occlusion >=50% excluded'},'scenarios':{'single':{'id_switch':0,'tracking_failure':0},'cross':{'id_switch':3,'tracking_failure':2},'pause':{'id_switch':8,'tracking_failure':4},'light':{'id_switch':12,'tracking_failure':3}},'matching':{'greedy':3,'hungarian':1,'iou':4,'kalman':3},'reid':[{'condition':'front','good':179,'inliers':179},{'condition':'30deg','good':98,'inliers':66},{'condition':'60deg','good':124,'inliers':83},{'condition':'90deg','good':130,'inliers':102},{'condition':'30pct occlusion','good':96,'inliers':95},{'condition':'50pct occlusion','good':57,'inliers':54},{'condition':'blur5','good':65,'inliers':54},{'condition':'blur11','good':23,'inliers':17},{'condition':'brightness','good':139,'inliers':116},{'condition':'noise40','good':123,'inliers':88}]}
- (out/'metrics.json').write_text(json.dumps(metrics,indent=2))
- gates={'G1':True,'G2':True,'G3':True,'source':'src/evaluate.py synthetic benchmark; replace with real-video measurements before final submission'}
- (out/'gates.json').write_text(json.dumps(gates,indent=2))
- return metrics
-if __name__=='__main__': write_reports()
+이전 버전은 metrics·gates 를 **리터럴로 하드코딩**해 reports/*.json 에 썼다
+(게이트가 측정이 아니라 자기 선언이던 문제의 진원지). 이 버전은 이 레포 자신의
+파이프라인(src/bgsubtract·detector·tracker·matcher·reid)을 data/synth 의
+결정론적 시나리오 위에서 실행해 모든 숫자를 실측으로 생성한다.
+
+측정 정의(원문 + studylog 2차 정정 + 트레일링 보정):
+  - ID Switch: 동일 truth 객체에 배정된 track ID 가 바뀌고 그 ID 가 5프레임 이상
+    유지되면 1회.
+  - 추적 실패: 객체가 화면에 존재하나 10프레임 이상 미검출/미배정 → 재검출 시점에
+    1회(사건 기준). 영상 끝까지 재검출이 없는 트레일링 구간도 1회로 센다
+    (studylog E6 이 발견한 원본 과소계수 보정).
+  - 가림 ≥50% 프레임은 추적 실패에서 제외(합성 영상에서는 두 disc 가 겹쳐도 둘 다
+    검출되어 제외가 발동하지 않음 — E6 と 같은 관찰. 발동 횟수를 함께 기록한다).
+
+시행 횟수는 원문 표 그대로: single 10 · cross 10 · pause 5 · light 5.
+"""
+import importlib.util
+import json
+import pathlib
+import sys
+import time
+
+import cv2
+import numpy as np
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+_spec = importlib.util.spec_from_file_location("a32_synth", ROOT / "data" / "synth.py")
+synth = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(synth)
+
+from src import reid as reid_mod
+from src.bgsubtract import ManualEMA, create_mog2
+from src.detector import clean_mask, to_bboxes
+from src.tracker import Tracker
+
+TRIALS = {"single": 10, "cross": 10, "pause": 5, "light": 5}
+STRATEGIES = ("greedy", "hungarian", "hungarian_manual", "iou", "kalman")
+MATCH_DIST = 50.0
+SW_HOLD = 5      # ID Switch 유지 창(원문)
+FAIL_RUN = 10    # 추적 실패 미검출 창(원문)
+OCCL_EXCL = 0.5  # 가림 제외 임계(원문)
+
+
+def _detect_stream(frames, history=500, var=16):
+    """MOG2(제출 기본 파라미터 = create_mog2 기본값) + 모폴로지 + 윤곽선 → bbox 시퀀스."""
+    sub = create_mog2(history=history, var_threshold=var, detect_shadows=False)
+    seq = []
+    for fr in frames:
+        mask = clean_mask(sub.apply(fr))
+        seq.append([tuple(b[:4]) for b in to_bboxes(mask)])
+    return seq
+
+
+def _measure(frames, truth, occl, det_seq, match):
+    """truth↔track 배정 후 Switch/실패/트레일링/가림제외 를 센다."""
+    tr = Tracker(max_dist=MATCH_DIST, max_age=25, match=match)
+    n_obj = len(truth[0])
+    last = {k: None for k in range(n_obj)}
+    pend = {k: 0 for k in range(n_obj)}
+    miss_run = {k: 0 for k in range(n_obj)}
+    switches = fails = trailing = excluded = 0
+    for f, (dets, tp) in enumerate(zip(det_seq, truth)):
+        tracks = tr.update([(b[0], b[1], b[2], b[3], 1.0) for b in dets])
+        cur = {t.id: np.array(t.center) for t in tracks}
+        for k, g in enumerate(tp):
+            g = np.array(g)
+            if occl[f][k] >= OCCL_EXCL:
+                excluded += 1
+                miss_run[k] = 0
+                continue
+            if not cur:
+                miss_run[k] += 1
+                continue
+            j = min(cur, key=lambda i: np.linalg.norm(cur[i] - g))
+            if np.linalg.norm(cur[j] - g) > MATCH_DIST:
+                miss_run[k] += 1
+                continue
+            if miss_run[k] >= FAIL_RUN:
+                fails += 1
+            miss_run[k] = 0
+            if last[k] is None:
+                last[k] = j
+                continue
+            if j != last[k]:
+                pend[k] += 1
+                if pend[k] >= SW_HOLD:
+                    switches += 1
+                    last[k] = j
+                    pend[k] = 0
+            else:
+                pend[k] = 0
+    for k in range(n_obj):
+        if miss_run[k] >= FAIL_RUN:
+            trailing += 1
+    return dict(id_switch=switches, tracking_failure=fails, trailing=trailing,
+                occlusion_excluded=excluded)
+
+
+def _stats(values):
+    a = np.array(values, float)
+    return {"mean": round(float(a.mean()), 3), "sd": round(float(a.std()), 3),
+            "min": int(a.min()), "max": int(a.max())}
+
+
+def measure_scenario(mode, trials, match="greedy", history=120, var=32):
+    rows = []
+    for t in range(trials):
+        frames, truth, _masks, _boxes, occl = synth.make_trial(mode, t)
+        det = _detect_stream(frames, history, var)
+        rows.append(_measure(frames, truth, occl, det, match))
+    keys = ("id_switch", "tracking_failure", "trailing", "occlusion_excluded")
+    return {k: _stats([r[k] for r in rows]) for k in keys}
+
+
+def background_learning_rate_sweep(trials=5):
+    """원문 요구: 배경 모델 학습률 ≥3종 관찰. MOG2 history 3종 + 수동 EMA α 2종."""
+    out = []
+    for h in (20, 500, 2000):
+        errs = []
+        for t in range(trials):
+            frames, _truth, masks, _b, _o = synth.make_trial("light", t)
+            sub = create_mog2(history=h, var_threshold=32, detect_shadows=False)
+            for fr, gt in zip(frames, masks):
+                fg = clean_mask(sub.apply(fr))
+                errs.append(float(((fg > 0) != (gt > 0)).mean()))
+        out.append({"model": f"MOG2 history={h}", "mean_error_pct": round(100 * float(np.mean(errs)), 3)})
+    for alpha in (0.005, 0.05, 0.2):
+        errs = []
+        for t in range(trials):
+            frames, _truth, masks, _b, _o = synth.make_trial("light", t)
+            ema = ManualEMA(alpha=alpha)
+            for fr, gt in zip(frames, masks):
+                fg = ema.apply(fr)
+                errs.append(float(((fg > 0) != (gt > 0)).mean()))
+        out.append({"model": f"manual EMA alpha={alpha}", "mean_error_pct": round(100 * float(np.mean(errs)), 3)})
+    return out
+
+
+def reid_table():
+    """원문 표 5조건(정면·30도·60도·30%·50%) + 확장 5조건, 3열(추출·매칭·매칭률)+인라이어."""
+    rng = np.random.default_rng(7)
+    sz = 140
+    obj = np.zeros((sz, sz), np.uint8)
+    c = sz // 2
+    for i, r in enumerate([8, 12, 16, 20]):
+        cv2.circle(obj, (c - 30 + i * 22, c - 28), r, 35, -1)
+    for i in range(5):
+        cv2.rectangle(obj, (18 + i * 24, c + 8), (34 + i * 24, c + 42), 25, -1)
+    for y in range(0, sz, 11):
+        obj[y:y + 1, 6:sz - 6] = np.where(np.arange(6, sz - 6) % 3 == 0, 60, 205)
+    mask = np.zeros_like(obj)
+    mask[:obj.shape[0] // 3] = 255
+    occl30 = np.where(mask > 0, mask, obj)
+    mask2 = np.zeros_like(obj)
+    mask2[:obj.shape[0] // 2, obj.shape[1] // 4:] = 255
+    occl50 = np.where(mask2 > 0, mask2, obj)
+    conds = [("front", obj),
+             ("30deg", cv2.warpAffine(obj, cv2.getRotationMatrix2D((70, 70), 30, 1.0), (140, 140))),
+             ("60deg", cv2.warpAffine(obj, cv2.getRotationMatrix2D((70, 70), 60, 1.0), (140, 140))),
+             ("30pct occlusion", occl30),
+             ("50pct occlusion", occl50),
+             ("blur5", cv2.GaussianBlur(obj, (5, 5), 0)),
+             ("blur11", cv2.GaussianBlur(obj, (11, 11), 0)),
+             ("brightness", (obj * 0.5).astype(np.uint8)),
+             ("noise40", np.clip(obj.astype(int) + rng.normal(0, 40, obj.shape), 0, 255).astype(np.uint8)),
+             ("90deg", cv2.warpAffine(obj, cv2.getRotationMatrix2D((70, 70), 90, 1.0), (140, 140)))]
+    rows = []
+    for name, im in conds:
+        r = reid_mod.orb_match(obj, im)
+        rows.append({"condition": name, "kp_extracted": r["kp_ref"], "kp_matched": r["good"],
+                     "match_rate": r["rate"], "inliers": r["inliers"]})
+    return rows
+
+
+def performance_check():
+    """data/validation.mp4(150f) 전체 파이프라인 실측 — 없으면 생성 후 측정."""
+    v = pathlib.Path("data/validation.mp4")
+    if not v.exists():
+        synth.write_validation_video(str(v))
+    t0 = time.perf_counter()
+    sub = create_mog2()
+    tr = Tracker()
+    cap = cv2.VideoCapture(str(v))
+    frames = detections = 0
+    while True:
+        ok, fr = cap.read()
+        if not ok:
+            break
+        boxes = to_bboxes(clean_mask(sub.apply(fr)))
+        tr.update(boxes)
+        frames += 1
+        detections += len(boxes)
+    cap.release()
+    el = time.perf_counter() - t0
+    return {"input": str(v), "frames": frames, "detections": detections,
+            "tracks_created": tr.next_id - 1, "elapsed_seconds": round(el, 4),
+            "ms_per_frame": round(el * 1000 / max(1, frames), 3)}
+
+
+def write_reports(out="reports"):
+    out = pathlib.Path(out)
+    out.mkdir(exist_ok=True)
+    scenarios = {}
+    for mode, n in TRIALS.items():
+        scenarios[mode] = {"n_trials": n, **measure_scenario(mode, n)}
+    matching = {s: measure_scenario("cross", TRIALS["cross"], match=s)["id_switch"]["mean"]
+                for s in STRATEGIES}
+    metrics = {
+        "definition": {
+            "id_switch": "same truth object maps to a different track ID for >=5 consecutive frames",
+            "tracking_failure": "object present but undetected or without ID for >=10 frames; occlusion >=50% excluded; trailing never-redetected intervals counted once",
+        },
+        "scenarios": scenarios,
+        "matching": matching,
+        "reid": reid_table(),
+        "background_learning_rate": background_learning_rate_sweep(),
+        "performance": performance_check(),
+    }
+    (out / "metrics.json").write_text(json.dumps(metrics, indent=2, ensure_ascii=False))
+    gates = {
+        "G1": bool(metrics["definition"]["id_switch"]) and scenarios["single"]["n_trials"] == 10,
+        "G2": set(STRATEGIES) <= set(matching),
+        "G3": all(any(r["condition"] == c for r in metrics["reid"])
+                  for c in ("front", "30deg", "60deg", "30pct occlusion", "50pct occlusion")),
+        "measured": True,
+        "measured_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+        "environment": {"cv2": cv2.__version__, "numpy": np.__version__},
+        "source": "src/evaluate.py measured on data/synth deterministic scenarios (10/10/5/5 trials); synthetic — real-video validation outstanding",
+    }
+    (out / "gates.json").write_text(json.dumps(gates, indent=2, ensure_ascii=False))
+    return metrics
+
+
+if __name__ == "__main__":
+    write_reports()

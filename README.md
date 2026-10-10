@@ -34,8 +34,9 @@ python -m pytest -q                 # 산출물 구조·정합성 검사(15개)
 MISSION_STRICT=1 python -m pytest -q  # + single/cross 재계산 대조(불일치 시 실패)
 ```
 
-`reports/*.json` 은 커밋된 사본과 로컬 재실행이 같아야 한다(환경 차이: OpenCV 버전 —
-아래 갭 표 '버전 민감도' 참조).
+`reports/*.json` 의 **계측 카운트**(scenarios·matching·reid·detections·tracks) 는 커밋 사본과
+재실행이 바이트 동일해야 한다(신규 클론에서 2026-10-10 확인). 시각(wall-clock)·타임스탬프는
+실행/환경 종속, ORB 수치는 OpenCV 버전에 따라 소폭 드리프트 — 아래 갭 표 '버전 민감도'·studylog E7 참조.
 
 ## 상태 (2026-10-10 검증·정정 후)
 

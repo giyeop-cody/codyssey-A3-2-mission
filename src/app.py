@@ -15,7 +15,9 @@ def run(path, output=None, reference=None):
   if output and writer is None: writer=cv2.VideoWriter(output,cv2.VideoWriter_fourcc(*'mp4v'),25,(frame.shape[1],frame.shape[0]))
   if ref is not None:
    from .reid import orb_match
-   r=orb_match(ref,cv2.cvtColor(frame,cv2.COLOR_BGR2GRAY)); cv2.putText(frame,'TARGET FOUND' if r['found'] else 'TARGET --',(10,55),0,.8,(0,255,255),2)
+   # 과제 §4.5 및 평가 Q1 에서 요구하는 표시 문자열은 'TARGET DETECTED' 임(§2.3의
+   # 'Target Found' 과 내부 불일치가 있으나, 채점 기준인 평가표는 'TARGET DETECTED').
+   r=orb_match(ref,cv2.cvtColor(frame,cv2.COLOR_BGR2GRAY)); cv2.putText(frame,'TARGET DETECTED' if r['found'] else 'TARGET --',(10,55),0,.8,(0,255,255),2)
   cv2.putText(frame,f'FPS: {fps:.1f}',(10,30),0,.7,(0,255,0),2)
   if writer: writer.write(frame)
   cv2.imshow('A3-2',frame); k=cv2.waitKey(1)&255

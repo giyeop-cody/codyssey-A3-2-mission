@@ -131,16 +131,16 @@
     {
       "condition": "30deg",
       "kp_extracted": 209,
-      "kp_matched": 76,
-      "match_rate": 0.3636,
-      "inliers": 28
+      "kp_matched": 64,
+      "match_rate": 0.3062,
+      "inliers": 29
     },
     {
       "condition": "60deg",
       "kp_extracted": 209,
-      "kp_matched": 65,
-      "match_rate": 0.311,
-      "inliers": 33
+      "kp_matched": 66,
+      "match_rate": 0.3158,
+      "inliers": 34
     },
     {
       "condition": "30pct occlusion",
@@ -161,7 +161,7 @@
       "kp_extracted": 209,
       "kp_matched": 28,
       "match_rate": 0.134,
-      "inliers": 17
+      "inliers": 18
     },
     {
       "condition": "blur11",
@@ -182,14 +182,14 @@
       "kp_extracted": 209,
       "kp_matched": 40,
       "match_rate": 0.1914,
-      "inliers": 10
+      "inliers": 11
     },
     {
       "condition": "90deg",
       "kp_extracted": 209,
       "kp_matched": 87,
       "match_rate": 0.4163,
-      "inliers": 59
+      "inliers": 60
     }
   ],
   "background_learning_rate": [
@@ -223,7 +223,7 @@
     "frames": 150,
     "detections": 219,
     "tracks_created": 5,
-    "elapsed_seconds": 0.4354,
-    "ms_per_frame": 2.903
+    "elapsed_seconds": 0.4009,
+    "ms_per_frame": 2.673
   }
 }

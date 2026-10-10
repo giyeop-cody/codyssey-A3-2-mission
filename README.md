@@ -58,15 +58,23 @@ MISSION_STRICT=1 python -m pytest -q  # + single/cross 재계산 대조(불일�
    (ID 난립 실측으로 발견) → 직교 정정 + 회귀 테스트 추가.
 6. **`src.batch` 침묵 실패** — 입력 없으면 0프레임·종료 0 으로 reports 를 덮어씀 → 명시적 오류로 전환.
 7. **5전략 표 공백** — matcher·kalman 이 고아 모듈이었다 → Tracker 에 통합, 매칭 표 5열 실측.
+8. **2026-10-11 외부 재검증 정정** — `reports/analysis.md` 와 `reports/metrics.json`(실측 source) 간
+   불일치를 해소: (a) 환경 표기 "OpenCV 5.0.0" → `gates.json` provenance 대로 **4.11.0** 로 정정,
+   (b) 특징점 표 30°행(76→**64**·36.4%→**30.6%**·인라이너 28→**29**) 및 60°/blur5/noise40/90° 인라이너
+   오기 정정, (c) 가림 제외 "발동 0" → `pause` 평균 7.6·최대 38 프레임 발동(겹침) 으로 정정,
+   (d) 추적실패 정의(트레일링 별도 집계, 합성 전 조건 0) 로 정정, (e) 처리시간 고정값 → 환경 종속 밴드(2.9~3.7ms) 로 정정,
+   (f) **`src/app.py` 재인식 표시 문자열 "TARGET FOUND" → "TARGET DETECTED"** 로 교정(원문 §4.5·평가 Q1 기준),
+   (g) 원문 §4.6 측정 기록 템플릿을 `src/evaluate.py:measurement_log()` → `reports/measurement-log.csv`(30 event) 로 출력 추가.
+   모든 수치는 재실행된 `metrics.json`(cv2 4.11.0) 에서 복사 — `MISSION_STRICT=1 pytest` 통과 유지.
 
 ## 갭 표 (명세 요구 vs 현재)
 
 | 요구 | 현재 | 부족분 | 계획 |
 |---|---|---|---|
 | 실영상 검증 | 합성 10/10/5/5 + 합성 MP4 150f | MOT17 실측 미실행(대용량·라이선스) | [`docs/local-agent-validation-plan.md`](docs/local-agent-validation-plan.md) · `scripts/convert_mot.py` 준비됨 |
-| 가림≥50% 제외 규칙 | 합성에서는 발동 0(겹쳐도 둘 다 검출 — studylog E6 와 동일 관찰) | 실제 가림 annotation 필요 | MOT visibility 필드 연결 |
+| 가림≥50% 제외 규칙 | disc 겹침 구간에서 발동(pause 평균 7.6·최대 38프레임, cross 일부) — 단 둘 다 검출돼 실패 카운트 영향 0 | 진짜 'hidden ≥50%' 시맨틱(객체 소실)은 합성에 없음 → MOT visibility 라벨 필요 | MOT visibility 필드 연결 |
 | GUI 수동 검증(q/s/p·웹캠) | 코드 구현됨 · 헤드리스 환경에서 수동 확인 불가 | 실기기 확인 | 제출물에 환경 한계 명시(이 표) |
-| 버전 민감도 | cv2 5.0.0 기준 실측 | 4.x 와 ORB 수치 소폭 차이(studylog E7 참조) | requirements 하한 고정 + 판정 임계는 버전 무관 정의 |
+| 버전 민감도 | cv2 4.11.0 기준 실측(원 5.0.0 로 표기됐으나 본 환경 재실행은 4.11.0 — `gates.json` provenance) | 재실행 시 wall-clock 처리시간만 변동(계측 카운트는 결정론적) | requirements 하한 고정 + 판정 임계는 버전 무관 정의 |
 
 ## 규칙
 

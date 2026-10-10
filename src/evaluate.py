@@ -201,6 +201,41 @@ def performance_check():
             "ms_per_frame": round(el * 1000 / max(1, frames), 3)}
 
 
+def measurement_log(out="reports"):
+    """원문 §4.6 측정 프로토콜 기록 템플릿을 채운 per-event 로그를 CSV 로 출력한다.
+
+    템플릿: '영상명 - 조건 - 프레임 범위 - ID Switch 수 - 실패 수 - 관찰 메모'.
+    합성 시나리오는 시도(trial) 1개가 1 event(전체 프레임 범위) 에 대응한다.
+    """
+    out = pathlib.Path(out)
+    out.mkdir(exist_ok=True)
+    rows = []
+    NFR = 220
+    for mode, n in TRIALS.items():
+        for t in range(n):
+            frames, truth, _masks, _boxes, occl = synth.make_trial(mode, t)
+            det = _detect_stream(frames)
+            m = _measure(frames, truth, occl, det, "greedy")
+            rows.append({
+                "video": f"{mode}-{t:02d}",
+                "condition": mode,
+                "frame_range": f"0-{NFR - 1}",
+                "id_switch": m["id_switch"],
+                "tracking_failure": m["tracking_failure"],
+                "occlusion_excluded": m["occlusion_excluded"],
+                "note": f"greedy, single-seq synthetic trial (truth objs={len(truth[0])})",
+            })
+    cols = ["video", "condition", "frame_range", "id_switch",
+            "tracking_failure", "occlusion_excluded", "note"]
+    import csv
+    p = out / "measurement-log.csv"
+    with p.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=cols)
+        w.writeheader()
+        w.writerows(rows)
+    return str(p)
+
+
 def write_reports(out="reports"):
     out = pathlib.Path(out)
     out.mkdir(exist_ok=True)
@@ -232,7 +267,8 @@ def write_reports(out="reports"):
         "source": "src/evaluate.py measured on data/synth deterministic scenarios (10/10/5/5 trials); synthetic — real-video validation outstanding",
     }
     (out / "gates.json").write_text(json.dumps(gates, indent=2, ensure_ascii=False))
-    return metrics
+    log_path = measurement_log(out)
+    return metrics, log_path
 
 
 if __name__ == "__main__":

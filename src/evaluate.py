@@ -201,6 +201,40 @@ def performance_check():
             "ms_per_frame": round(el * 1000 / max(1, frames), 3)}
 
 
+def morphology_kernel_sweep(trials=3, kernels=(3, 5, 7, 9, 11), noise_blobs=150, blob=8):
+    """원문 §4.3 / 평가 Q3: 모폴로지 커널 크기 변경 시 감지 결과 변화를 정량화.
+
+    'single' 시나리오에 8x8 salt 노이즈 블록을 주입(면적 필터를 넘기도록)해
+    '노이즈 제거 vs 객체 훼손' 트레이드오프를 본다. 커널이 커질수록 opening 이
+    작은 노이즈 블록을 제거하지만, 너무 크면 실제 객체(Disc)도 침식할 수 있다.
+    """
+    out = []
+    for k in kernels:
+        tot_det, obj_det, tot_area = [], [], []
+        for t in range(trials):
+            frames, truth, _m, _b, _o = synth.make_trial("single", t)
+            rng = np.random.default_rng(7000 + k * 100 + t)
+            sub = create_mog2()
+            for fr in frames:
+                noisy = fr.copy()
+                for _ in range(noise_blobs):
+                    yy = rng.integers(0, fr.shape[0] - blob)
+                    xx = rng.integers(0, fr.shape[1] - blob)
+                    noisy[yy:yy + blob, xx:xx + blob] = 255
+                mask = clean_mask(sub.apply(noisy), kernel=k)
+                bs = to_bboxes(mask)
+                tot_det.append(len(bs))
+                obj_det.append(sum(1 for b in bs if b[4] >= 500))  # 실제 Disc(~2000px²)
+                tot_area.append(sum(b[4] for b in bs))
+        out.append({
+            "kernel": k,
+            "mean_detections_per_frame": round(float(np.mean(tot_det)), 3),
+            "mean_object_detections_per_frame": round(float(np.mean(obj_det)), 3),
+            "mean_total_area_per_frame": round(float(np.mean(tot_area)), 1),
+        })
+    return out
+
+
 def measurement_log(out="reports"):
     """원문 §4.6 측정 프로토콜 기록 템플릿을 채운 per-event 로그를 CSV 로 출력한다.
 
@@ -253,6 +287,7 @@ def write_reports(out="reports"):
         "matching": matching,
         "reid": reid_table(),
         "background_learning_rate": background_learning_rate_sweep(),
+        "morphology_kernel": morphology_kernel_sweep(),
         "performance": performance_check(),
     }
     (out / "metrics.json").write_text(json.dumps(metrics, indent=2, ensure_ascii=False))

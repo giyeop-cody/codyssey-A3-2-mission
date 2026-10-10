@@ -218,12 +218,44 @@
       "mean_error_pct": 1.635
     }
   ],
+  "morphology_kernel": [
+    {
+      "kernel": 3,
+      "mean_detections_per_frame": 15.855,
+      "mean_object_detections_per_frame": 0.892,
+      "mean_total_area_per_frame": 4228.9
+    },
+    {
+      "kernel": 5,
+      "mean_detections_per_frame": 19.161,
+      "mean_object_detections_per_frame": 0.882,
+      "mean_total_area_per_frame": 4619.0
+    },
+    {
+      "kernel": 7,
+      "mean_detections_per_frame": 20.598,
+      "mean_object_detections_per_frame": 0.862,
+      "mean_total_area_per_frame": 4886.6
+    },
+    {
+      "kernel": 9,
+      "mean_detections_per_frame": 0.929,
+      "mean_object_detections_per_frame": 0.842,
+      "mean_total_area_per_frame": 2653.1
+    },
+    {
+      "kernel": 11,
+      "mean_detections_per_frame": 0.871,
+      "mean_object_detections_per_frame": 0.829,
+      "mean_total_area_per_frame": 2610.5
+    }
+  ],
   "performance": {
     "input": "data/validation.mp4",
     "frames": 150,
     "detections": 219,
     "tracks_created": 5,
-    "elapsed_seconds": 0.4009,
-    "ms_per_frame": 2.673
+    "elapsed_seconds": 0.3919,
+    "ms_per_frame": 2.613
   }
 }

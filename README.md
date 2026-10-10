@@ -41,7 +41,7 @@ MISSION_STRICT=1 python -m pytest -q  # + single/cross 재계산 대조(불일�
 ## 상태 (2026-10-10 검증·정정 후)
 
 - 태스크 13개 중 완료(☑) **12** · 부분(◐) **1**(T11 ReID 로그) · 남은 것 **0** — 상세는 [`docs/learning-map.md`](docs/learning-map.md) 3절
-- 테스트 **15 passed**(`MISSION_STRICT=1` 포함) · 게이트 3개는 `tests/test_gates.py` 가 산출물을 실측 검증
+- 테스트 **18 passed**(`MISSION_STRICT=1` 포함) · 게이트 3개는 `tests/test_gates.py` 가 산출물을 실측 검증
 - `reports/gates.json` 은 `src/evaluate.py` 가 **실행해서 잰 값**으로 생성한다(measured=true).
   2026-10-10 이전 판은 숫자를 하드코딩했다 — 검증에서 적발·교체됨(아래 '정정 이력')
 
@@ -66,6 +66,10 @@ MISSION_STRICT=1 python -m pytest -q  # + single/cross 재계산 대조(불일�
    (f) **`src/app.py` 재인식 표시 문자열 "TARGET FOUND" → "TARGET DETECTED"** 로 교정(원문 §4.5·평가 Q1 기준),
    (g) 원문 §4.6 측정 기록 템플릿을 `src/evaluate.py:measurement_log()` → `reports/measurement-log.csv`(30 event) 로 출력 추가.
    모든 수치는 재실행된 `metrics.json`(cv2 4.11.0) 에서 복사 — `MISSION_STRICT=1 pytest` 통과 유지.
+9. **2026-10-11 권장사항 실행** — (a) 핵심 범위 밖 탐색 문서 4개(`subway-project-scope`·`architecture-2022-inference`·
+   `a3-2-embedding-track-extension`·`mission-vs-ai-two-tracks`)를 `extras/` 로 이동 + `extras/README.md` 로 채점 대상 아님 명시,
+   (b) 평가 Q3 모폴로지 커널 정량 스윕 추가(`src/evaluate.py:morphology_kernel_sweep` → `metrics.json:morphology_kernel` → `report/analysis.md` §5.5),
+   (c) `src/app.py` 를 `process_frame` 으로 분리해 표시 없이 헤드리스 테스트 가능케 하고 `tests/test_app.py`(18 passed) 추가 — Q1 핵심 루프 자동 검증.
 
 ## 갭 표 (명세 요구 vs 현재)
 
@@ -75,6 +79,12 @@ MISSION_STRICT=1 python -m pytest -q  # + single/cross 재계산 대조(불일�
 | 가림≥50% 제외 규칙 | disc 겹침 구간에서 발동(pause 평균 7.6·최대 38프레임, cross 일부) — 단 둘 다 검출돼 실패 카운트 영향 0 | 진짜 'hidden ≥50%' 시맨틱(객체 소실)은 합성에 없음 → MOT visibility 라벨 필요 | MOT visibility 필드 연결 |
 | GUI 수동 검증(q/s/p·웹캠) | 코드 구현됨 · 헤드리스 환경에서 수동 확인 불가 | 실기기 확인 | 제출물에 환경 한계 명시(이 표) |
 | 버전 민감도 | cv2 4.11.0 기준 실측(원 5.0.0 로 표기됐으나 본 환경 재실행은 4.11.0 — `gates.json` provenance) | 재실행 시 wall-clock 처리시간만 변동(계측 카운트는 결정론적) | requirements 하한 고정 + 판정 임계는 버전 무관 정의 |
+
+## 탐색적 확장 (핵심 범위 밖)
+
+`extras/` 에는 이후 과정으로 이어질 **탐색 아이디어 메모**(지하철 카운팅·추론 아키텍처·임베딩 추적·AI 두 트랙 비교)만 모아뒀다.
+핵심 산출물은 `src/*.py` + `report/analysis.md` 이며, 채점 대상은 아니다(see `extras/README.md`).
+실영상/MOT 검증 인프라는 본체(`scripts/convert_mot.py`·`docs/local-agent-validation-plan.md`)에 두고 갭 표로 관리한다.
 
 ## 규칙
 

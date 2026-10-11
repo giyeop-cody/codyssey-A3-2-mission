@@ -56,7 +56,8 @@ def run(path, output=None, reference=None):
                     break
                 out, tracks, fps, found = process_frame(frame, state)
                 if output and writer is None:
-                    writer = cv2.VideoWriter(output, cv2.VideoWriter_fourcc(*'mp4v'), 25,
+                    writer = cv2.VideoWriter(output, cv2.VideoWriter_fourcc(*'mp4v'),
+                                             cap.get(cv2.CAP_PROP_FPS) or 25,
                                              (frame.shape[1], frame.shape[0]))
                     if not writer.isOpened():
                         raise ValueError(f"출력을 열 수 없습니다: {output}")

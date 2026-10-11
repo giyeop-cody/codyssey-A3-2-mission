@@ -1,0 +1,29 @@
+{
+  "mission": "A3-2",
+  "source": {
+    "taskmap_commit": "e032f3468fab2ee1922e7219f8864a3f8c5c1150",
+    "evalmap_commit": "f1bafa175c06d0f1e7bc34ba3de99db3d5cf18f6",
+    "task_sha256": "ef0f71e0f1655968a80270fb3b242498d5df9a67bf9e85d38e4feeb2118c1106",
+    "evaluation_sha256": "f1d6c46ce0f84735b5e837eac6f7973006d3555af3dd919e1b76ed1c4305f4c5"
+  },
+  "exact_question_count": 19,
+  "tests": {
+    "mission": "A3-2",
+    "command": "python -m pytest -q",
+    "exit_code": 0,
+    "summary": [
+      "26 passed in 1.08s"
+    ]
+  },
+  "verification_scope": "26 tests 통과. 10프레임 실패 사건은 임계에 도달한 순간 기록해 이후 가림/퇴장으로 삭제되지 않게 수정했다. 합성30시도 전체 재실행: single5.500%,cross7.523%,pause23.336%,light9.000% 미검출 객체-프레임 비율. 공개 실제 영상 MOT17-11/04 각20초도 별도로 실행했다. GUI pause/resume/snapshot/quit와 입력30FPS 보존을 실제COCOA 창에서 확인했다. 수동30사건 측정은 미완료다.",
+  "all_requirements_certified": false,
+  "remaining": [
+    {
+      "mission": "A3-2",
+      "type": "manual_protocol_incomplete",
+      "issue": "Hugging Face 실제 MOT17 11/04 장면 각20초와 정답을 수집해 자동 측정했다. 원문 요구 10/10/5/5 조건별 수동 사건 기록은 미완료이며 물리적 조명 변화/정지·재이동 5회씩을 확인했다고 주장하지 않는다.",
+      "next": "reports/manual-event-worksheet.csv의 30개 미측정 행을 적격 실제 장면과 프레임 단위 관찰로 채워야 한다. 자동 결과를 수동 결과로 바꾸지 않는다."
+    }
+  ],
+  "verification_scope_complete": false
+}

@@ -1,3 +1,5 @@
+> **2026-10-11 재감사:** 아래 추적 수치는 이전 측정기의 역사적 결과이다. 현재 정의와 재측정 표는 [measurement-reverification.md](measurement-reverification.md)를 따른다. 이전 수치를 현재 성능으로 인용하지 않는다.
+
 # A3-2 분석 보고서 (2026-10-10 실측판)
 
 > 모든 숫자는 이 레포가 실행해 만든 `reports/metrics.json`·`reports/video-benchmark.json`

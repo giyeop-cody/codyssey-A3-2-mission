@@ -250,36 +250,36 @@
         "max": 220.0
       },
       "missed_object_frames": {
-        "mean": 10.333,
-        "sd": 0.471,
+        "mean": 11.667,
+        "sd": 1.247,
         "min": 10.0,
-        "max": 11.0
+        "max": 13.0
       },
       "failure_rate_pct": {
-        "mean": 4.697,
-        "sd": 0.214,
+        "mean": 5.303,
+        "sd": 0.567,
         "min": 4.545454545454546,
-        "max": 5.0
+        "max": 5.909090909090909
       }
     },
     "cross": {
       "id_switch": {
-        "mean": 0.0,
-        "sd": 0.0,
+        "mean": 0.667,
+        "sd": 0.943,
         "min": 0.0,
-        "max": 0.0
-      },
-      "tracking_failure": {
-        "mean": 2.0,
-        "sd": 0.0,
-        "min": 2.0,
         "max": 2.0
       },
+      "tracking_failure": {
+        "mean": 2.333,
+        "sd": 0.471,
+        "min": 2.0,
+        "max": 3.0
+      },
       "trailing": {
-        "mean": 0.0,
-        "sd": 0.0,
+        "mean": 0.333,
+        "sd": 0.471,
         "min": 0.0,
-        "max": 0.0
+        "max": 1.0
       },
       "occlusion_excluded": {
         "mean": 0.0,
@@ -294,30 +294,30 @@
         "max": 440.0
       },
       "missed_object_frames": {
-        "mean": 20.0,
-        "sd": 0.0,
+        "mean": 36.0,
+        "sd": 19.866,
         "min": 20.0,
-        "max": 20.0
+        "max": 64.0
       },
       "failure_rate_pct": {
-        "mean": 4.545,
-        "sd": 0.0,
+        "mean": 8.182,
+        "sd": 4.515,
         "min": 4.545454545454546,
-        "max": 4.545454545454546
+        "max": 14.545454545454545
       }
     },
     "pause": {
       "id_switch": {
-        "mean": 3.667,
-        "sd": 0.943,
+        "mean": 3.333,
+        "sd": 0.471,
         "min": 3.0,
-        "max": 5.0
+        "max": 4.0
       },
       "tracking_failure": {
-        "mean": 2.0,
-        "sd": 0.0,
-        "min": 2.0,
-        "max": 2.0
+        "mean": 4.333,
+        "sd": 0.471,
+        "min": 4.0,
+        "max": 5.0
       },
       "trailing": {
         "mean": 0.0,
@@ -338,16 +338,16 @@
         "max": 440.0
       },
       "missed_object_frames": {
-        "mean": 35.0,
-        "sd": 0.0,
-        "min": 35.0,
-        "max": 35.0
+        "mean": 95.0,
+        "sd": 14.142,
+        "min": 85.0,
+        "max": 115.0
       },
       "failure_rate_pct": {
-        "mean": 7.955,
-        "sd": 0.0,
-        "min": 7.954545454545454,
-        "max": 7.954545454545454
+        "mean": 21.591,
+        "sd": 3.214,
+        "min": 19.318181818181817,
+        "max": 26.136363636363637
       }
     },
     "light": {
@@ -358,10 +358,10 @@
         "max": 4.0
       },
       "tracking_failure": {
-        "mean": 2.333,
-        "sd": 0.471,
+        "mean": 2.667,
+        "sd": 0.943,
         "min": 2.0,
-        "max": 3.0
+        "max": 4.0
       },
       "trailing": {
         "mean": 0.0,
@@ -382,18 +382,18 @@
         "max": 440.0
       },
       "missed_object_frames": {
-        "mean": 27.333,
-        "sd": 10.371,
+        "mean": 47.667,
+        "sd": 39.127,
         "min": 20.0,
-        "max": 42.0
+        "max": 103.0
       },
       "failure_rate_pct": {
-        "mean": 6.212,
-        "sd": 2.357,
+        "mean": 10.833,
+        "sd": 8.892,
         "min": 4.545454545454546,
-        "max": 9.545454545454545
+        "max": 23.40909090909091
       }
     }
   },
-  "protocol": "3 deterministic trials per condition; object-frame failure denominators; separate from old 10/10/5/5 events"
+  "protocol": "3 deterministic trials; object-frame failure denominators; event count is reported separately"
 }

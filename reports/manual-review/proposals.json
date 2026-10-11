@@ -1,0 +1,6490 @@
+{
+  "proposals_only": true,
+  "reviewer": null,
+  "source_sequence": "MOT17-04-FRCNN",
+  "fps": 30,
+  "input_frames": [
+    1,
+    600
+  ],
+  "duration_seconds": 20,
+  "gain_schedule": {
+    "100": 0.6,
+    "200": 1.3,
+    "300": 0.65,
+    "400": 1.25,
+    "500": 0.7
+  },
+  "events": [
+    {
+      "event_id": "single-01",
+      "condition": "single",
+      "ids": [
+        65
+      ],
+      "start": 80,
+      "end": 95,
+      "context_frames": [
+        60,
+        80,
+        115
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 80,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": 19,
+              "visibility": 0.79607
+            }
+          ]
+        },
+        {
+          "frame": 80,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": 19,
+              "visibility": 0.79607
+            }
+          ]
+        },
+        {
+          "frame": 81,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": 19,
+              "visibility": 0.79007
+            }
+          ]
+        },
+        {
+          "frame": 82,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": 19,
+              "visibility": 0.77888
+            }
+          ]
+        },
+        {
+          "frame": 83,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": 19,
+              "visibility": 0.77113
+            }
+          ]
+        },
+        {
+          "frame": 84,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": 19,
+              "visibility": 0.75628
+            }
+          ]
+        },
+        {
+          "frame": 85,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": 19,
+              "visibility": 0.74804
+            }
+          ]
+        },
+        {
+          "frame": 86,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": 19,
+              "visibility": 0.73822
+            }
+          ]
+        },
+        {
+          "frame": 87,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.72362
+            }
+          ]
+        },
+        {
+          "frame": 88,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.7146
+            }
+          ]
+        },
+        {
+          "frame": 89,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.69775
+            }
+          ]
+        },
+        {
+          "frame": 90,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.6881
+            }
+          ]
+        },
+        {
+          "frame": 91,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.6765
+            }
+          ]
+        },
+        {
+          "frame": 92,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.66886
+            }
+          ]
+        },
+        {
+          "frame": 93,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.65982
+            }
+          ]
+        },
+        {
+          "frame": 94,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.64948
+            }
+          ]
+        },
+        {
+          "frame": 95,
+          "objects": [
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.65285
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-01.jpg"
+    },
+    {
+      "event_id": "single-02",
+      "condition": "single",
+      "ids": [
+        68
+      ],
+      "start": 80,
+      "end": 95,
+      "context_frames": [
+        60,
+        80,
+        115
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 80,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.79162
+            }
+          ]
+        },
+        {
+          "frame": 80,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.79162
+            }
+          ]
+        },
+        {
+          "frame": 81,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.77847
+            }
+          ]
+        },
+        {
+          "frame": 82,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.76684
+            }
+          ]
+        },
+        {
+          "frame": 83,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.7582
+            }
+          ]
+        },
+        {
+          "frame": 84,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.74826
+            }
+          ]
+        },
+        {
+          "frame": 85,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.73748
+            }
+          ]
+        },
+        {
+          "frame": 86,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.73462
+            }
+          ]
+        },
+        {
+          "frame": 87,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.72464
+            }
+          ]
+        },
+        {
+          "frame": 88,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.71379
+            }
+          ]
+        },
+        {
+          "frame": 89,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.70358
+            }
+          ]
+        },
+        {
+          "frame": 90,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.69486
+            }
+          ]
+        },
+        {
+          "frame": 91,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.69486
+            }
+          ]
+        },
+        {
+          "frame": 92,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.68263
+            }
+          ]
+        },
+        {
+          "frame": 93,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.67406
+            }
+          ]
+        },
+        {
+          "frame": 94,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.67245
+            }
+          ]
+        },
+        {
+          "frame": 95,
+          "objects": [
+            {
+              "truth_id": 68,
+              "track_id": 28,
+              "visibility": 0.66405
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-02.jpg"
+    },
+    {
+      "event_id": "single-03",
+      "condition": "single",
+      "ids": [
+        75
+      ],
+      "start": 80,
+      "end": 95,
+      "context_frames": [
+        60,
+        80,
+        115
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 80,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.93865
+            }
+          ]
+        },
+        {
+          "frame": 80,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.93865
+            }
+          ]
+        },
+        {
+          "frame": 81,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.93865
+            }
+          ]
+        },
+        {
+          "frame": 82,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94479
+            }
+          ]
+        },
+        {
+          "frame": 83,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94512
+            }
+          ]
+        },
+        {
+          "frame": 84,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94545
+            }
+          ]
+        },
+        {
+          "frame": 85,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94578
+            }
+          ]
+        },
+        {
+          "frame": 86,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94611
+            }
+          ]
+        },
+        {
+          "frame": 87,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94643
+            }
+          ]
+        },
+        {
+          "frame": 88,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94675
+            }
+          ]
+        },
+        {
+          "frame": 89,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94706
+            }
+          ]
+        },
+        {
+          "frame": 90,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94737
+            }
+          ]
+        },
+        {
+          "frame": 91,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.94767
+            }
+          ]
+        },
+        {
+          "frame": 92,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.95349
+            }
+          ]
+        },
+        {
+          "frame": 93,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.95349
+            }
+          ]
+        },
+        {
+          "frame": 94,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.95349
+            }
+          ]
+        },
+        {
+          "frame": 95,
+          "objects": [
+            {
+              "truth_id": 75,
+              "track_id": 12,
+              "visibility": 0.95906
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-03.jpg"
+    },
+    {
+      "event_id": "single-04",
+      "condition": "single",
+      "ids": [
+        80
+      ],
+      "start": 80,
+      "end": 95,
+      "context_frames": [
+        60,
+        80,
+        115
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 80,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 80,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 81,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 82,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 83,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 17,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 84,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 85,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 86,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 17,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 87,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 17,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 88,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 17,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 89,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 17,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 90,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 91,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 92,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 93,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 94,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 95,
+          "objects": [
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-04.jpg"
+    },
+    {
+      "event_id": "single-05",
+      "condition": "single",
+      "ids": [
+        99
+      ],
+      "start": 100,
+      "end": 115,
+      "context_frames": [
+        80,
+        100,
+        135
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.93258
+            }
+          ]
+        },
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.93258
+            }
+          ]
+        },
+        {
+          "frame": 101,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.94007
+            }
+          ]
+        },
+        {
+          "frame": 102,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.94757
+            }
+          ]
+        },
+        {
+          "frame": 103,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.95167
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.95911
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.96654
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.97048
+            }
+          ]
+        },
+        {
+          "frame": 107,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.97786
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.98524
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 0.98897
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 111,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 112,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 113,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 114,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 99,
+              "track_id": 22,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-05.jpg"
+    },
+    {
+      "event_id": "single-06",
+      "condition": "single",
+      "ids": [
+        122
+      ],
+      "start": 200,
+      "end": 215,
+      "context_frames": [
+        180,
+        200,
+        235
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 200,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 200,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 201,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 202,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 203,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 204,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 205,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 206,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 207,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 208,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 68,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 209,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 79,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 210,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 79,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 211,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 79,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 212,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 79,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 213,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 79,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 214,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 79,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 215,
+          "objects": [
+            {
+              "truth_id": 122,
+              "track_id": 79,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-06.jpg"
+    },
+    {
+      "event_id": "single-07",
+      "condition": "single",
+      "ids": [
+        1
+      ],
+      "start": 240,
+      "end": 255,
+      "context_frames": [
+        220,
+        240,
+        275
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 240,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86361
+            }
+          ]
+        },
+        {
+          "frame": 240,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86361
+            }
+          ]
+        },
+        {
+          "frame": 241,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86361
+            }
+          ]
+        },
+        {
+          "frame": 242,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86518
+            }
+          ]
+        },
+        {
+          "frame": 243,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86518
+            }
+          ]
+        },
+        {
+          "frame": 244,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86388
+            }
+          ]
+        },
+        {
+          "frame": 245,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86388
+            }
+          ]
+        },
+        {
+          "frame": 246,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86312
+            }
+          ]
+        },
+        {
+          "frame": 247,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86312
+            }
+          ]
+        },
+        {
+          "frame": 248,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86416
+            }
+          ]
+        },
+        {
+          "frame": 249,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86416
+            }
+          ]
+        },
+        {
+          "frame": 250,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 104,
+              "visibility": 0.86339
+            }
+          ]
+        },
+        {
+          "frame": 251,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 105,
+              "visibility": 0.86339
+            }
+          ]
+        },
+        {
+          "frame": 252,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 105,
+              "visibility": 0.86339
+            }
+          ]
+        },
+        {
+          "frame": 253,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 105,
+              "visibility": 0.86204
+            }
+          ]
+        },
+        {
+          "frame": 254,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 105,
+              "visibility": 0.8626
+            }
+          ]
+        },
+        {
+          "frame": 255,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 105,
+              "visibility": 0.86366
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-07.jpg"
+    },
+    {
+      "event_id": "single-08",
+      "condition": "single",
+      "ids": [
+        70
+      ],
+      "start": 240,
+      "end": 255,
+      "context_frames": [
+        220,
+        240,
+        275
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 240,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 240,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 241,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 242,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 243,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 244,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 245,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 246,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 247,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 248,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 62,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 249,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 62,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 250,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 62,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 251,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 62,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 252,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 62,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 253,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 62,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 254,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 62,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 255,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-08.jpg"
+    },
+    {
+      "event_id": "single-09",
+      "condition": "single",
+      "ids": [
+        83
+      ],
+      "start": 240,
+      "end": 255,
+      "context_frames": [
+        220,
+        240,
+        275
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 240,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 240,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 241,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 242,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 243,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 244,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 245,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 246,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 247,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 248,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 249,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 250,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 251,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 252,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 253,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 254,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 255,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 53,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-09.jpg"
+    },
+    {
+      "event_id": "single-10",
+      "condition": "single",
+      "ids": [
+        3
+      ],
+      "start": 280,
+      "end": 295,
+      "context_frames": [
+        260,
+        280,
+        315
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 280,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.98201
+            }
+          ]
+        },
+        {
+          "frame": 280,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.98201
+            }
+          ]
+        },
+        {
+          "frame": 281,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": 97,
+              "visibility": 0.9811
+            }
+          ]
+        },
+        {
+          "frame": 282,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": 97,
+              "visibility": 0.97979
+            }
+          ]
+        },
+        {
+          "frame": 283,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.97886
+            }
+          ]
+        },
+        {
+          "frame": 284,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": 68,
+              "visibility": 0.97866
+            }
+          ]
+        },
+        {
+          "frame": 285,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": 68,
+              "visibility": 0.97638
+            }
+          ]
+        },
+        {
+          "frame": 286,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.97716
+            }
+          ]
+        },
+        {
+          "frame": 287,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": 68,
+              "visibility": 0.97473
+            }
+          ]
+        },
+        {
+          "frame": 288,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.97196
+            }
+          ]
+        },
+        {
+          "frame": 289,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.96747
+            }
+          ]
+        },
+        {
+          "frame": 290,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.96954
+            }
+          ]
+        },
+        {
+          "frame": 291,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.9681
+            }
+          ]
+        },
+        {
+          "frame": 292,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.9715
+            }
+          ]
+        },
+        {
+          "frame": 293,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.97215
+            }
+          ]
+        },
+        {
+          "frame": 294,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": 79,
+              "visibility": 0.97639
+            }
+          ]
+        },
+        {
+          "frame": 295,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.97945
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/single-10.jpg"
+    },
+    {
+      "event_id": "cross-01",
+      "condition": "cross",
+      "ids": [
+        63,
+        65
+      ],
+      "start": 100,
+      "end": 115,
+      "context_frames": [
+        80,
+        100,
+        135
+      ],
+      "source": "original",
+      "proposal_overlap": 0.18226744186046512,
+      "frame_assignments": [
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.76367
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.66839
+            }
+          ]
+        },
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.76367
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.66839
+            }
+          ]
+        },
+        {
+          "frame": 101,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.74744
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.66839
+            }
+          ]
+        },
+        {
+          "frame": 102,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.72008
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.67708
+            }
+          ]
+        },
+        {
+          "frame": 103,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.70707
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.68229
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.68149
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.6875
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.6634
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.69271
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.63584
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.69634
+            }
+          ]
+        },
+        {
+          "frame": 107,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.6114
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.70157
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.59109
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.70681
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": 19,
+              "visibility": 0.56033
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.71204
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": null,
+              "visibility": 0.54629
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.71728
+            }
+          ]
+        },
+        {
+          "frame": 111,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": null,
+              "visibility": 0.51357
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.72105
+            }
+          ]
+        },
+        {
+          "frame": 112,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": null,
+              "visibility": 0.50705
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.72487
+            }
+          ]
+        },
+        {
+          "frame": 113,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": null,
+              "visibility": 0.48627
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.72872
+            }
+          ]
+        },
+        {
+          "frame": 114,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": null,
+              "visibility": 0.48043
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.73262
+            }
+          ]
+        },
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 63,
+              "track_id": null,
+              "visibility": 0.47047
+            },
+            {
+              "truth_id": 65,
+              "track_id": null,
+              "visibility": 0.73262
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-01.jpg"
+    },
+    {
+      "event_id": "cross-02",
+      "condition": "cross",
+      "ids": [
+        70,
+        71
+      ],
+      "start": 100,
+      "end": 115,
+      "context_frames": [
+        80,
+        100,
+        135
+      ],
+      "source": "original",
+      "proposal_overlap": 0.2962962962962963,
+      "frame_assignments": [
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 50,
+              "visibility": 0.69091
+            }
+          ]
+        },
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 50,
+              "visibility": 0.69091
+            }
+          ]
+        },
+        {
+          "frame": 101,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": null,
+              "visibility": 0.69091
+            }
+          ]
+        },
+        {
+          "frame": 102,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": null,
+              "visibility": 0.69091
+            }
+          ]
+        },
+        {
+          "frame": 103,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.69091
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.68519
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.69091
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.69091
+            }
+          ]
+        },
+        {
+          "frame": 107,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.68519
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.69091
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.68519
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.68519
+            }
+          ]
+        },
+        {
+          "frame": 111,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.68519
+            }
+          ]
+        },
+        {
+          "frame": 112,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.67925
+            }
+          ]
+        },
+        {
+          "frame": 113,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.67925
+            }
+          ]
+        },
+        {
+          "frame": 114,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.67925
+            }
+          ]
+        },
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 71,
+              "track_id": 51,
+              "visibility": 0.67308
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-02.jpg"
+    },
+    {
+      "event_id": "cross-03",
+      "condition": "cross",
+      "ids": [
+        83,
+        89
+      ],
+      "start": 100,
+      "end": 115,
+      "context_frames": [
+        80,
+        100,
+        135
+      ],
+      "source": "original",
+      "proposal_overlap": 0.3037010159651669,
+      "frame_assignments": [
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 0.99138
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.68809
+            }
+          ]
+        },
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 0.99138
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.68809
+            }
+          ]
+        },
+        {
+          "frame": 101,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 0.9911
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.6869
+            }
+          ]
+        },
+        {
+          "frame": 102,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.68986
+            }
+          ]
+        },
+        {
+          "frame": 103,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.69434
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.6954
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.69595
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.69722
+            }
+          ]
+        },
+        {
+          "frame": 107,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.70568
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.7012
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.70749
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 32,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.70921
+            }
+          ]
+        },
+        {
+          "frame": 111,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 32,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.71389
+            }
+          ]
+        },
+        {
+          "frame": 112,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 32,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.72567
+            }
+          ]
+        },
+        {
+          "frame": 113,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 32,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.72682
+            }
+          ]
+        },
+        {
+          "frame": 114,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 32,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.73455
+            }
+          ]
+        },
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 83,
+              "track_id": 14,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.73631
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-03.jpg"
+    },
+    {
+      "event_id": "cross-04",
+      "condition": "cross",
+      "ids": [
+        85,
+        88
+      ],
+      "start": 100,
+      "end": 115,
+      "context_frames": [
+        80,
+        100,
+        135
+      ],
+      "source": "original",
+      "proposal_overlap": 0.2848404255319149,
+      "frame_assignments": [
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.68918
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.68918
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 101,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.69488
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 102,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.6994
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 103,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.6994
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.6994
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.70393
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.70393
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 107,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.70393
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.70846
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.70846
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.70846
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 111,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.71623
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 112,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.71532
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 113,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.71817
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 114,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.71649
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 85,
+              "track_id": null,
+              "visibility": 0.71312
+            },
+            {
+              "truth_id": 88,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-04.jpg"
+    },
+    {
+      "event_id": "cross-05",
+      "condition": "cross",
+      "ids": [
+        87,
+        89
+      ],
+      "start": 100,
+      "end": 115,
+      "context_frames": [
+        80,
+        100,
+        135
+      ],
+      "source": "original",
+      "proposal_overlap": 0.3454281567489115,
+      "frame_assignments": [
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.64673
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.68809
+            }
+          ]
+        },
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.64673
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.68809
+            }
+          ]
+        },
+        {
+          "frame": 101,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.65806
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.6869
+            }
+          ]
+        },
+        {
+          "frame": 102,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.65806
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.68986
+            }
+          ]
+        },
+        {
+          "frame": 103,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.66372
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.69434
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.66939
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.6954
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.67506
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.69595
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.68072
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.69722
+            }
+          ]
+        },
+        {
+          "frame": 107,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.68644
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.70568
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.69212
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.7012
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.69779
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.70749
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.70347
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.70921
+            }
+          ]
+        },
+        {
+          "frame": 111,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.70915
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.71389
+            }
+          ]
+        },
+        {
+          "frame": 112,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.71964
+            },
+            {
+              "truth_id": 89,
+              "track_id": 53,
+              "visibility": 0.72567
+            }
+          ]
+        },
+        {
+          "frame": 113,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.72521
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.72682
+            }
+          ]
+        },
+        {
+          "frame": 114,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.73078
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.73455
+            }
+          ]
+        },
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.73635
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.73631
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-05.jpg"
+    },
+    {
+      "event_id": "cross-06",
+      "condition": "cross",
+      "ids": [
+        3,
+        80
+      ],
+      "start": 115,
+      "end": 130,
+      "context_frames": [
+        95,
+        115,
+        150
+      ],
+      "source": "original",
+      "proposal_overlap": 0.28676728676728674,
+      "frame_assignments": [
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.75857
+            },
+            {
+              "truth_id": 80,
+              "track_id": 33,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.75857
+            },
+            {
+              "truth_id": 80,
+              "track_id": 33,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 116,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.74229
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 117,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.732
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 118,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.72152
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 119,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.69771
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 120,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.68667
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 121,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.66867
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 122,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.65029
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 123,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.62714
+            },
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 124,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.60371
+            },
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 125,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.58
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 126,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.5701
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 127,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.56719
+            },
+            {
+              "truth_id": 80,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 128,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.57143
+            },
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 129,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.56857
+            },
+            {
+              "truth_id": 80,
+              "track_id": 33,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 130,
+          "objects": [
+            {
+              "truth_id": 3,
+              "track_id": null,
+              "visibility": 0.56571
+            },
+            {
+              "truth_id": 80,
+              "track_id": 29,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-06.jpg"
+    },
+    {
+      "event_id": "cross-07",
+      "condition": "cross",
+      "ids": [
+        84,
+        87
+      ],
+      "start": 115,
+      "end": 130,
+      "context_frames": [
+        95,
+        115,
+        150
+      ],
+      "source": "original",
+      "proposal_overlap": 0.1781045751633987,
+      "frame_assignments": [
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": null,
+              "visibility": 0.79184
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.73635
+            }
+          ]
+        },
+        {
+          "frame": 115,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": null,
+              "visibility": 0.79184
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.73635
+            }
+          ]
+        },
+        {
+          "frame": 116,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.77371
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.74191
+            }
+          ]
+        },
+        {
+          "frame": 117,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.76471
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.75177
+            }
+          ]
+        },
+        {
+          "frame": 118,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.76011
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.75723
+            }
+          ]
+        },
+        {
+          "frame": 119,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.74756
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.76269
+            }
+          ]
+        },
+        {
+          "frame": 120,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.73445
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.76815
+            }
+          ]
+        },
+        {
+          "frame": 121,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.72189
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.77361
+            }
+          ]
+        },
+        {
+          "frame": 122,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.71089
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.79032
+            }
+          ]
+        },
+        {
+          "frame": 123,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.70631
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.80703
+            }
+          ]
+        },
+        {
+          "frame": 124,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.68874
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.80917
+            }
+          ]
+        },
+        {
+          "frame": 125,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.69737
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.81152
+            }
+          ]
+        },
+        {
+          "frame": 126,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.68421
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.81409
+            }
+          ]
+        },
+        {
+          "frame": 127,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": 60,
+              "visibility": 0.67461
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.81688
+            }
+          ]
+        },
+        {
+          "frame": 128,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": null,
+              "visibility": 0.68329
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.81988
+            }
+          ]
+        },
+        {
+          "frame": 129,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": null,
+              "visibility": 0.66536
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.82609
+            }
+          ]
+        },
+        {
+          "frame": 130,
+          "objects": [
+            {
+              "truth_id": 84,
+              "track_id": null,
+              "visibility": 0.65986
+            },
+            {
+              "truth_id": 87,
+              "track_id": null,
+              "visibility": 0.83519
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-07.jpg"
+    },
+    {
+      "event_id": "cross-08",
+      "condition": "cross",
+      "ids": [
+        2,
+        89
+      ],
+      "start": 130,
+      "end": 145,
+      "context_frames": [
+        110,
+        130,
+        165
+      ],
+      "source": "original",
+      "proposal_overlap": 0.14439655172413793,
+      "frame_assignments": [
+        {
+          "frame": 130,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 37,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.74626
+            }
+          ]
+        },
+        {
+          "frame": 130,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 37,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": null,
+              "visibility": 0.74626
+            }
+          ]
+        },
+        {
+          "frame": 131,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.74441
+            }
+          ]
+        },
+        {
+          "frame": 132,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.74225
+            }
+          ]
+        },
+        {
+          "frame": 133,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.74725
+            }
+          ]
+        },
+        {
+          "frame": 134,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.75971
+            }
+          ]
+        },
+        {
+          "frame": 135,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.75471
+            }
+          ]
+        },
+        {
+          "frame": 136,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.75843
+            }
+          ]
+        },
+        {
+          "frame": 137,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.76667
+            }
+          ]
+        },
+        {
+          "frame": 138,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 37,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 14,
+              "visibility": 0.76196
+            }
+          ]
+        },
+        {
+          "frame": 139,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 37,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 14,
+              "visibility": 0.77578
+            }
+          ]
+        },
+        {
+          "frame": 140,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 14,
+              "visibility": 0.78147
+            }
+          ]
+        },
+        {
+          "frame": 141,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.78647
+            }
+          ]
+        },
+        {
+          "frame": 142,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 14,
+              "visibility": 0.78833
+            }
+          ]
+        },
+        {
+          "frame": 143,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 14,
+              "visibility": 0.78337
+            }
+          ]
+        },
+        {
+          "frame": 144,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 14,
+              "visibility": 0.77906
+            }
+          ]
+        },
+        {
+          "frame": 145,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 55,
+              "visibility": 1.0
+            },
+            {
+              "truth_id": 89,
+              "track_id": 37,
+              "visibility": 0.78086
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-08.jpg"
+    },
+    {
+      "event_id": "cross-09",
+      "condition": "cross",
+      "ids": [
+        60,
+        70
+      ],
+      "start": 145,
+      "end": 160,
+      "context_frames": [
+        125,
+        145,
+        180
+      ],
+      "source": "original",
+      "proposal_overlap": 0.246455938697318,
+      "frame_assignments": [
+        {
+          "frame": 145,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 51,
+              "visibility": 0.5526
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73262
+            }
+          ]
+        },
+        {
+          "frame": 145,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 51,
+              "visibility": 0.5526
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73262
+            }
+          ]
+        },
+        {
+          "frame": 146,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.56131
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.72059
+            }
+          ]
+        },
+        {
+          "frame": 147,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.56703
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.72906
+            }
+          ]
+        },
+        {
+          "frame": 148,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 51,
+              "visibility": 0.57377
+            },
+            {
+              "truth_id": 70,
+              "track_id": 64,
+              "visibility": 0.72897
+            }
+          ]
+        },
+        {
+          "frame": 149,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.57948
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73685
+            }
+          ]
+        },
+        {
+          "frame": 150,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.5852
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.72693
+            }
+          ]
+        },
+        {
+          "frame": 151,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.59663
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73083
+            }
+          ]
+        },
+        {
+          "frame": 152,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.60056
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73224
+            }
+          ]
+        },
+        {
+          "frame": 153,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.6074
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.72836
+            }
+          ]
+        },
+        {
+          "frame": 154,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.6104
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73363
+            }
+          ]
+        },
+        {
+          "frame": 155,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.61733
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.72967
+            }
+          ]
+        },
+        {
+          "frame": 156,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.62614
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73501
+            }
+          ]
+        },
+        {
+          "frame": 157,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.62436
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73256
+            }
+          ]
+        },
+        {
+          "frame": 158,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.62482
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73244
+            }
+          ]
+        },
+        {
+          "frame": 159,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.62136
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73381
+            }
+          ]
+        },
+        {
+          "frame": 160,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.62126
+            },
+            {
+              "truth_id": 70,
+              "track_id": 39,
+              "visibility": 0.73381
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-09.jpg"
+    },
+    {
+      "event_id": "cross-10",
+      "condition": "cross",
+      "ids": [
+        60,
+        71
+      ],
+      "start": 160,
+      "end": 175,
+      "context_frames": [
+        140,
+        160,
+        195
+      ],
+      "source": "original",
+      "proposal_overlap": 0.28448275862068967,
+      "frame_assignments": [
+        {
+          "frame": 160,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.62126
+            },
+            {
+              "truth_id": 71,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 160,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.62126
+            },
+            {
+              "truth_id": 71,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 161,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.6296
+            },
+            {
+              "truth_id": 71,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 162,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.63082
+            },
+            {
+              "truth_id": 71,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 163,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.64487
+            },
+            {
+              "truth_id": 71,
+              "track_id": 39,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 164,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.6503
+            },
+            {
+              "truth_id": 71,
+              "track_id": 39,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 165,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.66445
+            },
+            {
+              "truth_id": 71,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 166,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.66998
+            },
+            {
+              "truth_id": 71,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 167,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.68468
+            },
+            {
+              "truth_id": 71,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 168,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.6918
+            },
+            {
+              "truth_id": 71,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 169,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.70529
+            },
+            {
+              "truth_id": 71,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 170,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.7126
+            },
+            {
+              "truth_id": 71,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 171,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.71831
+            },
+            {
+              "truth_id": 71,
+              "track_id": 57,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 172,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.72403
+            },
+            {
+              "truth_id": 71,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 173,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.72974
+            },
+            {
+              "truth_id": 71,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 174,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.73546
+            },
+            {
+              "truth_id": 71,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 175,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 0.74117
+            },
+            {
+              "truth_id": 71,
+              "track_id": 62,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/cross-10.jpg"
+    },
+    {
+      "event_id": "pause-01",
+      "condition": "pause",
+      "ids": [
+        1
+      ],
+      "start": 181,
+      "end": 196,
+      "context_frames": [
+        171,
+        210,
+        250
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 181,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 182,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 183,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 184,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 185,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 186,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 187,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.8623
+            }
+          ]
+        },
+        {
+          "frame": 188,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.8623
+            }
+          ]
+        },
+        {
+          "frame": 189,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.8623
+            }
+          ]
+        },
+        {
+          "frame": 190,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.8623
+            }
+          ]
+        },
+        {
+          "frame": 191,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.8623
+            }
+          ]
+        },
+        {
+          "frame": 192,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 193,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 194,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 195,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 0.86096
+            }
+          ]
+        },
+        {
+          "frame": 196,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 87,
+              "visibility": 0.86096
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/pause-01.jpg"
+    },
+    {
+      "event_id": "pause-02",
+      "condition": "pause",
+      "ids": [
+        4
+      ],
+      "start": 406,
+      "end": 421,
+      "context_frames": [
+        396,
+        435,
+        475
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 406,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 407,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 408,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 409,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 410,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 411,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 412,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 413,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 414,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 415,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 416,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 417,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 418,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 419,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 420,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        },
+        {
+          "frame": 421,
+          "objects": [
+            {
+              "truth_id": 4,
+              "track_id": 168,
+              "visibility": 0.86179
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/pause-02.jpg"
+    },
+    {
+      "event_id": "pause-03",
+      "condition": "pause",
+      "ids": [
+        5
+      ],
+      "start": 306,
+      "end": 321,
+      "context_frames": [
+        296,
+        335,
+        375
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 306,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": null,
+              "visibility": 0.62094
+            }
+          ]
+        },
+        {
+          "frame": 307,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": null,
+              "visibility": 0.62455
+            }
+          ]
+        },
+        {
+          "frame": 308,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": null,
+              "visibility": 0.62816
+            }
+          ]
+        },
+        {
+          "frame": 309,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": null,
+              "visibility": 0.62816
+            }
+          ]
+        },
+        {
+          "frame": 310,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": 143,
+              "visibility": 0.63177
+            }
+          ]
+        },
+        {
+          "frame": 311,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": null,
+              "visibility": 0.63177
+            }
+          ]
+        },
+        {
+          "frame": 312,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": null,
+              "visibility": 0.63177
+            }
+          ]
+        },
+        {
+          "frame": 313,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": 143,
+              "visibility": 0.63177
+            }
+          ]
+        },
+        {
+          "frame": 314,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": 143,
+              "visibility": 0.63177
+            }
+          ]
+        },
+        {
+          "frame": 315,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": 143,
+              "visibility": 0.62816
+            }
+          ]
+        },
+        {
+          "frame": 316,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": 143,
+              "visibility": 0.62816
+            }
+          ]
+        },
+        {
+          "frame": 317,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": 143,
+              "visibility": 0.62816
+            }
+          ]
+        },
+        {
+          "frame": 318,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": 143,
+              "visibility": 0.62681
+            }
+          ]
+        },
+        {
+          "frame": 319,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": 143,
+              "visibility": 0.62455
+            }
+          ]
+        },
+        {
+          "frame": 320,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": 143,
+              "visibility": 0.62455
+            }
+          ]
+        },
+        {
+          "frame": 321,
+          "objects": [
+            {
+              "truth_id": 5,
+              "track_id": null,
+              "visibility": 0.62319
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/pause-03.jpg"
+    },
+    {
+      "event_id": "pause-04",
+      "condition": "pause",
+      "ids": [
+        60
+      ],
+      "start": 461,
+      "end": 476,
+      "context_frames": [
+        451,
+        490,
+        530
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 461,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 462,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 463,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 464,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 465,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 466,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 467,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 468,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 469,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 470,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 471,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 472,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 473,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 474,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 475,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 476,
+          "objects": [
+            {
+              "truth_id": 60,
+              "track_id": 207,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/pause-04.jpg"
+    },
+    {
+      "event_id": "pause-05",
+      "condition": "pause",
+      "ids": [
+        62
+      ],
+      "start": 186,
+      "end": 201,
+      "context_frames": [
+        176,
+        215,
+        255
+      ],
+      "source": "original",
+      "frame_assignments": [
+        {
+          "frame": 186,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 187,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 188,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 189,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 190,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 191,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 192,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 193,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 194,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": 78,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 195,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 196,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 197,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 198,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 199,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 200,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        },
+        {
+          "frame": 201,
+          "objects": [
+            {
+              "truth_id": 62,
+              "track_id": null,
+              "visibility": 0.73762
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/pause-05.jpg"
+    },
+    {
+      "event_id": "light-01",
+      "condition": "light",
+      "ids": [
+        2
+      ],
+      "start": 95,
+      "end": 110,
+      "context_frames": [
+        85,
+        100,
+        120
+      ],
+      "source": "gain-stress",
+      "gain_change_frame": 100,
+      "gain": 0.6,
+      "frame_assignments": [
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 95,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 37,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 96,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 35,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 97,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 35,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 98,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 37,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 99,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 37,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 100,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 101,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 102,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 103,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 107,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/light-01.jpg"
+    },
+    {
+      "event_id": "light-02",
+      "condition": "light",
+      "ids": [
+        2
+      ],
+      "start": 195,
+      "end": 210,
+      "context_frames": [
+        185,
+        200,
+        220
+      ],
+      "source": "gain-stress",
+      "gain_change_frame": 200,
+      "gain": 1.3,
+      "frame_assignments": [
+        {
+          "frame": 200,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 195,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 196,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 86,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 197,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 86,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 198,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 86,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 199,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": 86,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 200,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 201,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 202,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 203,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 204,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 205,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 206,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 207,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 208,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 209,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 210,
+          "objects": [
+            {
+              "truth_id": 2,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/light-02.jpg"
+    },
+    {
+      "event_id": "light-03",
+      "condition": "light",
+      "ids": [
+        1
+      ],
+      "start": 295,
+      "end": 310,
+      "context_frames": [
+        285,
+        300,
+        320
+      ],
+      "source": "gain-stress",
+      "gain_change_frame": 300,
+      "gain": 0.65,
+      "frame_assignments": [
+        {
+          "frame": 300,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 295,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 190,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 296,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 190,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 297,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 193,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 298,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 193,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 299,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 190,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 300,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 301,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 302,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 303,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 304,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 305,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 306,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 307,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": null,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 308,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 309,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 310,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/light-03.jpg"
+    },
+    {
+      "event_id": "light-04",
+      "condition": "light",
+      "ids": [
+        1
+      ],
+      "start": 395,
+      "end": 410,
+      "context_frames": [
+        385,
+        400,
+        420
+      ],
+      "source": "gain-stress",
+      "gain_change_frame": 400,
+      "gain": 1.25,
+      "frame_assignments": [
+        {
+          "frame": 400,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 395,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 396,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 397,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 398,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 399,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 400,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 401,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 402,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 403,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 180,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 404,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 405,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 406,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 407,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 408,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 409,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 410,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/light-04.jpg"
+    },
+    {
+      "event_id": "light-05",
+      "condition": "light",
+      "ids": [
+        1
+      ],
+      "start": 495,
+      "end": 510,
+      "context_frames": [
+        485,
+        500,
+        520
+      ],
+      "source": "gain-stress",
+      "gain_change_frame": 500,
+      "gain": 0.7,
+      "frame_assignments": [
+        {
+          "frame": 500,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 495,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 496,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 497,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 498,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 499,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 500,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 501,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 502,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 503,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 504,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 505,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 408,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 506,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 408,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 507,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 408,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 508,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 298,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 509,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 408,
+              "visibility": 1.0
+            }
+          ]
+        },
+        {
+          "frame": 510,
+          "objects": [
+            {
+              "truth_id": 1,
+              "track_id": 408,
+              "visibility": 1.0
+            }
+          ]
+        }
+      ],
+      "review_image": "reports/manual-review/light-05.jpg"
+    }
+  ]
+}

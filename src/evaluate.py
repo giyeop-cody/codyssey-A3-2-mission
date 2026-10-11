@@ -9,7 +9,8 @@
   - ID Switch: 동일 truth 객체에 배정된 track ID 가 바뀌고 그 ID 가 5프레임 이상
     유지되면 1회.
   - 추적 실패: 객체가 화면에 존재하나 10프레임 이상 미검출/미배정 → 재검출 시점에
-    1회(사건 기준). 영상 끝까지 재검출이 없는 트레일링 구간도 1회로 센다
+    1회(사건 기준). 10프레임째 즉시 계수하므로 이후 가림/퇴장으로 지워지지 않는다.
+    영상 끝까지 재검출이 없는 트레일링 구간은 전체 사건의 부분집합이다
     (studylog E6 이 발견한 원본 과소계수 보정).
   - 가림 ≥50% 프레임은 추적 실패에서 제외(합성 영상에서는 두 disc 가 겹쳐도 둘 다
     검출되어 제외가 발동하지 않음 — E6 と 같은 관찰. 발동 횟수를 함께 기록한다).
@@ -61,42 +62,52 @@ def _measure(frames, truth, occl, det_seq, match):
     n_obj = len(truth[0])
     last = {k: None for k in range(n_obj)}
     pend = {k: 0 for k in range(n_obj)}
+    pending_id = {k: None for k in range(n_obj)}
     miss_run = {k: 0 for k in range(n_obj)}
     switches = fails = trailing = excluded = 0
     eligible = missed = 0
     for f, (dets, tp) in enumerate(zip(det_seq, truth)):
         tracks = tr.update([(b[0], b[1], b[2], b[3], 1.0) for b in dets])
-        cur = {t.id: np.array(t.center) for t in tracks}
+        # Retained tracks with missed>0 are predictions, not current detections.
+        cur = {t.id: np.array(t.center) for t in tracks if t.missed == 0}
+        # One detected track must not explain two different ground-truth objects.
+        assignments, used = {}, set()
+        candidates = sorted((float(np.linalg.norm(center - np.array(g))), k, j)
+                            for k, g in enumerate(tp) if occl[f][k] < OCCL_EXCL
+                            for j, center in cur.items())
+        for distance, k, j in candidates:
+            if distance <= MATCH_DIST and k not in assignments and j not in used:
+                assignments[k] = j
+                used.add(j)
         for k, g in enumerate(tp):
             g = np.array(g)
             if occl[f][k] >= OCCL_EXCL:
                 excluded += 1
                 miss_run[k] = 0
+                pend[k], pending_id[k] = 0, None
                 continue
             eligible += 1
-            if not cur:
+            if k not in assignments:
                 missed += 1
                 miss_run[k] += 1
+                if miss_run[k] == FAIL_RUN:
+                    fails += 1
+                pend[k], pending_id[k] = 0, None
                 continue
-            j = min(cur, key=lambda i: np.linalg.norm(cur[i] - g))
-            if np.linalg.norm(cur[j] - g) > MATCH_DIST:
-                missed += 1
-                miss_run[k] += 1
-                continue
-            if miss_run[k] >= FAIL_RUN:
-                fails += 1
+            j = assignments[k]
             miss_run[k] = 0
             if last[k] is None:
                 last[k] = j
                 continue
             if j != last[k]:
-                pend[k] += 1
+                pend[k] = pend[k] + 1 if pending_id[k] == j else 1
+                pending_id[k] = j
                 if pend[k] >= SW_HOLD:
                     switches += 1
                     last[k] = j
                     pend[k] = 0
             else:
-                pend[k] = 0
+                pend[k], pending_id[k] = 0, None
     for k in range(n_obj):
         if miss_run[k] >= FAIL_RUN:
             trailing += 1
@@ -271,7 +282,7 @@ def measurement_log(out="reports"):
     import csv
     p = out / "measurement-log.csv"
     with p.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cols)
+        w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
     return str(p)

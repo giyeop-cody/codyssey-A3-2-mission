@@ -3497,7 +3497,7 @@
         "eligible_object_frames": 32,
         "excluded_object_frames": 0
       },
-      "visual_observation": "White foreground target changes T33 to T29 for 6 frames; rear dark target missed.",
+      "visual_observation": "G80 has T33 at 115, T29 at 123–124, 128 and 130, with T33 at 129 and intervening misses; no new ID persists for 5 consecutive frames. G3 is missed for all 16 frames (one failure event).",
       "review_image_sha256": "482233ec08fbd67173b48301f366d6db3c95e34afa09f5a459639de920de6196"
     },
     {
@@ -4035,7 +4035,7 @@
         "eligible_object_frames": 32,
         "excluded_object_frames": 0
       },
-      "visual_observation": "Blonde head detected only at 142\u2013144; blue-suit ID changes for 6 frames.",
+      "visual_observation": "Blonde head detected only at 142–144; blue-suit ID changes for 6 frames.",
       "review_image_sha256": "8c716479b58f3526ed849844a909d965f818f4ed4bb55f835dd48aa22d362e69"
     },
     {

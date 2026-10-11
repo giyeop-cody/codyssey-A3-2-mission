@@ -15,15 +15,71 @@
       "26 passed in 1.08s"
     ]
   },
-  "verification_scope": "26 tests 통과. 10프레임 실패 사건은 임계에 도달한 순간 기록해 이후 가림/퇴장으로 삭제되지 않게 수정했다. 합성30시도 전체 재실행: single5.500%,cross7.523%,pause23.336%,light9.000% 미검출 객체-프레임 비율. 공개 실제 영상 MOT17-11/04 각20초도 별도로 실행했다. GUI pause/resume/snapshot/quit와 입력30FPS 보존을 실제COCOA 창에서 확인했다. 수동30사건 측정은 미완료다.",
+  "verification_scope": "이전 26 tests·합성30시도·MOT17-04/11 각20초 자동 진단·Mac GUI 증거를 보존한다. 20초 스트림 내 선택 16프레임 사건 30개(10/10/5/5)의 기존 Codex 시각 검토를 재계수하고 worksheet에 반영했다. single switch3/failure0/miss23/160, cross2/12/213/317(가림제외3), pause0/3/55/80, light1/2/31/80이다. cross-06은 새ID 5프레임 연속 조건을 만족하지 않아 switch0이다. 군중 속 단일 대상과 디지털 gain 조명 스트레스이며, 학습자 본인의 수동 측정·물리 조명 변화·정지 후 재이동을 모두 검증했다고 주장하지 않는다.",
   "all_requirements_certified": false,
   "remaining": [
     {
       "mission": "A3-2",
-      "type": "manual_protocol_incomplete",
-      "issue": "Hugging Face 실제 MOT17 11/04 장면 각20초와 정답을 수집해 자동 측정했다. 원문 요구 10/10/5/5 조건별 수동 사건 기록은 미완료이며 물리적 조명 변화/정지·재이동 5회씩을 확인했다고 주장하지 않는다.",
-      "next": "reports/manual-event-worksheet.csv의 30개 미측정 행을 적격 실제 장면과 프레임 단위 관찰로 채워야 한다. 자동 결과를 수동 결과로 바꾸지 않는다."
+      "type": "manual_protocol_qualification",
+      "issue": "30개 사건 기록은 채웠으나 single은 군중 속 단일 대상, light는 디지털 gain이며 pause는 정지 후 재이동을 확인하지 않았다. 학습자 본인 수동 측정은 아니다.",
+      "next": "400프레임 보충 시각 검토와 protocol-audit.json을 참조한다. 원문이 명시하지 않은 물리 조명·고립 장면·별도 재이동을 추가 필수 조건으로 단정하지 않는다. 학습자 본인의 경험을 Codex 관찰로 인증하지 않는다."
     }
   ],
-  "verification_scope_complete": false
+  "verification_scope_complete": false,
+  "current_platform_tests": {
+    "mission": "A3-2",
+    "exit_code": 0,
+    "summary": [
+      "..........................                                               [100%]",
+      "26 passed in 21.55s"
+    ],
+    "counts": {
+      "passed": 26
+    },
+    "date": "2026-10-12",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "scope": "Current platform pytest only; archived training and GUI evidence is separate."
+  },
+  "current_protocol_review": "reports/manual-review/pause-context-review.json",
+  "publication_review": {
+    "date": "2026-10-12",
+    "artifact_review_passed": true,
+    "blocking_issues": [],
+    "documented_limits": [
+      {
+        "type": "observation_scope",
+        "issue": "30 selected events were visually reviewed by Codex, using crowd targets and digital gain. Personal learner experience is not attested.",
+        "resolution": "Retain reviewer, frame traces, image hashes and acquisition labels. Physical lamps, isolated scenes and explicit resumption are not extra mandatory clauses. Supplement learner personal observation when submitting personal-experience assessment.",
+        "evidence": [
+          "reports/manual-review/reviewed.json",
+          "reports/manual-review/protocol-audit.json",
+          "reports/manual-review/pause-context-review.json"
+        ]
+      }
+    ],
+    "test_counts": {
+      "passed": 26
+    },
+    "gate_commands": [
+      {
+        "mission": "A3-2",
+        "command": "scripts/count_reviewed_events.py",
+        "exit_code": 0,
+        "log": "reports\\current-verification\\A3-2-count_reviewed_events-gate.log",
+        "summary": [
+          "30 reviewed events: correction traces, threshold counts, aggregate rates and image hashes verified"
+        ]
+      },
+      {
+        "mission": "A3-2",
+        "command": "scripts/audit_review_protocol.py",
+        "exit_code": 0,
+        "log": "reports\\current-verification\\A3-2-audit_review_protocol-gate.log",
+        "summary": [
+          "{\"source_gt_sha256\": \"9831bce704796e8c9e062daa5e814473a7504556c6caa4f054d6f8ca8401ab3d\", \"reviewer\": \"Codex frame-by-frame visual review of 30 contact sheets, assisted by automatic proposals; not a human learner self-measurement\", \"duration_seconds\": 20, \"counts_by_condition\": {\"single\": 10, \"cross\": 10, \"pause\": 5, \"light\": 5}, \"pause_diagnostics\": [{\"event_id\": \"pause-01\", \"truth_id\": 1, \"context_frame_range\": [171, 250], \"frame_count\": 80, \"missing_frames\": 0, \"center_displacement_px\": 20.65187642806338, \"consecutive_step_px\": {\"min\": 0.0, \"median\": 0.0, \"max\": 2.0}, \"stop_and_resume_visually_certified\": false}, {\"event_id\": \"pause-02\", \"truth_id\": 4, \"context_frame_range\": [396, 475], \"frame_count\": 80, \"missing_frames\": 0, \"center_displacement_px\": 16.507574019219177, \"consecutive_step_px\": {\"min\": 0.0, \"median\": 0.0, \"max\": 1.118033988749895}, \"stop_and_resume_visually_certified\": false}, {\"event_id\": \"pause-03\", \"truth_id\": 5, \"context_frame_range\": [296, 375], \"frame_count\": 80, \"missing_frames\": 0, \"center_displacement_px\": 36.124783736376884, \"consecutive_step_px\": {\"min\": 0.0, \"median\": 1.0, \"max\": 2.23606797749979}, \"stop_and_resume_visually_certified\": false}, {\"event_id\": \"pause-04\", \"truth_id\": 60, \"context_frame_range\": [451, 530], \"frame_count\": 80, \"missing_frames\": 0, \"center_displacement_px\": 15.508062419270823, \"consecutive_step_px\": {\"min\": 0.0, \"median\": 0.5, \"max\": 1.5}, \"stop_and_resume_visually_certified\": false}, {\"event_id\": \"pause-05\", \"truth_id\": 62, \"context_frame_range\": [176, 255], \"frame_count\": 80, \"missing_frames\": 0, \"center_displacement_px\": 17.804493814764857, \"consecutive_step_px\": {\"min\": 0.0, \"median\": 0.0, \"max\": 2.0}, \"stop_and_resume_visually_certified\": false}], \"required_next_steps\": [\"Record the visual qualification of pause candidates and expand context if temporary stopping is ambiguous.\", \"Retain crowd-source qualification for single-target events; the original does not explicitly require an isolated scene.\", \"Keep digital gain labelled as lighting stress; the original does not explicitly require a physical lamp test.\", \"Learner must perform and attest their own manual observation if personal experience is required; Codex cannot attest it.\"], \"original_protocol_note\": \"Original requires temporary stopping and manual observation; physical lamps, isolated scenes and a separately demonstrated resumption are not explicit requirements.\", \"all_requirements_certified\": false, \"scope\": \"Protocol evidence audit only; counting and image integrity are independently checked.\"}"
+        ]
+      }
+    ],
+    "scope": "Implementation, retained artifact integrity and original-question coverage; not a personal-ability certification or a new full training run."
+  }
 }

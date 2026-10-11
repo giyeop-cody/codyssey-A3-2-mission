@@ -1,0 +1,107 @@
+{
+  "source_gt_sha256": "9831bce704796e8c9e062daa5e814473a7504556c6caa4f054d6f8ca8401ab3d",
+  "reviewer": "Codex frame-by-frame visual review of 30 contact sheets, assisted by automatic proposals; not a human learner self-measurement",
+  "duration_seconds": 20,
+  "counts_by_condition": {
+    "single": 10,
+    "cross": 10,
+    "pause": 5,
+    "light": 5
+  },
+  "pause_diagnostics": [
+    {
+      "event_id": "pause-01",
+      "truth_id": 1,
+      "context_frame_range": [
+        171,
+        250
+      ],
+      "frame_count": 80,
+      "missing_frames": 0,
+      "center_displacement_px": 20.65187642806338,
+      "consecutive_step_px": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 2.0
+      },
+      "stop_and_resume_visually_certified": false
+    },
+    {
+      "event_id": "pause-02",
+      "truth_id": 4,
+      "context_frame_range": [
+        396,
+        475
+      ],
+      "frame_count": 80,
+      "missing_frames": 0,
+      "center_displacement_px": 16.507574019219177,
+      "consecutive_step_px": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 1.118033988749895
+      },
+      "stop_and_resume_visually_certified": false
+    },
+    {
+      "event_id": "pause-03",
+      "truth_id": 5,
+      "context_frame_range": [
+        296,
+        375
+      ],
+      "frame_count": 80,
+      "missing_frames": 0,
+      "center_displacement_px": 36.124783736376884,
+      "consecutive_step_px": {
+        "min": 0.0,
+        "median": 1.0,
+        "max": 2.23606797749979
+      },
+      "stop_and_resume_visually_certified": false
+    },
+    {
+      "event_id": "pause-04",
+      "truth_id": 60,
+      "context_frame_range": [
+        451,
+        530
+      ],
+      "frame_count": 80,
+      "missing_frames": 0,
+      "center_displacement_px": 15.508062419270823,
+      "consecutive_step_px": {
+        "min": 0.0,
+        "median": 0.5,
+        "max": 1.5
+      },
+      "stop_and_resume_visually_certified": false
+    },
+    {
+      "event_id": "pause-05",
+      "truth_id": 62,
+      "context_frame_range": [
+        176,
+        255
+      ],
+      "frame_count": 80,
+      "missing_frames": 0,
+      "center_displacement_px": 17.804493814764857,
+      "consecutive_step_px": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 2.0
+      },
+      "stop_and_resume_visually_certified": false
+    }
+  ],
+  "required_next_steps": [
+    "Record the visual qualification of pause candidates and expand context if temporary stopping is ambiguous.",
+    "Retain crowd-source qualification for single-target events; the original does not explicitly require an isolated scene.",
+    "Keep digital gain labelled as lighting stress; the original does not explicitly require a physical lamp test.",
+    "Learner must perform and attest their own manual observation if personal experience is required; Codex cannot attest it."
+  ],
+  "original_protocol_note": "Original requires temporary stopping and manual observation; physical lamps, isolated scenes and a separately demonstrated resumption are not explicit requirements.",
+  "all_requirements_certified": false,
+  "scope": "Protocol evidence audit only; counting and image integrity are independently checked."
+}

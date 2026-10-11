@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-12",
+  "reviewer": "Codex visual inspection of five complete 80-frame fixed-crop contact sheets",
+  "scope": "Supplementary qualification evidence, separate from the retained 16-frame tracking counts; not learner self-attestation.",
+  "observations": [
+    {
+      "event_id": "pause-01",
+      "review_image": "reports/manual-review/pause-context/pause-01.jpg",
+      "sha256": "dba575ca27d30c409874a3e0bd04543da0470ff29801f5430515f59513d7281e",
+      "visual_observation": "G1 stands near the cone, checks an object and turns his head; posture and arm changes are visible. No sustained walking interval is demonstrated in these 80 frames.",
+      "stop_resume_transition_certified": false
+    },
+    {
+      "event_id": "pause-02",
+      "review_image": "reports/manual-review/pause-context/pause-02.jpg",
+      "sha256": "920f4ae153148b1e448409603cc67b9a8545cacfaf04fbbb833c317c344c39b2",
+      "visual_observation": "G4 remains beside the parked motorcycles while surrounding pedestrians pass. Small pose changes are visible; this context does not establish a complete stop/resume transition.",
+      "stop_resume_transition_certified": false
+    },
+    {
+      "event_id": "pause-03",
+      "review_image": "reports/manual-review/pause-context/pause-03.jpg",
+      "sha256": "56aaae5f3a68abec72ecc3d52e82ee45854c13eb54df5e223ebff04dccf5b002",
+      "visual_observation": "G5 stands against the wall and changes head/arm posture. The fixed crop shows small displacement, without an unambiguous walking-to-stop-to-walking transition.",
+      "stop_resume_transition_certified": false
+    },
+    {
+      "event_id": "pause-04",
+      "review_image": "reports/manual-review/pause-context/pause-04.jpg",
+      "sha256": "dcae75938e9e3b54adb3b394ef7139a8005030b1eb9e10bc1d29442da2f2e5b4",
+      "visual_observation": "G60 remains near the crowd, with pedestrians occluding parts of the view. No complete stop/resume transition can be certified from this context.",
+      "stop_resume_transition_certified": false
+    },
+    {
+      "event_id": "pause-05",
+      "review_image": "reports/manual-review/pause-context/pause-05.jpg",
+      "sha256": "31695fa757b63b0c3117c11d2128337f75940928daa6be0247d8da5e2fd5ba40",
+      "visual_observation": "G62 remains near the bright obstruction; lower-body detail is obscured. Stationary appearance is visible but complete motion transitions are not certified.",
+      "stop_resume_transition_certified": false
+    }
+  ]
+}

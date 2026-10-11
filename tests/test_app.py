@@ -5,9 +5,17 @@ Q1(구현·실행) 의 대화형 GUI(q/s/p·웹캠) 는 헤드리스 환경에�
 자동 검증한다 — '산출물을 믿지 말고' 재검증의 일환.
 """
 import numpy as np
+import pytest
 
 from src.app import make_state, process_frame
 from src.reid import orb_match
+
+@pytest.fixture(scope='module')
+def validation_video(tmp_path_factory):
+    from conftest import synth
+    path = tmp_path_factory.mktemp('video') / 'validation.mp4'
+    synth.write_validation_video(path)
+    return str(path)
 
 
 def _video_frames(path, max_frames=60):
@@ -23,11 +31,11 @@ def _video_frames(path, max_frames=60):
     cap.release()
 
 
-def test_process_frame_pipeline_runs_and_tracks():
+def test_process_frame_pipeline_runs_and_tracks(validation_video):
     state = make_state(reference=None)
     total_tracks = 0
     fps_seen = []
-    for f in _video_frames("data/validation.mp4"):
+    for f in _video_frames(validation_video):
         out, tracks, fps, found = process_frame(f, state)
         # 반환 프레임은 입력과 동일 shape/타입(BGR)
         assert out.shape == f.shape and out.dtype == f.dtype
@@ -49,12 +57,13 @@ def test_reid_found_logic_target_detected_branch():
     assert r_miss["found"] is False
 
 
-def test_process_frame_with_reference_exercises_found_branch():
+def test_process_frame_with_reference_exercises_found_branch(validation_video):
     # reference 가 주어지면 found 플래그가 계산되어 반환된다(ref 없음과 구분)
     import cv2
-    cap = cv2.VideoCapture("data/validation.mp4")
+    cap = cv2.VideoCapture(validation_video)
     ok, frame = cap.read()
     cap.release()
+    assert ok, 'Generated validation video must decode successfully'
     tex = (np.random.rand(140, 140) * 255).astype(np.uint8)
     # reference PNG 를 임시 파일로 만들어 make_state 가 로드하게 함
     import pathlib, tempfile

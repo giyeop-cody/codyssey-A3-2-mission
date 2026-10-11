@@ -34,7 +34,7 @@ One source frame counted once. New ID >=5 consecutive eligible frames; visible m
 |[cross-03](cross-03.jpg)|[83, 89]|100–115|1|1|Foreground white-shirt target changes ID for 5 frames; blonde target missed.|
 |[cross-04](cross-04.jpg)|[85, 88]|100–115|0|2|Both visible overlapping targets are missed for 16 frames.|
 |[cross-05](cross-05.jpg)|[87, 89]|100–115|0|2|Crowd overlap; third-person boxes cannot count as target detections.|
-|[cross-06](cross-06.jpg)|[3, 80]|115–130|0|1|White foreground target changes T33 to T29 for 6 frames; rear dark target missed.|
+|[cross-06](cross-06.jpg)|[3, 80]|115–130|0|1|G80 has T33 at 115, T29 at 123–124, 128 and 130, with T33 at 129 and intervening misses; no new ID persists for 5 consecutive frames. G3 is missed for all 16 frames (one failure event).|
 |[cross-07](cross-07.jpg)|[84, 87]|115–130|0|1|Rear shoulders detected; foreground jersey target missed.|
 |[cross-08](cross-08.jpg)|[2, 89]|130–145|1|1|Blonde head detected only at 142–144; blue-suit ID changes for 6 frames.|
 |[cross-09](cross-09.jpg)|[60, 70]|145–160|0|1|Standing rear target missed; hat/shoe boxes belong to foreground walker.|

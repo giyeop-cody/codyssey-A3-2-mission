@@ -100,3 +100,10 @@ MISSION_STRICT=1 python -m pytest -q  # + single/cross 재계산 대조(불일�
 ## 2026-10-11 원문 재검증
 
 [독립 재검증 기록](docs/independent-reverification.md). 미검증/원문 충돌이 남아 전체 충족 판정과 커밋·푸시는 보류했다.
+
+
+## 2026-10-12 현재 판정
+
+이전 26 tests·합성30시도·MOT17-04/11 각20초 자동 진단·Mac GUI 증거를 보존한다. 20초 스트림 내 선택 16프레임 사건 30개(10/10/5/5)의 기존 Codex 시각 검토를 재계수하고 worksheet에 반영했다. single switch3/failure0/miss23/160, cross2/12/213/317(가림제외3), pause0/3/55/80, light1/2/31/80이다. cross-06은 새ID 5프레임 연속 조건을 만족하지 않아 switch0이다. 군중 속 단일 대상과 디지털 gain 조명 스트레스이며, 학습자 본인의 수동 측정·물리 조명 변화·정지 후 재이동을 모두 검증했다고 주장하지 않는다.
+
+[Windows 재검증](docs/15-current-platform-verification.md)

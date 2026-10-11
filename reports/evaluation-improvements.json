@@ -1,0 +1,399 @@
+{
+  "reid": {
+    "orb_default": [
+      {
+        "condition": "front",
+        "kp_extracted": 209,
+        "kp_matched": 165,
+        "match_rate": 0.7895,
+        "inliers": 165
+      },
+      {
+        "condition": "30deg",
+        "kp_extracted": 209,
+        "kp_matched": 64,
+        "match_rate": 0.3062,
+        "inliers": 29
+      },
+      {
+        "condition": "60deg",
+        "kp_extracted": 209,
+        "kp_matched": 66,
+        "match_rate": 0.3158,
+        "inliers": 34
+      },
+      {
+        "condition": "30pct occlusion",
+        "kp_extracted": 209,
+        "kp_matched": 93,
+        "match_rate": 0.445,
+        "inliers": 90
+      },
+      {
+        "condition": "50pct occlusion",
+        "kp_extracted": 209,
+        "kp_matched": 24,
+        "match_rate": 0.1148,
+        "inliers": 19
+      },
+      {
+        "condition": "blur5",
+        "kp_extracted": 209,
+        "kp_matched": 28,
+        "match_rate": 0.134,
+        "inliers": 18
+      },
+      {
+        "condition": "blur11",
+        "kp_extracted": 209,
+        "kp_matched": 0,
+        "match_rate": 0.0,
+        "inliers": 0
+      },
+      {
+        "condition": "brightness",
+        "kp_extracted": 209,
+        "kp_matched": 78,
+        "match_rate": 0.3732,
+        "inliers": 72
+      },
+      {
+        "condition": "noise40",
+        "kp_extracted": 209,
+        "kp_matched": 40,
+        "match_rate": 0.1914,
+        "inliers": 11
+      },
+      {
+        "condition": "90deg",
+        "kp_extracted": 209,
+        "kp_matched": 87,
+        "match_rate": 0.4163,
+        "inliers": 60
+      }
+    ],
+    "orb_sensitive": [
+      {
+        "condition": "front",
+        "kp_extracted": 253,
+        "kp_matched": 209,
+        "match_rate": 0.8261,
+        "inliers": 209
+      },
+      {
+        "condition": "30deg",
+        "kp_extracted": 253,
+        "kp_matched": 107,
+        "match_rate": 0.4229,
+        "inliers": 54
+      },
+      {
+        "condition": "60deg",
+        "kp_extracted": 253,
+        "kp_matched": 89,
+        "match_rate": 0.3518,
+        "inliers": 46
+      },
+      {
+        "condition": "30pct occlusion",
+        "kp_extracted": 253,
+        "kp_matched": 107,
+        "match_rate": 0.4229,
+        "inliers": 103
+      },
+      {
+        "condition": "50pct occlusion",
+        "kp_extracted": 253,
+        "kp_matched": 27,
+        "match_rate": 0.1067,
+        "inliers": 20
+      },
+      {
+        "condition": "blur5",
+        "kp_extracted": 253,
+        "kp_matched": 82,
+        "match_rate": 0.3241,
+        "inliers": 33
+      },
+      {
+        "condition": "blur11",
+        "kp_extracted": 253,
+        "kp_matched": 33,
+        "match_rate": 0.1304,
+        "inliers": 17
+      },
+      {
+        "condition": "brightness",
+        "kp_extracted": 253,
+        "kp_matched": 174,
+        "match_rate": 0.6877,
+        "inliers": 164
+      },
+      {
+        "condition": "noise40",
+        "kp_extracted": 253,
+        "kp_matched": 52,
+        "match_rate": 0.2055,
+        "inliers": 14
+      },
+      {
+        "condition": "90deg",
+        "kp_extracted": 253,
+        "kp_matched": 136,
+        "match_rate": 0.5375,
+        "inliers": 106
+      }
+    ],
+    "sift": [
+      {
+        "condition": "front",
+        "kp_extracted": 71,
+        "kp_matched": 47,
+        "match_rate": 0.662,
+        "inliers": 47
+      },
+      {
+        "condition": "30deg",
+        "kp_extracted": 71,
+        "kp_matched": 32,
+        "match_rate": 0.4507,
+        "inliers": 17
+      },
+      {
+        "condition": "60deg",
+        "kp_extracted": 71,
+        "kp_matched": 35,
+        "match_rate": 0.493,
+        "inliers": 17
+      },
+      {
+        "condition": "30pct occlusion",
+        "kp_extracted": 71,
+        "kp_matched": 36,
+        "match_rate": 0.507,
+        "inliers": 36
+      },
+      {
+        "condition": "50pct occlusion",
+        "kp_extracted": 71,
+        "kp_matched": 26,
+        "match_rate": 0.3662,
+        "inliers": 20
+      },
+      {
+        "condition": "blur5",
+        "kp_extracted": 71,
+        "kp_matched": 15,
+        "match_rate": 0.2113,
+        "inliers": 15
+      },
+      {
+        "condition": "blur11",
+        "kp_extracted": 71,
+        "kp_matched": 8,
+        "match_rate": 0.1127,
+        "inliers": 0
+      },
+      {
+        "condition": "brightness",
+        "kp_extracted": 71,
+        "kp_matched": 0,
+        "match_rate": 0.0,
+        "inliers": 0
+      },
+      {
+        "condition": "noise40",
+        "kp_extracted": 71,
+        "kp_matched": 10,
+        "match_rate": 0.1408,
+        "inliers": 0
+      },
+      {
+        "condition": "90deg",
+        "kp_extracted": 71,
+        "kp_matched": 19,
+        "match_rate": 0.2676,
+        "inliers": 19
+      }
+    ]
+  },
+  "scenarios": {
+    "single": {
+      "id_switch": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "tracking_failure": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "trailing": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "occlusion_excluded": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "eligible_object_frames": {
+        "mean": 220.0,
+        "sd": 0.0,
+        "min": 220.0,
+        "max": 220.0
+      },
+      "missed_object_frames": {
+        "mean": 10.333,
+        "sd": 0.471,
+        "min": 10.0,
+        "max": 11.0
+      },
+      "failure_rate_pct": {
+        "mean": 4.697,
+        "sd": 0.214,
+        "min": 4.545454545454546,
+        "max": 5.0
+      }
+    },
+    "cross": {
+      "id_switch": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "tracking_failure": {
+        "mean": 2.0,
+        "sd": 0.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "trailing": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "occlusion_excluded": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "eligible_object_frames": {
+        "mean": 440.0,
+        "sd": 0.0,
+        "min": 440.0,
+        "max": 440.0
+      },
+      "missed_object_frames": {
+        "mean": 20.0,
+        "sd": 0.0,
+        "min": 20.0,
+        "max": 20.0
+      },
+      "failure_rate_pct": {
+        "mean": 4.545,
+        "sd": 0.0,
+        "min": 4.545454545454546,
+        "max": 4.545454545454546
+      }
+    },
+    "pause": {
+      "id_switch": {
+        "mean": 3.667,
+        "sd": 0.943,
+        "min": 3.0,
+        "max": 5.0
+      },
+      "tracking_failure": {
+        "mean": 2.0,
+        "sd": 0.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "trailing": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "occlusion_excluded": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "eligible_object_frames": {
+        "mean": 440.0,
+        "sd": 0.0,
+        "min": 440.0,
+        "max": 440.0
+      },
+      "missed_object_frames": {
+        "mean": 35.0,
+        "sd": 0.0,
+        "min": 35.0,
+        "max": 35.0
+      },
+      "failure_rate_pct": {
+        "mean": 7.955,
+        "sd": 0.0,
+        "min": 7.954545454545454,
+        "max": 7.954545454545454
+      }
+    },
+    "light": {
+      "id_switch": {
+        "mean": 1.333,
+        "sd": 1.886,
+        "min": 0.0,
+        "max": 4.0
+      },
+      "tracking_failure": {
+        "mean": 2.333,
+        "sd": 0.471,
+        "min": 2.0,
+        "max": 3.0
+      },
+      "trailing": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "occlusion_excluded": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "eligible_object_frames": {
+        "mean": 440.0,
+        "sd": 0.0,
+        "min": 440.0,
+        "max": 440.0
+      },
+      "missed_object_frames": {
+        "mean": 27.333,
+        "sd": 10.371,
+        "min": 20.0,
+        "max": 42.0
+      },
+      "failure_rate_pct": {
+        "mean": 6.212,
+        "sd": 2.357,
+        "min": 4.545454545454546,
+        "max": 9.545454545454545
+      }
+    }
+  },
+  "protocol": "3 deterministic trials per condition; object-frame failure denominators; separate from old 10/10/5/5 events"
+}

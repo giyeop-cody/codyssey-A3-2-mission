@@ -1,0 +1,9 @@
+{
+  "mission": "A3-2",
+  "command": "python -m pytest -q",
+  "exit_code": 0,
+  "summary": [
+    "...................                                                      [100%]",
+    "19 passed in 8.69s"
+  ]
+}

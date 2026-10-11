@@ -7,15 +7,19 @@ import cv2
 import numpy as np
 
 
-def orb_match(reference, current, min_inliers=10):
-    orb = cv2.ORB_create(500)
+def orb_match(reference, current, min_inliers=10, *, nfeatures=500, fast_threshold=20,
+              ratio=0.75, method="orb"):
+    if method not in {"orb", "sift"}:
+        raise ValueError(f"Unknown feature method: {method}")
+    orb = (cv2.ORB_create(nfeatures, fastThreshold=fast_threshold) if method == "orb"
+           else cv2.SIFT_create(nfeatures=nfeatures))
     k1, d1 = orb.detectAndCompute(reference, None)
     k2, d2 = orb.detectAndCompute(current, None)
     if d1 is None or d2 is None:
         return {'good': 0, 'inliers': 0, 'found': False,
-                'kp_ref': 0, 'kp_cur': 0, 'rate': 0.0}
-    ms = cv2.BFMatcher(cv2.NORM_HAMMING).knnMatch(d1, d2, k=2)
-    good = [a for a, b in ms if a.distance < .75 * b.distance]
+                'kp_ref': len(k1), 'kp_cur': len(k2), 'rate': 0.0}
+    ms = cv2.BFMatcher((cv2.NORM_HAMMING if method == "orb" else cv2.NORM_L2)).knnMatch(d1, d2, k=2)
+    good = [pair[0] for pair in ms if len(pair) == 2 and pair[0].distance < ratio * pair[1].distance]
     inl = 0
     if len(good) >= 4:
         _, mask = cv2.findHomography(

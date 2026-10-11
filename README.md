@@ -91,3 +91,8 @@ MISSION_STRICT=1 python -m pytest -q  # + single/cross 재계산 대조(불일�
 1. 리포트에 적는 숫자는 이 레포가 실행해 만든 파일(`reports/*`)에서만 복사한다.
 2. 명세 최소치 미달은 감추지 않고 갭 표로 남긴다.
 3. `git status`에 데이터(csv·영상)가 보이면 `.gitignore` 로 보낸다(생성 스크립트 `data/synth.py` 는 추적).
+
+
+## 평가 항목 대조 후 개선 (2026-10-11)
+
+구현 보완과 재실행 결과는 [개선 기록](docs/evaluation-improvements.md)에 정리한다. 과제 문항별 답변과 검증 범위를 함께 표시하며, 관측 한계를 성공 수치로 바꾸지 않는다.

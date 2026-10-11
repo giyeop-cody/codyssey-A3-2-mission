@@ -45,27 +45,37 @@ def run(path, output=None, reference=None):
     cap = cv2.VideoCapture(0 if path == '0' else path)
     state = make_state(reference)
     writer = None
-    while True:
-        ok, frame = cap.read()
-        if not ok:
-            break
-        out, tracks, fps, found = process_frame(frame, state)
-        if output and writer is None:
-            writer = cv2.VideoWriter(output, cv2.VideoWriter_fourcc(*'mp4v'), 25, (frame.shape[1], frame.shape[0]))
+    paused, out = False, None
+    try:
+        if not cap.isOpened():
+            raise ValueError(f"입력을 열 수 없습니다: {path}")
+        while True:
+            if not paused:
+                ok, frame = cap.read()
+                if not ok:
+                    break
+                out, tracks, fps, found = process_frame(frame, state)
+                if output and writer is None:
+                    writer = cv2.VideoWriter(output, cv2.VideoWriter_fourcc(*'mp4v'), 25,
+                                             (frame.shape[1], frame.shape[0]))
+                    if not writer.isOpened():
+                        raise ValueError(f"출력을 열 수 없습니다: {output}")
+                if writer:
+                    writer.write(out)
+            cv2.imshow('A3-2', out)
+            k = cv2.waitKey(30 if paused else 1) & 255
+            if k == ord('q'):
+                break
+            if k == ord('s') and not cv2.imwrite('snapshot.jpg', out):
+                print('스냅샷 저장 실패')
+            if k == ord('p'):
+                paused = not paused
+                state['last'][0] = time.perf_counter()
+    finally:
+        cap.release()
         if writer:
-            writer.write(out)
-        cv2.imshow('A3-2', out)
-        k = cv2.waitKey(1) & 255
-        if k == ord('q'):
-            break
-        if k == ord('s'):
-            cv2.imwrite('snapshot.jpg', out)
-        if k == ord('p'):
-            while cv2.waitKey(0) & 255 != ord('p'):
-                pass
-    cap.release()
-    writer and writer.release()
-    cv2.destroyAllWindows()
+            writer.release()
+        cv2.destroyAllWindows()
 
 
 if __name__ == '__main__':

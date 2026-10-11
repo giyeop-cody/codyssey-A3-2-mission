@@ -63,6 +63,7 @@ def _measure(frames, truth, occl, det_seq, match):
     pend = {k: 0 for k in range(n_obj)}
     miss_run = {k: 0 for k in range(n_obj)}
     switches = fails = trailing = excluded = 0
+    eligible = missed = 0
     for f, (dets, tp) in enumerate(zip(det_seq, truth)):
         tracks = tr.update([(b[0], b[1], b[2], b[3], 1.0) for b in dets])
         cur = {t.id: np.array(t.center) for t in tracks}
@@ -72,11 +73,14 @@ def _measure(frames, truth, occl, det_seq, match):
                 excluded += 1
                 miss_run[k] = 0
                 continue
+            eligible += 1
             if not cur:
+                missed += 1
                 miss_run[k] += 1
                 continue
             j = min(cur, key=lambda i: np.linalg.norm(cur[i] - g))
             if np.linalg.norm(cur[j] - g) > MATCH_DIST:
+                missed += 1
                 miss_run[k] += 1
                 continue
             if miss_run[k] >= FAIL_RUN:
@@ -97,13 +101,15 @@ def _measure(frames, truth, occl, det_seq, match):
         if miss_run[k] >= FAIL_RUN:
             trailing += 1
     return dict(id_switch=switches, tracking_failure=fails, trailing=trailing,
-                occlusion_excluded=excluded)
+                occlusion_excluded=excluded, eligible_object_frames=eligible,
+                missed_object_frames=missed,
+                failure_rate_pct=100 * missed / eligible if eligible else 0.0)
 
 
 def _stats(values):
     a = np.array(values, float)
     return {"mean": round(float(a.mean()), 3), "sd": round(float(a.std()), 3),
-            "min": int(a.min()), "max": int(a.max())}
+            "min": float(a.min()), "max": float(a.max())}
 
 
 def measure_scenario(mode, trials, match="greedy", history=120, var=32):
@@ -112,7 +118,8 @@ def measure_scenario(mode, trials, match="greedy", history=120, var=32):
         frames, truth, _masks, _boxes, occl = synth.make_trial(mode, t)
         det = _detect_stream(frames, history, var)
         rows.append(_measure(frames, truth, occl, det, match))
-    keys = ("id_switch", "tracking_failure", "trailing", "occlusion_excluded")
+    keys = ("id_switch", "tracking_failure", "trailing", "occlusion_excluded",
+            "eligible_object_frames", "missed_object_frames", "failure_rate_pct")
     return {k: _stats([r[k] for r in rows]) for k in keys}
 
 
@@ -140,7 +147,7 @@ def background_learning_rate_sweep(trials=5):
     return out
 
 
-def reid_table():
+def reid_table(**match_options):
     """원문 표 5조건(정면·30도·60도·30%·50%) + 확장 5조건, 3열(추출·매칭·매칭률)+인라이어."""
     rng = np.random.default_rng(7)
     sz = 140
@@ -170,7 +177,7 @@ def reid_table():
              ("90deg", cv2.warpAffine(obj, cv2.getRotationMatrix2D((70, 70), 90, 1.0), (140, 140)))]
     rows = []
     for name, im in conds:
-        r = reid_mod.orb_match(obj, im)
+        r = reid_mod.orb_match(obj, im, **match_options)
         rows.append({"condition": name, "kp_extracted": r["kp_ref"], "kp_matched": r["good"],
                      "match_rate": r["rate"], "inliers": r["inliers"]})
     return rows
@@ -281,6 +288,7 @@ def write_reports(out="reports"):
     metrics = {
         "definition": {
             "id_switch": "same truth object maps to a different track ID for >=5 consecutive frames",
+            "failure_rate_pct": "100 * missed object-frames / eligible object-frames; occlusion >=50% excluded; differs from >=10-frame event count",
             "tracking_failure": "object present but undetected or without ID for >=10 frames; occlusion >=50% excluded; trailing never-redetected intervals counted once",
         },
         "scenarios": scenarios,

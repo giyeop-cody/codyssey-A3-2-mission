@@ -1,0 +1,573 @@
+{
+ "source_sequence": "MOT17-09-FRCNN",
+ "frames": [
+  1,
+  525
+ ],
+ "fps": 30,
+ "duration_seconds": 17.5,
+ "rules": {
+  "id_switch_hold": 5,
+  "failure_run": 10,
+  "visibility_excluded_at_or_below": 0.5
+ },
+ "gain_schedule": {
+  "100": 0.6,
+  "200": 1.3,
+  "300": 0.65,
+  "400": 1.25,
+  "500": 0.7
+ },
+ "reviewer": "automatic count only — pending learner visual review",
+ "totals": {
+  "single": {
+   "events": 10,
+   "id_switch": 0,
+   "tracking_failure": 1,
+   "eligible": 160,
+   "missed": 35,
+   "missed_pct": 21.88
+  },
+  "cross": {
+   "events": 10,
+   "id_switch": 3,
+   "tracking_failure": 3,
+   "eligible": 259,
+   "missed": 135,
+   "missed_pct": 52.12
+  },
+  "pause": {
+   "events": 5,
+   "id_switch": 2,
+   "tracking_failure": 0,
+   "eligible": 80,
+   "missed": 10,
+   "missed_pct": 12.5
+  },
+  "light": {
+   "events": 5,
+   "id_switch": 2,
+   "tracking_failure": 1,
+   "eligible": 78,
+   "missed": 30,
+   "missed_pct": 38.46
+  }
+ },
+ "events": [
+  {
+   "event_id": "single-01",
+   "condition": "single",
+   "ids": [
+    19
+   ],
+   "start": 40,
+   "end": 55,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-01.jpg"
+  },
+  {
+   "event_id": "single-02",
+   "condition": "single",
+   "ids": [
+    1
+   ],
+   "start": 60,
+   "end": 75,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-02.jpg"
+  },
+  {
+   "event_id": "single-03",
+   "condition": "single",
+   "ids": [
+    23
+   ],
+   "start": 60,
+   "end": 75,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-03.jpg"
+  },
+  {
+   "event_id": "single-04",
+   "condition": "single",
+   "ids": [
+    7
+   ],
+   "start": 70,
+   "end": 85,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-04.jpg"
+  },
+  {
+   "event_id": "single-05",
+   "condition": "single",
+   "ids": [
+    20
+   ],
+   "start": 80,
+   "end": 95,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 5,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-05.jpg"
+  },
+  {
+   "event_id": "single-06",
+   "condition": "single",
+   "ids": [
+    8
+   ],
+   "start": 150,
+   "end": 165,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 1,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-06.jpg"
+  },
+  {
+   "event_id": "single-07",
+   "condition": "single",
+   "ids": [
+    10
+   ],
+   "start": 210,
+   "end": 225,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 4,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-07.jpg"
+  },
+  {
+   "event_id": "single-08",
+   "condition": "single",
+   "ids": [
+    12
+   ],
+   "start": 220,
+   "end": 235,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 1,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 12,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-08.jpg"
+  },
+  {
+   "event_id": "single-09",
+   "condition": "single",
+   "ids": [
+    13
+   ],
+   "start": 260,
+   "end": 275,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 13,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-09.jpg"
+  },
+  {
+   "event_id": "single-10",
+   "condition": "single",
+   "ids": [
+    21
+   ],
+   "start": 260,
+   "end": 275,
+   "source": "original",
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/single-10.jpg"
+  },
+  {
+   "event_id": "cross-01",
+   "condition": "cross",
+   "ids": [
+    1,
+    8
+   ],
+   "start": 160,
+   "end": 175,
+   "source": "original",
+   "proposal_overlap": 0.239,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 14,
+   "missed_object_frames": 6,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-01.jpg"
+  },
+  {
+   "event_id": "cross-02",
+   "condition": "cross",
+   "ids": [
+    20,
+    21
+   ],
+   "start": 175,
+   "end": 190,
+   "source": "original",
+   "proposal_overlap": 0.132,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 32,
+   "missed_object_frames": 8,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-02.jpg"
+  },
+  {
+   "event_id": "cross-03",
+   "condition": "cross",
+   "ids": [
+    11,
+    29
+   ],
+   "start": 220,
+   "end": 235,
+   "source": "original",
+   "proposal_overlap": 0.27,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 32,
+   "missed_object_frames": 27,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-03.jpg"
+  },
+  {
+   "event_id": "cross-04",
+   "condition": "cross",
+   "ids": [
+    11,
+    12
+   ],
+   "start": 235,
+   "end": 250,
+   "source": "original",
+   "proposal_overlap": 0.318,
+   "auto_id_switch": 1,
+   "auto_tracking_failure": 1,
+   "eligible_object_frames": 26,
+   "missed_object_frames": 14,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-04.jpg"
+  },
+  {
+   "event_id": "cross-05",
+   "condition": "cross",
+   "ids": [
+    8,
+    10
+   ],
+   "start": 250,
+   "end": 265,
+   "source": "original",
+   "proposal_overlap": 0.214,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 20,
+   "missed_object_frames": 15,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-05.jpg"
+  },
+  {
+   "event_id": "cross-06",
+   "condition": "cross",
+   "ids": [
+    12,
+    13
+   ],
+   "start": 265,
+   "end": 280,
+   "source": "original",
+   "proposal_overlap": 0.173,
+   "auto_id_switch": 1,
+   "auto_tracking_failure": 1,
+   "eligible_object_frames": 32,
+   "missed_object_frames": 16,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-06.jpg"
+  },
+  {
+   "event_id": "cross-07",
+   "condition": "cross",
+   "ids": [
+    12,
+    29
+   ],
+   "start": 280,
+   "end": 295,
+   "source": "original",
+   "proposal_overlap": 0.358,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 20,
+   "missed_object_frames": 9,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-07.jpg"
+  },
+  {
+   "event_id": "cross-08",
+   "condition": "cross",
+   "ids": [
+    12,
+    22
+   ],
+   "start": 325,
+   "end": 340,
+   "source": "original",
+   "proposal_overlap": 0.21,
+   "auto_id_switch": 1,
+   "auto_tracking_failure": 1,
+   "eligible_object_frames": 32,
+   "missed_object_frames": 21,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-08.jpg"
+  },
+  {
+   "event_id": "cross-09",
+   "condition": "cross",
+   "ids": [
+    8,
+    21
+   ],
+   "start": 340,
+   "end": 355,
+   "source": "original",
+   "proposal_overlap": 0.245,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 32,
+   "missed_object_frames": 19,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-09.jpg"
+  },
+  {
+   "event_id": "cross-10",
+   "condition": "cross",
+   "ids": [
+    6,
+    17
+   ],
+   "start": 445,
+   "end": 460,
+   "source": "original",
+   "proposal_overlap": 0.328,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 19,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/cross-10.jpg"
+  },
+  {
+   "event_id": "pause-01",
+   "condition": "pause",
+   "ids": [
+    7
+   ],
+   "start": 111,
+   "end": 126,
+   "source": "original",
+   "stop_after_motion": true,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/pause-01.jpg"
+  },
+  {
+   "event_id": "pause-02",
+   "condition": "pause",
+   "ids": [
+    22
+   ],
+   "start": 251,
+   "end": 266,
+   "source": "original",
+   "stop_after_motion": true,
+   "auto_id_switch": 1,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/pause-02.jpg"
+  },
+  {
+   "event_id": "pause-03",
+   "condition": "pause",
+   "ids": [
+    21
+   ],
+   "start": 291,
+   "end": 306,
+   "source": "original",
+   "stop_after_motion": true,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 10,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/pause-03.jpg"
+  },
+  {
+   "event_id": "pause-04",
+   "condition": "pause",
+   "ids": [
+    18
+   ],
+   "start": 291,
+   "end": 306,
+   "source": "original",
+   "stop_after_motion": true,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/pause-04.jpg"
+  },
+  {
+   "event_id": "pause-05",
+   "condition": "pause",
+   "ids": [
+    1
+   ],
+   "start": 131,
+   "end": 146,
+   "source": "original",
+   "stop_after_motion": false,
+   "auto_id_switch": 1,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/pause-05.jpg"
+  },
+  {
+   "event_id": "light-01",
+   "condition": "light",
+   "ids": [
+    1
+   ],
+   "start": 95,
+   "end": 110,
+   "source": "gain-stress",
+   "gain_change_frame": 100,
+   "gain": 0.6,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 8,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/light-01.jpg"
+  },
+  {
+   "event_id": "light-02",
+   "condition": "light",
+   "ids": [
+    21
+   ],
+   "start": 195,
+   "end": 210,
+   "source": "gain-stress",
+   "gain_change_frame": 200,
+   "gain": 1.3,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 1,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 13,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/light-02.jpg"
+  },
+  {
+   "event_id": "light-03",
+   "condition": "light",
+   "ids": [
+    12
+   ],
+   "start": 295,
+   "end": 310,
+   "source": "gain-stress",
+   "gain_change_frame": 300,
+   "gain": 0.65,
+   "auto_id_switch": 1,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 2,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/light-03.jpg"
+  },
+  {
+   "event_id": "light-04",
+   "condition": "light",
+   "ids": [
+    2
+   ],
+   "start": 395,
+   "end": 410,
+   "source": "gain-stress",
+   "gain_change_frame": 400,
+   "gain": 1.25,
+   "auto_id_switch": 1,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 16,
+   "missed_object_frames": 0,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/light-04.jpg"
+  },
+  {
+   "event_id": "light-05",
+   "condition": "light",
+   "ids": [
+    3
+   ],
+   "start": 495,
+   "end": 510,
+   "source": "gain-stress",
+   "gain_change_frame": 500,
+   "gain": 0.7,
+   "auto_id_switch": 0,
+   "auto_tracking_failure": 0,
+   "eligible_object_frames": 14,
+   "missed_object_frames": 7,
+   "status": "auto_counted_pending_learner_review",
+   "review_image": "reports/manual-review-09/light-05.jpg"
+  }
+ ]
+}

@@ -6,12 +6,16 @@ from .tracker import Tracker
 from .reid import orb_match
 
 
-def make_state(reference=None, zone=None, detector="mog2", tracker="position"):
+def make_state(reference=None, zone=None, detector="mog2", tracker="position", match="hungarian"):
     """GUI 와 무관한 파이프라인 상태(배경모델·트래커·참조이미지·FPS 타임스탬프)를 만든다.
 
     detector: "mog2"(기본, 과제 원형) 또는 "hybrid"(HOG 보행자 검출 + 배경 차분, src/people.py).
     tracker: "position"(기본, 중심 거리 greedy) · "hold"(위치 + 지문으로 확인한 멈춤 유지) ·
              "fingerprint"(위치+외형 지문 매칭 + 멈춤 유지). src/appearance.py
+
+    match: 검출↔Track 짝짓기. "hungarian"(기본, NumPy 직접 구현 src/matcher.py — 보너스 1) ·
+           "greedy"(과제 원형, 가장 가까운 쌍부터) · "iou" · "kalman"(cv2.KalmanFilter 예측 위치).
+           hold/fingerprint 추적기는 hungarian·greedy 만 지원한다.
 
     zone: (x1, y1, x2, y2) 침입 감지 구역(보너스). None 이면 비활성.
     """
@@ -20,13 +24,17 @@ def make_state(reference=None, zone=None, detector="mog2", tracker="position"):
         raise ValueError(f"알 수 없는 검출기: {detector}")
     if tracker not in ("position", "hold", "fingerprint"):
         raise ValueError(f"알 수 없는 추적기: {tracker}")
-    tr = Tracker()
+    if match not in ("hungarian", "greedy", "iou", "kalman"):
+        raise ValueError(f"알 수 없는 매칭: {match}")
+    if tracker != "position" and match not in ("hungarian", "greedy"):
+        raise ValueError(f"{tracker} 추적기는 hungarian·greedy 매칭만 지원합니다")
+    tr = Tracker(match="hungarian_manual" if match == "hungarian" else match)
     if tracker == "hold":
         from .appearance import FingerprintTracker
-        tr = FingerprintTracker(hold=True, w_app=0.0, app_gate=1.0, reid_gate=1.0, reid_dist=50)
+        tr = FingerprintTracker(hold=True, w_app=0.0, app_gate=1.0, reid_gate=1.0, reid_dist=50, assign=match)
     elif tracker == "fingerprint":
         from .appearance import FingerprintTracker
-        tr = FingerprintTracker(hold=True)
+        tr = FingerprintTracker(hold=True, assign=match)
     hybrid = None
     if detector == "hybrid":
         from .people import HybridDetector
@@ -176,9 +184,9 @@ def write_event_log(path, rows, fields):
 
 
 def run(path, output=None, reference=None, zone=None, reid_log=None, zone_log=None,
-        snapshot_dir='.', detector='mog2', tracker='position'):
+        snapshot_dir='.', detector='mog2', tracker='position', match='hungarian'):
     cap = cv2.VideoCapture(0 if path == '0' else path)
-    state = make_state(reference, zone, detector, tracker)
+    state = make_state(reference, zone, detector, tracker, match)
     writer = None
     paused, out, mouse_ready = False, None, False
     try:
@@ -247,5 +255,8 @@ if __name__ == '__main__':
                    help='hybrid = HOG 보행자 검출 + 배경 차분(정확도↑, 속도 약 1/10, OpenCV 4.x 필요)')
     p.add_argument('--tracker', choices=['position', 'hold', 'fingerprint'], default='position',
                    help='hold = 지문으로 확인한 멈춤 유지(권장), fingerprint = 외형 지문 매칭 + 멈춤 유지')
+    p.add_argument('--match', choices=['hungarian', 'greedy', 'iou', 'kalman'], default='hungarian',
+                   help='hungarian = NumPy 직접 구현 Hungarian(기본), greedy = 과제 원형(가장 가까운 쌍부터)')
     a = p.parse_args()
-    run(a.input, a.output, a.reference, a.zone, a.reid_log, a.zone_log, a.snapshot_dir, a.detector, a.tracker)
+    run(a.input, a.output, a.reference, a.zone, a.reid_log, a.zone_log, a.snapshot_dir, a.detector, a.tracker,
+        a.match)

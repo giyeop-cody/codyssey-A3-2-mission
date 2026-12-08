@@ -2,7 +2,8 @@
   "input": "data/validation.mp4",
   "frames": 150,
   "detections": 219,
+  "match": "hungarian_manual",
   "tracks_created": 5,
-  "elapsed_seconds": 0.4316,
-  "ms_per_frame": 2.878
+  "elapsed_seconds": 0.3573,
+  "ms_per_frame": 2.382
 }

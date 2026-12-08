@@ -9,10 +9,13 @@
 3. 가림 규칙(occl_frac): 다른 박스와 많이 겹친 박스의 지문은 쓰지 않는다. 합성 엇갈림에서는 필요했지만 실제 영상(조정용 4개)에서는 Switch 를 늘려 기본값은 끔(1.0).
 4. 멈춤 유지(hold): 검출이 끊긴 트랙이 직전까지 느리게 움직였고, 그 자리 화면의 지문이 여전히 그 사람과 같으면
    '멈춰 서 있음'으로 보고 박스를 유지한다(배경 차분은 멈춘 사람을 배경으로 흡수하므로).
+   속도 조건(hold_speed)은 use_velocity=True 일 때만 의미가 있다. 기본값(use_velocity=False)에서는 속도가 늘 0 이라
+   항상 통과하고, 실제 판단은 '직전 프레임에 보였음 + 3회 이상 확인 + 그 자리 지문 일치'다.
 """
 import cv2
 import numpy as np
-from scipy.optimize import linear_sum_assignment
+
+from .matcher import assign_min_cost
 
 BINS, RANGES = [16, 8], [0, 180, 0, 256]
 
@@ -122,8 +125,7 @@ class FingerprintTracker:
                         continue
                     C[i, j] = (1 - self.w_app) * d / self.max_dist + self.w_app * a
             if self.assign == 'hungarian':
-                rows, cols = linear_sum_assignment(C)
-                pairs = [(i, j) for i, j in zip(rows, cols) if C[i, j] < BIG]
+                pairs = assign_min_cost(C, BIG / 2)   # 직접 구현 Hungarian (src/matcher.py)
             else:  # greedy: 비용 낮은 쌍부터 (과제 원형과 같은 방식에 외형 비용만 더함)
                 ut, ud = set(), set()
                 for flat in np.argsort(C, axis=None):

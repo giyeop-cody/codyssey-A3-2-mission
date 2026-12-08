@@ -44,3 +44,40 @@ def test_kalman_uses_cv2_kalmanfilter_and_predicts_motion():
     for x in range(1, 8):
         k.predict(); k.update(10 * x, 0)
     assert k.predict()[0] > 70
+
+
+def test_gate_keeps_near_pair_that_ungated_total_cost_would_drop():
+    # 트랙0 은 검출0(10px) 에만 가깝다. 트랙1 은 두 검출 모두 게이트(50px) 밖.
+    # 게이트 없이 총거리만 최소화하면 트랙0 이 검출1 로 밀릴 수 있다 → 게이트를 먼저 적용해야 한다.
+    import numpy as np
+    from src.matcher import assign_min_cost
+    C = np.array([[10.0, 30.0], [12.0, 400.0]])
+    assert assign_min_cost(C, 20) == [(0, 0)]
+    assert assign_min_cost(np.array([[60.0]]), 50) == []
+
+
+def test_app_uses_manual_hungarian_by_default():
+    from src.app import make_state
+    assert make_state()["tr"].match == "hungarian_manual"
+    assert make_state(match="greedy")["tr"].match == "greedy"
+    assert make_state(tracker="hold")["tr"].assign == "hungarian"
+
+
+def test_hold_tracker_hungarian_uses_numpy_implementation():
+    import numpy as np
+    from src import appearance
+    assert not hasattr(appearance, "linear_sum_assignment")
+    tr = appearance.FingerprintTracker(hold=False, assign="hungarian")
+    frame = np.zeros((120, 200, 3), np.uint8)
+    for x in range(0, 40, 4):
+        ts = tr.update([(10 + x, 10, 40 + x, 90), (150 - x, 10, 180 - x, 90)], frame)
+    assert sorted(t.id for t in ts) == [1, 2]
+
+
+def test_handout_example_greedy_swaps_but_hungarian_keeps_ids():
+    # 설명서 2.6 / README 3.4 예: A(0)·B(10) 가 6씩 이동 → x(6)·y(16)
+    from src.matcher import greedy, hungarian_manual
+    box = lambda c: (c - 1, 0, c + 1, 2)
+    old, new = [box(0), box(10)], [box(6), box(16)]
+    assert sorted(greedy(old, new)) == [(0, 1), (1, 0)]            # B–x(4) 먼저 → 뒤바뀜
+    assert sorted(hungarian_manual(old, new)) == [(0, 0), (1, 1)]  # 합 12 → 그대로

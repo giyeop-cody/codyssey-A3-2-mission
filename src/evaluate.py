@@ -227,7 +227,7 @@ def performance_check():
         synth.write_validation_video(str(v))
     t0 = time.perf_counter()
     sub = create_mog2()
-    tr = Tracker()
+    tr = Tracker(match="hungarian_manual")   # 앱·배치 기본 매칭과 같게
     cap = cv2.VideoCapture(str(v))
     frames = detections = 0
     while True:
@@ -322,6 +322,9 @@ def write_reports(out="reports"):
     for mode, n in TRIALS.items():
         rows_by_mode[mode] = trial_rows(mode, n)
         scenarios[mode] = {"n_trials": n, **measure_scenario(mode, n, rows=rows_by_mode[mode])}
+    # 앱 기본 매칭(직접 구현 Hungarian)을 4조건 전체에 적용한 결과 — 원형(greedy) 표와 나란히 비교
+    scenarios_h = {mode: {"n_trials": n, **measure_scenario(mode, n, match="hungarian_manual")}
+                   for mode, n in TRIALS.items()}
     match_runs = {s: measure_scenario("cross", TRIALS["cross"], match=s) for s in STRATEGIES}
     matching = {s: m["id_switch"]["mean"] for s, m in match_runs.items()}
     # 보너스 3(IoU)·4(칼만) 비교용: 같은 cross 시행의 추적 유지율(주 ID 로 추적된 프레임 비율)
@@ -333,6 +336,7 @@ def write_reports(out="reports"):
             "tracking_failure": "object present but undetected or without ID for >=10 frames; occlusion >=50% excluded; trailing never-redetected intervals counted once",
         },
         "scenarios": scenarios,
+        "scenarios_hungarian": scenarios_h,
         "matching": matching,
         "matching_retention_pct": matching_retention,
         "reid": reid_table(),

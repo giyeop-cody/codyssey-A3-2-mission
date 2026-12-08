@@ -15,8 +15,11 @@ def hungarian(old,new,max_dist=50):
  if not old or not new:return []
  try:
   from scipy.optimize import linear_sum_assignment
-  D=distance_matrix(old,new); r,c=linear_sum_assignment(D)
-  return [(int(i),int(j)) for i,j in zip(r,c) if D[i,j]<=max_dist]
+  D=distance_matrix(old,new); ok=D<=max_dist
+  if not ok.any():return []
+  # 직접 구현(assign_min_cost)과 같은 게이트: max_dist 밖 쌍은 풀기 전에 막는다
+  r,c=linear_sum_assignment(np.where(ok,D,(D[ok].max()+1)*(D.shape[0]+D.shape[1]+1)))
+  return [(int(i),int(j)) for i,j in zip(r,c) if ok[i,j]]
  except ImportError:return greedy(old,new,max_dist)
 def iou(a,b):
  x1=max(a[0],b[0]); y1=max(a[1],b[1]); x2=min(a[2],b[2]); y2=min(a[3],b[3]); inter=max(0,x2-x1)*max(0,y2-y1)
@@ -74,19 +77,33 @@ def _hungarian_square(C):
     return assign
 
 
-def hungarian_manual(old, new, max_dist=50):
-    """Hungarian 알고리즘 직접 구현(scipy 없이 NumPy) — 보너스 1.
+def assign_min_cost(C, max_cost):
+    """비용 행렬 C(직사각 가능)에서 총비용이 최소인 일대일 배정을 직접 구현 Hungarian 으로 구한다.
 
-    직사각 행렬은 큰 값으로 채워 정사각으로 만든 뒤 풀고, 채운 칸과 max_dist 초과 쌍은 버린다.
+    max_cost 를 넘는 칸은 '짝지을 수 없음'(게이트)이다. 풀기 전에 큰 값으로 바꿔서, 먼 짝 하나 때문에
+    가까운 짝이 밀려나는 일이 없게 한다. 정사각으로 채운 칸·게이트 밖 칸에 배정된 결과는 버린다.
+    """
+    C = np.asarray(C, float)
+    if C.size == 0:
+        return []
+    r, c = C.shape
+    ok = C <= max_cost
+    if not ok.any():
+        return []
+    big = (float(C[ok].max()) + 1.0) * (r + c + 1)   # 어떤 정상 배정 합보다도 큰 값
+    n = max(r, c)
+    S = np.full((n, n), big)
+    S[:r, :c] = np.where(ok, C, big)
+    assign = _hungarian_square(S)
+    return [(int(i), int(j)) for i, j in enumerate(assign[:r]) if j < c and ok[i, j]]
+
+
+def hungarian_manual(old, new, max_dist=50):
+    """Hungarian 알고리즘 직접 구현(scipy 없이 NumPy) — 보너스 1. 앱·배치의 기본 매칭.
+
+    중심 거리 행렬에서 max_dist(50px) 를 넘는 쌍은 게이트로 막고, 남은 쌍 중 총거리가 최소인 배정을 고른다.
     2026-12-08: 이전 판은 순열 전수 탐색(n! 시간)이라 Hungarian 이 아니었고 군중에서는 쓸 수 없었다 → 교체.
     """
     if not old or not new:
         return []
-    D = distance_matrix(old, new)
-    r, c = D.shape
-    n = max(r, c)
-    pad = D.max() * 10 + 1.0
-    C = np.full((n, n), pad)
-    C[:r, :c] = D
-    assign = _hungarian_square(C)
-    return [(int(i), int(j)) for i, j in enumerate(assign[:r]) if j < c and D[i, j] <= max_dist]
+    return assign_min_cost(distance_matrix(old, new), max_dist)

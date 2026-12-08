@@ -36,9 +36,13 @@ eb = ei.eb
 COMBOS = {'A': ('base', 'greedy'), 'A2': ('base', 'fp'), 'A3': ('base', 'pos_hold'),
           'C': ('hyb', 'greedy'), 'C2': ('hyb', 'fp'), 'C3': ('hyb', 'pos_hold'), 'C4': ('hyb', 'fp_hold'),
           'D3': ('hyb_r', 'pos_hold')}
+# Hungarian 적용판(직접 구현, src/matcher.py) — `--combos AH,CH,C3H --out reports/hungarian/results.json`
+HUNG_COMBOS = {'AH': ('base', 'hung'), 'CH': ('hyb', 'hung'), 'C3H': ('hyb', 'pos_hold_h')}
 NAMES = {'A': 'MOG2 · 위치만(원형)', 'A2': 'MOG2 · 지문 매칭', 'A3': 'MOG2 · 위치+멈춤유지',
          'C': 'HOG+배경 · 위치만', 'C2': 'HOG+배경 · 지문 매칭', 'C3': 'HOG+배경 · 위치+멈춤유지',
-         'C4': 'HOG+배경 · 지문 매칭+멈춤유지', 'D3': 'HOG+배경+작은조각 규칙 · 위치+멈춤유지'}
+         'C4': 'HOG+배경 · 지문 매칭+멈춤유지', 'D3': 'HOG+배경+작은조각 규칙 · 위치+멈춤유지',
+         'AH': 'MOG2 · 위치(Hungarian)', 'CH': 'HOG+배경 · 위치(Hungarian)',
+         'C3H': 'HOG+배경 · 위치(Hungarian)+멈춤유지'}
 TUNING = {'MOT17-02', 'MOT17-04', 'MOT17-09', 'TUD-Stadtmitte'}
 
 
@@ -79,13 +83,18 @@ def score_event(e, record, occl, col):
 def make_tracker(kind):
     if kind == 'greedy':
         return Tracker(max_dist=50, max_age=25)
+    if kind == 'hung':
+        return Tracker(max_dist=50, max_age=25, match='hungarian_manual')
+    if kind == 'pos_hold_h':
+        return FingerprintTracker(hold=True, w_app=0.0, app_gate=1.0, reid_gate=1.0, reid_dist=50, assign='hungarian')
     if kind == 'pos_hold':  # 짝짓기는 위치만, 지문은 '멈춰 서 있음' 확인에만 사용
         return FingerprintTracker(hold=True, w_app=0.0, app_gate=1.0, reid_gate=1.0, reid_dist=50)
     return FingerprintTracker(hold=(kind == 'fp_hold'))
 
 
 def run(job):
-    ds, seq = job
+    ds, seq, combos = job
+    COMBOS = combos
     if ds == 'mot17':
         paths, gt, fps, (W, H), _ = eb.load_mot17(seq); name = f'MOT17-{seq}'
     else:
@@ -108,7 +117,7 @@ def run(job):
         gts = truth[fi][present[fi]]
         for c, (det_kind, kind) in COMBOS.items():
             dets = [(*b, 1.0) for b in streams[det_kind]]
-            ts = trackers[c].update(dets) if kind == 'greedy' else trackers[c].update(dets, im)
+            ts = trackers[c].update(dets) if isinstance(trackers[c], Tracker) else trackers[c].update(dets, im)
             shown = [t for t in ts if t.missed == 0]
             cur[c].append({t.id: np.array(t.center) for t in shown})
             for t in shown:
@@ -137,13 +146,16 @@ def main():
     ap.add_argument('--only', default='')
     ap.add_argument('--maxf', type=int, default=600)
     ap.add_argument('--out', default='reports/rules/results.json')
+    ap.add_argument('--combos', default='', help='예: AH,CH,C3H (기본 = 규칙 실험 8개)')
     a = ap.parse_args()
+    allc = {**COMBOS, **HUNG_COMBOS}
+    combos = {c: allc[c] for c in a.combos.split(',')} if a.combos else COMBOS
     eb.MAXF = a.maxf
     vids = [v for v in ei.VIDEOS if not a.only or v[1] in a.only.split(',')]
     with ProcessPoolExecutor(4) as ex:
-        res = list(ex.map(run, vids))
+        res = list(ex.map(run, [(*v, combos) for v in vids]))
     p = ROOT / a.out; p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps(dict(maxf=a.maxf, combos=COMBOS, names=NAMES, videos=res), indent=1, ensure_ascii=False))
+    p.write_text(json.dumps(dict(maxf=a.maxf, combos=combos, names=NAMES, videos=res), indent=1, ensure_ascii=False))
 
 
 if __name__ == '__main__':

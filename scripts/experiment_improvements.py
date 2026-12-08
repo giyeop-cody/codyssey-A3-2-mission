@@ -6,7 +6,7 @@
   stab     카메라 움직임 보정: 이전 프레임 특징점(LK)으로 전역 어파인 추정 → 이전 프레임을 현재에 맞춰
            정렬한 뒤 차분. 화면 전체 이동이 지워지고 실제로 움직인 것만 남는다.
   hog      HOG+선형 SVM 보행자 검출기(OpenCV 기본, 고전 CV) — 덩어리를 사람 단위로 나눈다.
-  hybrid   카메라 움직임을 처음 30프레임으로 실측해 고정이면 hog ∪ (hog 근처가 아닌 shadow 박스), 이동이면 hog 만
+  hybrid   카메라 움직임을 처음 60프레임(특징점+RANSAC 전역 이동 중앙값 > 1px)으로 실측해 고정이면 hog ∪ (hog 근처가 아닌 shadow 박스), 이동이면 hog 만
 트래커: greedy(현재) / kalman.  지표: 놓친 비율, 엉뚱한 곳 박스 비율(50px 안에 정답 없음), ID Switch.
 """
 import argparse, importlib.util, json, sys, time
@@ -29,6 +29,22 @@ VIDEOS = [('mot15', 'TUD-Campus'), ('mot15', 'KITTI-17'), ('mot15', 'PETS09-S2L1
           ('mot17', '09'), ('mot20', 'MOT20-01'), ('mot20', 'MOT20-02'), ('mot20', 'MOT20-03'), ('mot17', '04'),
           ('mot20', 'MOT20-05'), ('mot17', '02'), ('mot15', 'ETH-Sunnyday'), ('mot15', 'KITTI-13'),
           ('mot15', 'ETH-Bahnhof'), ('mot17', '05'), ('mot17', '11'), ('mot17', '13'), ('mot17', '10')]
+
+
+MOVE_PX = 1.0
+
+
+def global_shift(prev, gray):
+    """특징점 LK 추적 + RANSAC 으로 배경의 전역 이동량(px)을 잰다. 위상상관과 달리 밀집 군중의 움직임에 덜 속는다."""
+    pts = cv2.goodFeaturesToTrack(prev, 400, 0.01, 8)
+    if pts is None or len(pts) < 10:
+        return 0.0
+    nxt, st, _ = cv2.calcOpticalFlowPyrLK(prev, gray, pts, None)
+    ok = st.ravel() == 1
+    if ok.sum() < 10:
+        return 0.0
+    M, _ = cv2.estimateAffinePartial2D(pts[ok], nxt[ok], method=cv2.RANSAC, ransacReprojThreshold=1.0)
+    return 0.0 if M is None else float(np.hypot(M[0, 2], M[1, 2]))
 
 
 def person_like(boxes, min_ratio=0.6):
@@ -88,10 +104,10 @@ def run(job):
     for fi, p in enumerate(paths):
         im = cv2.imread(str(p)); im = cv2.resize(im, size) if s < 1 else im
         gray = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
-        if prev is not None and fi <= 30:
-            (dx, dy), _ = cv2.phaseCorrelate(np.float32(prev), np.float32(gray)); shifts.append(np.hypot(dx, dy))
+        if prev is not None and fi <= 60:
+            shifts.append(global_shift(prev, gray))
         prev = gray
-        moving = len(shifts) > 0 and float(np.median(shifts)) > 0.5
+        moving = len(shifts) > 0 and float(np.median(shifts)) > MOVE_PX
         t = time.perf_counter()
         base = [tuple(b[:4]) for b in to_bboxes(clean_mask(mog_a.apply(im)))]
         times['base'] = times.get('base', 0) + time.perf_counter() - t
@@ -128,7 +144,8 @@ def run(job):
                 else:
                     # 이동 카메라: 배경 차분은 화면 전체가 움직여 믿을 수 없으므로 HOG 만 쓴다
                     dets[v].append(hb); times[v] += t_hog
-    out = {'sequence': name, 'camera': 'moving' if float(np.median(shifts)) > 0.5 else 'static',
+    out = {'sequence': name, 'camera': 'moving' if float(np.median(shifts)) > MOVE_PX else 'static',
+           'camera_shift_median_px_first60': round(float(np.median(shifts)), 2),
            'mean_people_per_frame': round(float(present.sum(1).mean()), 1), 'frames': n, 'results': {}}
     for v in variants:
         nd = fd = 0

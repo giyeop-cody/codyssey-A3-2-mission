@@ -1,0 +1,1956 @@
+{
+ "maxf": 600,
+ "variants": [
+  "base",
+  "shadow",
+  "stab",
+  "hog",
+  "hybrid"
+ ],
+ "videos": [
+  {
+   "sequence": "TUD-Campus",
+   "camera": "static",
+   "mean_people_per_frame": 5.1,
+   "frames": 71,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 14.8,
+     "id_switch": 15,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 53,
+     "det_per_frame": 16.62,
+     "false_det_pct": 56.1,
+     "ms_per_frame": 15.4
+    },
+    "base/kalman": {
+     "missed_pct": 14.8,
+     "id_switch": 12,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 53,
+     "det_per_frame": 16.62,
+     "false_det_pct": 56.1,
+     "ms_per_frame": 15.4
+    },
+    "shadow/greedy": {
+     "missed_pct": 21.2,
+     "id_switch": 10,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 76,
+     "det_per_frame": 13.27,
+     "false_det_pct": 52.9,
+     "ms_per_frame": 16.5
+    },
+    "shadow/kalman": {
+     "missed_pct": 21.2,
+     "id_switch": 10,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 76,
+     "det_per_frame": 13.27,
+     "false_det_pct": 52.9,
+     "ms_per_frame": 16.5
+    },
+    "stab/greedy": {
+     "missed_pct": 35.7,
+     "id_switch": 10,
+     "tracking_failure": 1,
+     "eligible": 359,
+     "missed": 128,
+     "det_per_frame": 7.7,
+     "false_det_pct": 43.5,
+     "ms_per_frame": 30.2
+    },
+    "stab/kalman": {
+     "missed_pct": 35.7,
+     "id_switch": 6,
+     "tracking_failure": 1,
+     "eligible": 359,
+     "missed": 128,
+     "det_per_frame": 7.7,
+     "false_det_pct": 43.5,
+     "ms_per_frame": 30.2
+    },
+    "hog/greedy": {
+     "missed_pct": 48.7,
+     "id_switch": 6,
+     "tracking_failure": 5,
+     "eligible": 359,
+     "missed": 175,
+     "det_per_frame": 3.08,
+     "false_det_pct": 13.7,
+     "ms_per_frame": 222.6
+    },
+    "hog/kalman": {
+     "missed_pct": 48.7,
+     "id_switch": 5,
+     "tracking_failure": 5,
+     "eligible": 359,
+     "missed": 175,
+     "det_per_frame": 3.08,
+     "false_det_pct": 13.7,
+     "ms_per_frame": 222.6
+    },
+    "hybrid/greedy": {
+     "missed_pct": 13.9,
+     "id_switch": 9,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 50,
+     "det_per_frame": 14.17,
+     "false_det_pct": 50.8,
+     "ms_per_frame": 239.0
+    },
+    "hybrid/kalman": {
+     "missed_pct": 13.9,
+     "id_switch": 13,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 50,
+     "det_per_frame": 14.17,
+     "false_det_pct": 50.8,
+     "ms_per_frame": 239.0
+    }
+   }
+  },
+  {
+   "sequence": "KITTI-17",
+   "camera": "static",
+   "mean_people_per_frame": 4.7,
+   "frames": 145,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 15.2,
+     "id_switch": 18,
+     "tracking_failure": 2,
+     "eligible": 683,
+     "missed": 104,
+     "det_per_frame": 8.61,
+     "false_det_pct": 36.3,
+     "ms_per_frame": 15.4
+    },
+    "base/kalman": {
+     "missed_pct": 15.2,
+     "id_switch": 13,
+     "tracking_failure": 2,
+     "eligible": 683,
+     "missed": 104,
+     "det_per_frame": 8.61,
+     "false_det_pct": 36.3,
+     "ms_per_frame": 15.4
+    },
+    "shadow/greedy": {
+     "missed_pct": 19.0,
+     "id_switch": 23,
+     "tracking_failure": 4,
+     "eligible": 683,
+     "missed": 130,
+     "det_per_frame": 6.84,
+     "false_det_pct": 27.4,
+     "ms_per_frame": 15.7
+    },
+    "shadow/kalman": {
+     "missed_pct": 19.0,
+     "id_switch": 14,
+     "tracking_failure": 4,
+     "eligible": 683,
+     "missed": 130,
+     "det_per_frame": 6.84,
+     "false_det_pct": 27.4,
+     "ms_per_frame": 15.7
+    },
+    "stab/greedy": {
+     "missed_pct": 65.4,
+     "id_switch": 6,
+     "tracking_failure": 13,
+     "eligible": 683,
+     "missed": 447,
+     "det_per_frame": 5.39,
+     "false_det_pct": 68.4,
+     "ms_per_frame": 32.2
+    },
+    "stab/kalman": {
+     "missed_pct": 65.4,
+     "id_switch": 6,
+     "tracking_failure": 13,
+     "eligible": 683,
+     "missed": 447,
+     "det_per_frame": 5.39,
+     "false_det_pct": 68.4,
+     "ms_per_frame": 32.2
+    },
+    "hog/greedy": {
+     "missed_pct": 44.8,
+     "id_switch": 4,
+     "tracking_failure": 9,
+     "eligible": 683,
+     "missed": 306,
+     "det_per_frame": 2.92,
+     "false_det_pct": 9.2,
+     "ms_per_frame": 166.8
+    },
+    "hog/kalman": {
+     "missed_pct": 44.8,
+     "id_switch": 4,
+     "tracking_failure": 9,
+     "eligible": 683,
+     "missed": 306,
+     "det_per_frame": 2.92,
+     "false_det_pct": 9.2,
+     "ms_per_frame": 166.8
+    },
+    "hybrid/greedy": {
+     "missed_pct": 16.7,
+     "id_switch": 13,
+     "tracking_failure": 4,
+     "eligible": 683,
+     "missed": 114,
+     "det_per_frame": 6.83,
+     "false_det_pct": 31.3,
+     "ms_per_frame": 182.5
+    },
+    "hybrid/kalman": {
+     "missed_pct": 16.7,
+     "id_switch": 13,
+     "tracking_failure": 4,
+     "eligible": 683,
+     "missed": 114,
+     "det_per_frame": 6.83,
+     "false_det_pct": 31.3,
+     "ms_per_frame": 182.5
+    }
+   }
+  },
+  {
+   "sequence": "PETS09-S2L1",
+   "camera": "static",
+   "mean_people_per_frame": 5.2,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 21.7,
+     "id_switch": 38,
+     "tracking_failure": 19,
+     "eligible": 3121,
+     "missed": 678,
+     "det_per_frame": 4.8,
+     "false_det_pct": 10.4,
+     "ms_per_frame": 17.7
+    },
+    "base/kalman": {
+     "missed_pct": 21.7,
+     "id_switch": 34,
+     "tracking_failure": 19,
+     "eligible": 3121,
+     "missed": 678,
+     "det_per_frame": 4.8,
+     "false_det_pct": 10.4,
+     "ms_per_frame": 17.7
+    },
+    "shadow/greedy": {
+     "missed_pct": 18.5,
+     "id_switch": 50,
+     "tracking_failure": 13,
+     "eligible": 3121,
+     "missed": 576,
+     "det_per_frame": 4.96,
+     "false_det_pct": 9.7,
+     "ms_per_frame": 17.8
+    },
+    "shadow/kalman": {
+     "missed_pct": 18.5,
+     "id_switch": 36,
+     "tracking_failure": 13,
+     "eligible": 3121,
+     "missed": 576,
+     "det_per_frame": 4.96,
+     "false_det_pct": 9.7,
+     "ms_per_frame": 17.8
+    },
+    "stab/greedy": {
+     "missed_pct": 20.9,
+     "id_switch": 61,
+     "tracking_failure": 11,
+     "eligible": 3121,
+     "missed": 653,
+     "det_per_frame": 4.95,
+     "false_det_pct": 11.1,
+     "ms_per_frame": 39.6
+    },
+    "stab/kalman": {
+     "missed_pct": 20.9,
+     "id_switch": 44,
+     "tracking_failure": 11,
+     "eligible": 3121,
+     "missed": 653,
+     "det_per_frame": 4.95,
+     "false_det_pct": 11.1,
+     "ms_per_frame": 39.6
+    },
+    "hog/greedy": {
+     "missed_pct": 14.5,
+     "id_switch": 29,
+     "tracking_failure": 8,
+     "eligible": 3121,
+     "missed": 452,
+     "det_per_frame": 4.72,
+     "false_det_pct": 3.8,
+     "ms_per_frame": 309.2
+    },
+    "hog/kalman": {
+     "missed_pct": 14.5,
+     "id_switch": 8,
+     "tracking_failure": 8,
+     "eligible": 3121,
+     "missed": 452,
+     "det_per_frame": 4.72,
+     "false_det_pct": 3.8,
+     "ms_per_frame": 309.2
+    },
+    "hybrid/greedy": {
+     "missed_pct": 8.6,
+     "id_switch": 29,
+     "tracking_failure": 4,
+     "eligible": 3121,
+     "missed": 268,
+     "det_per_frame": 5.47,
+     "false_det_pct": 9.2,
+     "ms_per_frame": 327.0
+    },
+    "hybrid/kalman": {
+     "missed_pct": 8.6,
+     "id_switch": 13,
+     "tracking_failure": 4,
+     "eligible": 3121,
+     "missed": 268,
+     "det_per_frame": 5.47,
+     "false_det_pct": 9.2,
+     "ms_per_frame": 327.0
+    }
+   }
+  },
+  {
+   "sequence": "TUD-Stadtmitte",
+   "camera": "static",
+   "mean_people_per_frame": 6.5,
+   "frames": 179,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 27.4,
+     "id_switch": 28,
+     "tracking_failure": 4,
+     "eligible": 1156,
+     "missed": 317,
+     "det_per_frame": 14.17,
+     "false_det_pct": 49.2,
+     "ms_per_frame": 14.3
+    },
+    "base/kalman": {
+     "missed_pct": 27.4,
+     "id_switch": 29,
+     "tracking_failure": 4,
+     "eligible": 1156,
+     "missed": 317,
+     "det_per_frame": 14.17,
+     "false_det_pct": 49.2,
+     "ms_per_frame": 14.3
+    },
+    "shadow/greedy": {
+     "missed_pct": 36.2,
+     "id_switch": 28,
+     "tracking_failure": 9,
+     "eligible": 1156,
+     "missed": 419,
+     "det_per_frame": 9.69,
+     "false_det_pct": 39.8,
+     "ms_per_frame": 14.8
+    },
+    "shadow/kalman": {
+     "missed_pct": 36.2,
+     "id_switch": 24,
+     "tracking_failure": 9,
+     "eligible": 1156,
+     "missed": 419,
+     "det_per_frame": 9.69,
+     "false_det_pct": 39.8,
+     "ms_per_frame": 14.8
+    },
+    "stab/greedy": {
+     "missed_pct": 28.4,
+     "id_switch": 35,
+     "tracking_failure": 7,
+     "eligible": 1156,
+     "missed": 328,
+     "det_per_frame": 11.73,
+     "false_det_pct": 40.1,
+     "ms_per_frame": 27.7
+    },
+    "stab/kalman": {
+     "missed_pct": 28.4,
+     "id_switch": 31,
+     "tracking_failure": 7,
+     "eligible": 1156,
+     "missed": 328,
+     "det_per_frame": 11.73,
+     "false_det_pct": 40.1,
+     "ms_per_frame": 27.7
+    },
+    "hog/greedy": {
+     "missed_pct": 32.2,
+     "id_switch": 14,
+     "tracking_failure": 10,
+     "eligible": 1156,
+     "missed": 372,
+     "det_per_frame": 4.54,
+     "false_det_pct": 2.2,
+     "ms_per_frame": 189.1
+    },
+    "hog/kalman": {
+     "missed_pct": 32.2,
+     "id_switch": 12,
+     "tracking_failure": 10,
+     "eligible": 1156,
+     "missed": 372,
+     "det_per_frame": 4.54,
+     "false_det_pct": 2.2,
+     "ms_per_frame": 189.1
+    },
+    "hybrid/greedy": {
+     "missed_pct": 14.6,
+     "id_switch": 21,
+     "tracking_failure": 2,
+     "eligible": 1156,
+     "missed": 169,
+     "det_per_frame": 11.31,
+     "false_det_pct": 34.2,
+     "ms_per_frame": 203.9
+    },
+    "hybrid/kalman": {
+     "missed_pct": 14.6,
+     "id_switch": 20,
+     "tracking_failure": 2,
+     "eligible": 1156,
+     "missed": 169,
+     "det_per_frame": 11.31,
+     "false_det_pct": 34.2,
+     "ms_per_frame": 203.9
+    }
+   }
+  },
+  {
+   "sequence": "MOT17-09",
+   "camera": "static",
+   "mean_people_per_frame": 10.1,
+   "frames": 525,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 35.0,
+     "id_switch": 64,
+     "tracking_failure": 29,
+     "eligible": 3142,
+     "missed": 1099,
+     "det_per_frame": 13.28,
+     "false_det_pct": 59.8,
+     "ms_per_frame": 22.8
+    },
+    "base/kalman": {
+     "missed_pct": 35.0,
+     "id_switch": 61,
+     "tracking_failure": 29,
+     "eligible": 3142,
+     "missed": 1099,
+     "det_per_frame": 13.28,
+     "false_det_pct": 59.8,
+     "ms_per_frame": 22.8
+    },
+    "shadow/greedy": {
+     "missed_pct": 31.2,
+     "id_switch": 73,
+     "tracking_failure": 20,
+     "eligible": 3142,
+     "missed": 980,
+     "det_per_frame": 11.76,
+     "false_det_pct": 52.1,
+     "ms_per_frame": 23.6
+    },
+    "shadow/kalman": {
+     "missed_pct": 31.2,
+     "id_switch": 60,
+     "tracking_failure": 20,
+     "eligible": 3142,
+     "missed": 980,
+     "det_per_frame": 11.76,
+     "false_det_pct": 52.1,
+     "ms_per_frame": 23.6
+    },
+    "stab/greedy": {
+     "missed_pct": 34.9,
+     "id_switch": 54,
+     "tracking_failure": 17,
+     "eligible": 3142,
+     "missed": 1095,
+     "det_per_frame": 11.02,
+     "false_det_pct": 52.2,
+     "ms_per_frame": 44.3
+    },
+    "stab/kalman": {
+     "missed_pct": 34.9,
+     "id_switch": 64,
+     "tracking_failure": 17,
+     "eligible": 3142,
+     "missed": 1095,
+     "det_per_frame": 11.02,
+     "false_det_pct": 52.2,
+     "ms_per_frame": 44.3
+    },
+    "hog/greedy": {
+     "missed_pct": 25.5,
+     "id_switch": 53,
+     "tracking_failure": 14,
+     "eligible": 3142,
+     "missed": 800,
+     "det_per_frame": 6.32,
+     "false_det_pct": 25.6,
+     "ms_per_frame": 351.9
+    },
+    "hog/kalman": {
+     "missed_pct": 25.5,
+     "id_switch": 41,
+     "tracking_failure": 14,
+     "eligible": 3142,
+     "missed": 800,
+     "det_per_frame": 6.32,
+     "false_det_pct": 25.6,
+     "ms_per_frame": 351.9
+    },
+    "hybrid/greedy": {
+     "missed_pct": 12.3,
+     "id_switch": 69,
+     "tracking_failure": 6,
+     "eligible": 3142,
+     "missed": 386,
+     "det_per_frame": 15.41,
+     "false_det_pct": 48.7,
+     "ms_per_frame": 375.5
+    },
+    "hybrid/kalman": {
+     "missed_pct": 12.3,
+     "id_switch": 65,
+     "tracking_failure": 6,
+     "eligible": 3142,
+     "missed": 386,
+     "det_per_frame": 15.41,
+     "false_det_pct": 48.7,
+     "ms_per_frame": 375.5
+    }
+   }
+  },
+  {
+   "sequence": "MOT20-01",
+   "camera": "moving",
+   "mean_people_per_frame": 46.3,
+   "frames": 429,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 35.3,
+     "id_switch": 193,
+     "tracking_failure": 70,
+     "eligible": 9040,
+     "missed": 3187,
+     "det_per_frame": 60.97,
+     "false_det_pct": 56.8,
+     "ms_per_frame": 25.6
+    },
+    "base/kalman": {
+     "missed_pct": 35.3,
+     "id_switch": 197,
+     "tracking_failure": 70,
+     "eligible": 9040,
+     "missed": 3187,
+     "det_per_frame": 60.97,
+     "false_det_pct": 56.8,
+     "ms_per_frame": 25.6
+    },
+    "shadow/greedy": {
+     "missed_pct": 48.6,
+     "id_switch": 173,
+     "tracking_failure": 113,
+     "eligible": 9040,
+     "missed": 4392,
+     "det_per_frame": 41.92,
+     "false_det_pct": 53.1,
+     "ms_per_frame": 27.2
+    },
+    "shadow/kalman": {
+     "missed_pct": 48.6,
+     "id_switch": 176,
+     "tracking_failure": 113,
+     "eligible": 9040,
+     "missed": 4392,
+     "det_per_frame": 41.92,
+     "false_det_pct": 53.1,
+     "ms_per_frame": 27.2
+    },
+    "stab/greedy": {
+     "missed_pct": 53.9,
+     "id_switch": 128,
+     "tracking_failure": 102,
+     "eligible": 9040,
+     "missed": 4869,
+     "det_per_frame": 15.05,
+     "false_det_pct": 10.3,
+     "ms_per_frame": 46.0
+    },
+    "stab/kalman": {
+     "missed_pct": 53.9,
+     "id_switch": 136,
+     "tracking_failure": 102,
+     "eligible": 9040,
+     "missed": 4869,
+     "det_per_frame": 15.05,
+     "false_det_pct": 10.3,
+     "ms_per_frame": 46.0
+    },
+    "hog/greedy": {
+     "missed_pct": 54.7,
+     "id_switch": 74,
+     "tracking_failure": 130,
+     "eligible": 9040,
+     "missed": 4941,
+     "det_per_frame": 11.72,
+     "false_det_pct": 2.5,
+     "ms_per_frame": 371.9
+    },
+    "hog/kalman": {
+     "missed_pct": 54.7,
+     "id_switch": 75,
+     "tracking_failure": 130,
+     "eligible": 9040,
+     "missed": 4941,
+     "det_per_frame": 11.72,
+     "false_det_pct": 2.5,
+     "ms_per_frame": 371.9
+    },
+    "hybrid/greedy": {
+     "missed_pct": 54.6,
+     "id_switch": 74,
+     "tracking_failure": 130,
+     "eligible": 9040,
+     "missed": 4938,
+     "det_per_frame": 11.74,
+     "false_det_pct": 2.6,
+     "ms_per_frame": 372.4
+    },
+    "hybrid/kalman": {
+     "missed_pct": 54.6,
+     "id_switch": 75,
+     "tracking_failure": 130,
+     "eligible": 9040,
+     "missed": 4938,
+     "det_per_frame": 11.74,
+     "false_det_pct": 2.6,
+     "ms_per_frame": 372.4
+    }
+   }
+  },
+  {
+   "sequence": "MOT20-02",
+   "camera": "static",
+   "mean_people_per_frame": 41.3,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 39.2,
+     "id_switch": 251,
+     "tracking_failure": 111,
+     "eligible": 11919,
+     "missed": 4676,
+     "det_per_frame": 54.93,
+     "false_det_pct": 57.3,
+     "ms_per_frame": 24.3
+    },
+    "base/kalman": {
+     "missed_pct": 39.2,
+     "id_switch": 246,
+     "tracking_failure": 111,
+     "eligible": 11919,
+     "missed": 4676,
+     "det_per_frame": 54.93,
+     "false_det_pct": 57.3,
+     "ms_per_frame": 24.3
+    },
+    "shadow/greedy": {
+     "missed_pct": 44.3,
+     "id_switch": 215,
+     "tracking_failure": 130,
+     "eligible": 11919,
+     "missed": 5286,
+     "det_per_frame": 35.11,
+     "false_det_pct": 45.6,
+     "ms_per_frame": 25.9
+    },
+    "shadow/kalman": {
+     "missed_pct": 44.3,
+     "id_switch": 201,
+     "tracking_failure": 130,
+     "eligible": 11919,
+     "missed": 5286,
+     "det_per_frame": 35.11,
+     "false_det_pct": 45.6,
+     "ms_per_frame": 25.9
+    },
+    "stab/greedy": {
+     "missed_pct": 50.3,
+     "id_switch": 201,
+     "tracking_failure": 141,
+     "eligible": 11919,
+     "missed": 5993,
+     "det_per_frame": 17.8,
+     "false_det_pct": 15.1,
+     "ms_per_frame": 42.9
+    },
+    "stab/kalman": {
+     "missed_pct": 50.3,
+     "id_switch": 210,
+     "tracking_failure": 141,
+     "eligible": 11919,
+     "missed": 5993,
+     "det_per_frame": 17.8,
+     "false_det_pct": 15.1,
+     "ms_per_frame": 42.9
+    },
+    "hog/greedy": {
+     "missed_pct": 48.2,
+     "id_switch": 93,
+     "tracking_failure": 147,
+     "eligible": 11919,
+     "missed": 5748,
+     "det_per_frame": 13.84,
+     "false_det_pct": 11.4,
+     "ms_per_frame": 340.3
+    },
+    "hog/kalman": {
+     "missed_pct": 48.2,
+     "id_switch": 94,
+     "tracking_failure": 147,
+     "eligible": 11919,
+     "missed": 5748,
+     "det_per_frame": 13.84,
+     "false_det_pct": 11.4,
+     "ms_per_frame": 340.3
+    },
+    "hybrid/greedy": {
+     "missed_pct": 24.6,
+     "id_switch": 204,
+     "tracking_failure": 77,
+     "eligible": 11919,
+     "missed": 2937,
+     "det_per_frame": 41.49,
+     "false_det_pct": 41.5,
+     "ms_per_frame": 365.7
+    },
+    "hybrid/kalman": {
+     "missed_pct": 24.6,
+     "id_switch": 200,
+     "tracking_failure": 77,
+     "eligible": 11919,
+     "missed": 2937,
+     "det_per_frame": 41.49,
+     "false_det_pct": 41.5,
+     "ms_per_frame": 365.7
+    }
+   }
+  },
+  {
+   "sequence": "MOT20-03",
+   "camera": "moving",
+   "mean_people_per_frame": 93.2,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 46.2,
+     "id_switch": 527,
+     "tracking_failure": 443,
+     "eligible": 41467,
+     "missed": 19139,
+     "det_per_frame": 58.02,
+     "false_det_pct": 24.0,
+     "ms_per_frame": 27.9
+    },
+    "base/kalman": {
+     "missed_pct": 46.2,
+     "id_switch": 533,
+     "tracking_failure": 443,
+     "eligible": 41467,
+     "missed": 19139,
+     "det_per_frame": 58.02,
+     "false_det_pct": 24.0,
+     "ms_per_frame": 27.9
+    },
+    "shadow/greedy": {
+     "missed_pct": 59.6,
+     "id_switch": 342,
+     "tracking_failure": 530,
+     "eligible": 41467,
+     "missed": 24723,
+     "det_per_frame": 36.24,
+     "false_det_pct": 14.1,
+     "ms_per_frame": 30.4
+    },
+    "shadow/kalman": {
+     "missed_pct": 59.6,
+     "id_switch": 340,
+     "tracking_failure": 530,
+     "eligible": 41467,
+     "missed": 24723,
+     "det_per_frame": 36.24,
+     "false_det_pct": 14.1,
+     "ms_per_frame": 30.4
+    },
+    "stab/greedy": {
+     "missed_pct": 94.9,
+     "id_switch": 20,
+     "tracking_failure": 518,
+     "eligible": 41467,
+     "missed": 39350,
+     "det_per_frame": 4.25,
+     "false_det_pct": 11.4,
+     "ms_per_frame": 49.1
+    },
+    "stab/kalman": {
+     "missed_pct": 94.9,
+     "id_switch": 27,
+     "tracking_failure": 518,
+     "eligible": 41467,
+     "missed": 39350,
+     "det_per_frame": 4.25,
+     "false_det_pct": 11.4,
+     "ms_per_frame": 49.1
+    },
+    "hog/greedy": {
+     "missed_pct": 46.7,
+     "id_switch": 161,
+     "tracking_failure": 414,
+     "eligible": 41467,
+     "missed": 19349,
+     "det_per_frame": 40.0,
+     "false_det_pct": 4.2,
+     "ms_per_frame": 412.8
+    },
+    "hog/kalman": {
+     "missed_pct": 46.7,
+     "id_switch": 163,
+     "tracking_failure": 414,
+     "eligible": 41467,
+     "missed": 19349,
+     "det_per_frame": 40.0,
+     "false_det_pct": 4.2,
+     "ms_per_frame": 412.8
+    },
+    "hybrid/greedy": {
+     "missed_pct": 46.7,
+     "id_switch": 161,
+     "tracking_failure": 414,
+     "eligible": 41467,
+     "missed": 19349,
+     "det_per_frame": 40.0,
+     "false_det_pct": 4.2,
+     "ms_per_frame": 412.8
+    },
+    "hybrid/kalman": {
+     "missed_pct": 46.7,
+     "id_switch": 163,
+     "tracking_failure": 414,
+     "eligible": 41467,
+     "missed": 19349,
+     "det_per_frame": 40.0,
+     "false_det_pct": 4.2,
+     "ms_per_frame": 412.8
+    }
+   }
+  },
+  {
+   "sequence": "MOT17-04",
+   "camera": "static",
+   "mean_people_per_frame": 44.6,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 49.2,
+     "id_switch": 180,
+     "tracking_failure": 151,
+     "eligible": 17275,
+     "missed": 8506,
+     "det_per_frame": 21.04,
+     "false_det_pct": 10.8,
+     "ms_per_frame": 18.7
+    },
+    "base/kalman": {
+     "missed_pct": 49.2,
+     "id_switch": 195,
+     "tracking_failure": 151,
+     "eligible": 17275,
+     "missed": 8506,
+     "det_per_frame": 21.04,
+     "false_det_pct": 10.8,
+     "ms_per_frame": 18.7
+    },
+    "shadow/greedy": {
+     "missed_pct": 58.8,
+     "id_switch": 135,
+     "tracking_failure": 139,
+     "eligible": 17275,
+     "missed": 10155,
+     "det_per_frame": 15.34,
+     "false_det_pct": 4.4,
+     "ms_per_frame": 19.7
+    },
+    "shadow/kalman": {
+     "missed_pct": 58.8,
+     "id_switch": 127,
+     "tracking_failure": 139,
+     "eligible": 17275,
+     "missed": 10155,
+     "det_per_frame": 15.34,
+     "false_det_pct": 4.4,
+     "ms_per_frame": 19.7
+    },
+    "stab/greedy": {
+     "missed_pct": 86.8,
+     "id_switch": 67,
+     "tracking_failure": 168,
+     "eligible": 17275,
+     "missed": 14991,
+     "det_per_frame": 6.38,
+     "false_det_pct": 23.2,
+     "ms_per_frame": 37.6
+    },
+    "stab/kalman": {
+     "missed_pct": 86.8,
+     "id_switch": 83,
+     "tracking_failure": 168,
+     "eligible": 17275,
+     "missed": 14991,
+     "det_per_frame": 6.38,
+     "false_det_pct": 23.2,
+     "ms_per_frame": 37.6
+    },
+    "hog/greedy": {
+     "missed_pct": 41.8,
+     "id_switch": 60,
+     "tracking_failure": 151,
+     "eligible": 17275,
+     "missed": 7223,
+     "det_per_frame": 19.45,
+     "false_det_pct": 6.8,
+     "ms_per_frame": 314.1
+    },
+    "hog/kalman": {
+     "missed_pct": 41.8,
+     "id_switch": 71,
+     "tracking_failure": 151,
+     "eligible": 17275,
+     "missed": 7223,
+     "det_per_frame": 19.45,
+     "false_det_pct": 6.8,
+     "ms_per_frame": 314.1
+    },
+    "hybrid/greedy": {
+     "missed_pct": 28.7,
+     "id_switch": 111,
+     "tracking_failure": 111,
+     "eligible": 17275,
+     "missed": 4961,
+     "det_per_frame": 26.34,
+     "false_det_pct": 7.5,
+     "ms_per_frame": 333.8
+    },
+    "hybrid/kalman": {
+     "missed_pct": 28.7,
+     "id_switch": 114,
+     "tracking_failure": 111,
+     "eligible": 17275,
+     "missed": 4961,
+     "det_per_frame": 26.34,
+     "false_det_pct": 7.5,
+     "ms_per_frame": 333.8
+    }
+   }
+  },
+  {
+   "sequence": "MOT20-05",
+   "camera": "moving",
+   "mean_people_per_frame": 193.9,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 56.3,
+     "id_switch": 698,
+     "tracking_failure": 831,
+     "eligible": 58729,
+     "missed": 33054,
+     "det_per_frame": 62.86,
+     "false_det_pct": 9.3,
+     "ms_per_frame": 26.7
+    },
+    "base/kalman": {
+     "missed_pct": 56.3,
+     "id_switch": 717,
+     "tracking_failure": 831,
+     "eligible": 58729,
+     "missed": 33054,
+     "det_per_frame": 62.86,
+     "false_det_pct": 9.3,
+     "ms_per_frame": 26.7
+    },
+    "shadow/greedy": {
+     "missed_pct": 61.2,
+     "id_switch": 601,
+     "tracking_failure": 876,
+     "eligible": 58729,
+     "missed": 35920,
+     "det_per_frame": 53.53,
+     "false_det_pct": 8.7,
+     "ms_per_frame": 27.7
+    },
+    "shadow/kalman": {
+     "missed_pct": 61.2,
+     "id_switch": 597,
+     "tracking_failure": 876,
+     "eligible": 58729,
+     "missed": 35920,
+     "det_per_frame": 53.53,
+     "false_det_pct": 8.7,
+     "ms_per_frame": 27.7
+    },
+    "stab/greedy": {
+     "missed_pct": 90.1,
+     "id_switch": 141,
+     "tracking_failure": 935,
+     "eligible": 58729,
+     "missed": 52895,
+     "det_per_frame": 11.26,
+     "false_det_pct": 0.8,
+     "ms_per_frame": 45.0
+    },
+    "stab/kalman": {
+     "missed_pct": 90.1,
+     "id_switch": 150,
+     "tracking_failure": 935,
+     "eligible": 58729,
+     "missed": 52895,
+     "det_per_frame": 11.26,
+     "false_det_pct": 0.8,
+     "ms_per_frame": 45.0
+    },
+    "hog/greedy": {
+     "missed_pct": 80.0,
+     "id_switch": 192,
+     "tracking_failure": 1211,
+     "eligible": 58729,
+     "missed": 46995,
+     "det_per_frame": 22.36,
+     "false_det_pct": 6.5,
+     "ms_per_frame": 370.4
+    },
+    "hog/kalman": {
+     "missed_pct": 80.0,
+     "id_switch": 186,
+     "tracking_failure": 1211,
+     "eligible": 58729,
+     "missed": 46995,
+     "det_per_frame": 22.36,
+     "false_det_pct": 6.5,
+     "ms_per_frame": 370.4
+    },
+    "hybrid/greedy": {
+     "missed_pct": 80.0,
+     "id_switch": 192,
+     "tracking_failure": 1211,
+     "eligible": 58729,
+     "missed": 46995,
+     "det_per_frame": 22.36,
+     "false_det_pct": 6.5,
+     "ms_per_frame": 370.5
+    },
+    "hybrid/kalman": {
+     "missed_pct": 80.0,
+     "id_switch": 186,
+     "tracking_failure": 1211,
+     "eligible": 58729,
+     "missed": 46995,
+     "det_per_frame": 22.36,
+     "false_det_pct": 6.5,
+     "ms_per_frame": 370.5
+    }
+   }
+  },
+  {
+   "sequence": "MOT17-02",
+   "camera": "static",
+   "mean_people_per_frame": 31.0,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 74.4,
+     "id_switch": 71,
+     "tracking_failure": 93,
+     "eligible": 7237,
+     "missed": 5387,
+     "det_per_frame": 12.58,
+     "false_det_pct": 53.7,
+     "ms_per_frame": 18.6
+    },
+    "base/kalman": {
+     "missed_pct": 74.4,
+     "id_switch": 77,
+     "tracking_failure": 93,
+     "eligible": 7237,
+     "missed": 5387,
+     "det_per_frame": 12.58,
+     "false_det_pct": 53.7,
+     "ms_per_frame": 18.6
+    },
+    "shadow/greedy": {
+     "missed_pct": 74.9,
+     "id_switch": 66,
+     "tracking_failure": 94,
+     "eligible": 7237,
+     "missed": 5417,
+     "det_per_frame": 10.18,
+     "false_det_pct": 44.9,
+     "ms_per_frame": 19.5
+    },
+    "shadow/kalman": {
+     "missed_pct": 74.9,
+     "id_switch": 69,
+     "tracking_failure": 94,
+     "eligible": 7237,
+     "missed": 5417,
+     "det_per_frame": 10.18,
+     "false_det_pct": 44.9,
+     "ms_per_frame": 19.5
+    },
+    "stab/greedy": {
+     "missed_pct": 77.0,
+     "id_switch": 72,
+     "tracking_failure": 104,
+     "eligible": 7237,
+     "missed": 5573,
+     "det_per_frame": 9.25,
+     "false_det_pct": 44.3,
+     "ms_per_frame": 34.2
+    },
+    "stab/kalman": {
+     "missed_pct": 77.0,
+     "id_switch": 70,
+     "tracking_failure": 104,
+     "eligible": 7237,
+     "missed": 5573,
+     "det_per_frame": 9.25,
+     "false_det_pct": 44.3,
+     "ms_per_frame": 34.2
+    },
+    "hog/greedy": {
+     "missed_pct": 67.8,
+     "id_switch": 39,
+     "tracking_failure": 95,
+     "eligible": 7237,
+     "missed": 4908,
+     "det_per_frame": 4.75,
+     "false_det_pct": 6.3,
+     "ms_per_frame": 291.7
+    },
+    "hog/kalman": {
+     "missed_pct": 67.8,
+     "id_switch": 32,
+     "tracking_failure": 95,
+     "eligible": 7237,
+     "missed": 4908,
+     "det_per_frame": 4.75,
+     "false_det_pct": 6.3,
+     "ms_per_frame": 291.7
+    },
+    "hybrid/greedy": {
+     "missed_pct": 57.8,
+     "id_switch": 65,
+     "tracking_failure": 74,
+     "eligible": 7237,
+     "missed": 4181,
+     "det_per_frame": 13.36,
+     "false_det_pct": 35.5,
+     "ms_per_frame": 311.2
+    },
+    "hybrid/kalman": {
+     "missed_pct": 57.8,
+     "id_switch": 65,
+     "tracking_failure": 74,
+     "eligible": 7237,
+     "missed": 4181,
+     "det_per_frame": 13.36,
+     "false_det_pct": 35.5,
+     "ms_per_frame": 311.2
+    }
+   }
+  },
+  {
+   "sequence": "ETH-Sunnyday",
+   "camera": "moving",
+   "mean_people_per_frame": 5.2,
+   "frames": 354,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 13.1,
+     "id_switch": 43,
+     "tracking_failure": 1,
+     "eligible": 1858,
+     "missed": 244,
+     "det_per_frame": 51.0,
+     "false_det_pct": 83.4,
+     "ms_per_frame": 15.6
+    },
+    "base/kalman": {
+     "missed_pct": 13.1,
+     "id_switch": 43,
+     "tracking_failure": 1,
+     "eligible": 1858,
+     "missed": 244,
+     "det_per_frame": 51.0,
+     "false_det_pct": 83.4,
+     "ms_per_frame": 15.6
+    },
+    "shadow/greedy": {
+     "missed_pct": 20.6,
+     "id_switch": 48,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 383,
+     "det_per_frame": 32.72,
+     "false_det_pct": 80.2,
+     "ms_per_frame": 17.8
+    },
+    "shadow/kalman": {
+     "missed_pct": 20.6,
+     "id_switch": 43,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 383,
+     "det_per_frame": 32.72,
+     "false_det_pct": 80.2,
+     "ms_per_frame": 17.8
+    },
+    "stab/greedy": {
+     "missed_pct": 24.3,
+     "id_switch": 38,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 451,
+     "det_per_frame": 21.48,
+     "false_det_pct": 72.4,
+     "ms_per_frame": 26.4
+    },
+    "stab/kalman": {
+     "missed_pct": 24.3,
+     "id_switch": 38,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 451,
+     "det_per_frame": 21.48,
+     "false_det_pct": 72.4,
+     "ms_per_frame": 26.4
+    },
+    "hog/greedy": {
+     "missed_pct": 24.3,
+     "id_switch": 13,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 451,
+     "det_per_frame": 4.73,
+     "false_det_pct": 12.7,
+     "ms_per_frame": 165.1
+    },
+    "hog/kalman": {
+     "missed_pct": 24.3,
+     "id_switch": 11,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 451,
+     "det_per_frame": 4.73,
+     "false_det_pct": 12.7,
+     "ms_per_frame": 165.1
+    },
+    "hybrid/greedy": {
+     "missed_pct": 24.3,
+     "id_switch": 13,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 451,
+     "det_per_frame": 4.73,
+     "false_det_pct": 12.7,
+     "ms_per_frame": 165.2
+    },
+    "hybrid/kalman": {
+     "missed_pct": 24.3,
+     "id_switch": 11,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 451,
+     "det_per_frame": 4.73,
+     "false_det_pct": 12.7,
+     "ms_per_frame": 165.2
+    }
+   }
+  },
+  {
+   "sequence": "KITTI-13",
+   "camera": "moving",
+   "mean_people_per_frame": 2.2,
+   "frames": 340,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 17.7,
+     "id_switch": 10,
+     "tracking_failure": 1,
+     "eligible": 762,
+     "missed": 135,
+     "det_per_frame": 43.18,
+     "false_det_pct": 92.7,
+     "ms_per_frame": 11.9
+    },
+    "base/kalman": {
+     "missed_pct": 17.7,
+     "id_switch": 9,
+     "tracking_failure": 1,
+     "eligible": 762,
+     "missed": 135,
+     "det_per_frame": 43.18,
+     "false_det_pct": 92.7,
+     "ms_per_frame": 11.9
+    },
+    "shadow/greedy": {
+     "missed_pct": 20.3,
+     "id_switch": 11,
+     "tracking_failure": 1,
+     "eligible": 762,
+     "missed": 155,
+     "det_per_frame": 31.85,
+     "false_det_pct": 91.0,
+     "ms_per_frame": 13.5
+    },
+    "shadow/kalman": {
+     "missed_pct": 20.3,
+     "id_switch": 10,
+     "tracking_failure": 1,
+     "eligible": 762,
+     "missed": 155,
+     "det_per_frame": 31.85,
+     "false_det_pct": 91.0,
+     "ms_per_frame": 13.5
+    },
+    "stab/greedy": {
+     "missed_pct": 56.8,
+     "id_switch": 7,
+     "tracking_failure": 13,
+     "eligible": 762,
+     "missed": 433,
+     "det_per_frame": 19.11,
+     "false_det_pct": 93.2,
+     "ms_per_frame": 20.9
+    },
+    "stab/kalman": {
+     "missed_pct": 56.8,
+     "id_switch": 7,
+     "tracking_failure": 13,
+     "eligible": 762,
+     "missed": 433,
+     "det_per_frame": 19.11,
+     "false_det_pct": 93.2,
+     "ms_per_frame": 20.9
+    },
+    "hog/greedy": {
+     "missed_pct": 52.9,
+     "id_switch": 4,
+     "tracking_failure": 7,
+     "eligible": 762,
+     "missed": 403,
+     "det_per_frame": 1.56,
+     "false_det_pct": 31.4,
+     "ms_per_frame": 120.1
+    },
+    "hog/kalman": {
+     "missed_pct": 52.9,
+     "id_switch": 3,
+     "tracking_failure": 7,
+     "eligible": 762,
+     "missed": 403,
+     "det_per_frame": 1.56,
+     "false_det_pct": 31.4,
+     "ms_per_frame": 120.1
+    },
+    "hybrid/greedy": {
+     "missed_pct": 52.9,
+     "id_switch": 4,
+     "tracking_failure": 7,
+     "eligible": 762,
+     "missed": 403,
+     "det_per_frame": 1.56,
+     "false_det_pct": 31.4,
+     "ms_per_frame": 120.1
+    },
+    "hybrid/kalman": {
+     "missed_pct": 52.9,
+     "id_switch": 3,
+     "tracking_failure": 7,
+     "eligible": 762,
+     "missed": 403,
+     "det_per_frame": 1.56,
+     "false_det_pct": 31.4,
+     "ms_per_frame": 120.1
+    }
+   }
+  },
+  {
+   "sequence": "ETH-Bahnhof",
+   "camera": "moving",
+   "mean_people_per_frame": 5.7,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 24.6,
+     "id_switch": 70,
+     "tracking_failure": 14,
+     "eligible": 3392,
+     "missed": 833,
+     "det_per_frame": 34.85,
+     "false_det_pct": 79.2,
+     "ms_per_frame": 13.5
+    },
+    "base/kalman": {
+     "missed_pct": 24.5,
+     "id_switch": 64,
+     "tracking_failure": 14,
+     "eligible": 3392,
+     "missed": 832,
+     "det_per_frame": 34.85,
+     "false_det_pct": 79.2,
+     "ms_per_frame": 13.5
+    },
+    "shadow/greedy": {
+     "missed_pct": 23.4,
+     "id_switch": 67,
+     "tracking_failure": 13,
+     "eligible": 3392,
+     "missed": 794,
+     "det_per_frame": 27.08,
+     "false_det_pct": 73.2,
+     "ms_per_frame": 14.8
+    },
+    "shadow/kalman": {
+     "missed_pct": 23.4,
+     "id_switch": 68,
+     "tracking_failure": 13,
+     "eligible": 3392,
+     "missed": 794,
+     "det_per_frame": 27.08,
+     "false_det_pct": 73.2,
+     "ms_per_frame": 14.8
+    },
+    "stab/greedy": {
+     "missed_pct": 25.8,
+     "id_switch": 56,
+     "tracking_failure": 2,
+     "eligible": 3392,
+     "missed": 874,
+     "det_per_frame": 19.48,
+     "false_det_pct": 69.5,
+     "ms_per_frame": 22.7
+    },
+    "stab/kalman": {
+     "missed_pct": 25.8,
+     "id_switch": 57,
+     "tracking_failure": 2,
+     "eligible": 3392,
+     "missed": 874,
+     "det_per_frame": 19.48,
+     "false_det_pct": 69.5,
+     "ms_per_frame": 22.7
+    },
+    "hog/greedy": {
+     "missed_pct": 33.6,
+     "id_switch": 31,
+     "tracking_failure": 21,
+     "eligible": 3392,
+     "missed": 1140,
+     "det_per_frame": 4.7,
+     "false_det_pct": 15.5,
+     "ms_per_frame": 152.8
+    },
+    "hog/kalman": {
+     "missed_pct": 33.6,
+     "id_switch": 22,
+     "tracking_failure": 21,
+     "eligible": 3392,
+     "missed": 1140,
+     "det_per_frame": 4.7,
+     "false_det_pct": 15.5,
+     "ms_per_frame": 152.8
+    },
+    "hybrid/greedy": {
+     "missed_pct": 33.6,
+     "id_switch": 31,
+     "tracking_failure": 21,
+     "eligible": 3392,
+     "missed": 1140,
+     "det_per_frame": 4.7,
+     "false_det_pct": 15.5,
+     "ms_per_frame": 152.9
+    },
+    "hybrid/kalman": {
+     "missed_pct": 33.6,
+     "id_switch": 22,
+     "tracking_failure": 21,
+     "eligible": 3392,
+     "missed": 1140,
+     "det_per_frame": 4.7,
+     "false_det_pct": 15.5,
+     "ms_per_frame": 152.9
+    }
+   }
+  },
+  {
+   "sequence": "MOT17-05",
+   "camera": "moving",
+   "mean_people_per_frame": 8.0,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 25.9,
+     "id_switch": 49,
+     "tracking_failure": 10,
+     "eligible": 2427,
+     "missed": 629,
+     "det_per_frame": 48.19,
+     "false_det_pct": 80.8,
+     "ms_per_frame": 15.2
+    },
+    "base/kalman": {
+     "missed_pct": 25.9,
+     "id_switch": 49,
+     "tracking_failure": 10,
+     "eligible": 2427,
+     "missed": 629,
+     "det_per_frame": 48.19,
+     "false_det_pct": 80.8,
+     "ms_per_frame": 15.2
+    },
+    "shadow/greedy": {
+     "missed_pct": 59.7,
+     "id_switch": 22,
+     "tracking_failure": 37,
+     "eligible": 2427,
+     "missed": 1448,
+     "det_per_frame": 20.07,
+     "false_det_pct": 80.5,
+     "ms_per_frame": 17.2
+    },
+    "shadow/kalman": {
+     "missed_pct": 59.7,
+     "id_switch": 22,
+     "tracking_failure": 37,
+     "eligible": 2427,
+     "missed": 1448,
+     "det_per_frame": 20.07,
+     "false_det_pct": 80.5,
+     "ms_per_frame": 17.2
+    },
+    "stab/greedy": {
+     "missed_pct": 60.0,
+     "id_switch": 9,
+     "tracking_failure": 29,
+     "eligible": 2427,
+     "missed": 1456,
+     "det_per_frame": 14.68,
+     "false_det_pct": 79.9,
+     "ms_per_frame": 25.8
+    },
+    "stab/kalman": {
+     "missed_pct": 60.0,
+     "id_switch": 17,
+     "tracking_failure": 29,
+     "eligible": 2427,
+     "missed": 1456,
+     "det_per_frame": 14.68,
+     "false_det_pct": 79.9,
+     "ms_per_frame": 25.8
+    },
+    "hog/greedy": {
+     "missed_pct": 58.3,
+     "id_switch": 24,
+     "tracking_failure": 21,
+     "eligible": 2427,
+     "missed": 1415,
+     "det_per_frame": 2.92,
+     "false_det_pct": 21.4,
+     "ms_per_frame": 160.5
+    },
+    "hog/kalman": {
+     "missed_pct": 58.3,
+     "id_switch": 21,
+     "tracking_failure": 21,
+     "eligible": 2427,
+     "missed": 1415,
+     "det_per_frame": 2.92,
+     "false_det_pct": 21.4,
+     "ms_per_frame": 160.5
+    },
+    "hybrid/greedy": {
+     "missed_pct": 58.3,
+     "id_switch": 24,
+     "tracking_failure": 21,
+     "eligible": 2427,
+     "missed": 1415,
+     "det_per_frame": 2.92,
+     "false_det_pct": 21.4,
+     "ms_per_frame": 160.5
+    },
+    "hybrid/kalman": {
+     "missed_pct": 58.3,
+     "id_switch": 21,
+     "tracking_failure": 21,
+     "eligible": 2427,
+     "missed": 1415,
+     "det_per_frame": 2.92,
+     "false_det_pct": 21.4,
+     "ms_per_frame": 160.5
+    }
+   }
+  },
+  {
+   "sequence": "MOT17-11",
+   "camera": "moving",
+   "mean_people_per_frame": 10.6,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 41.6,
+     "id_switch": 85,
+     "tracking_failure": 44,
+     "eligible": 4095,
+     "missed": 1703,
+     "det_per_frame": 49.14,
+     "false_det_pct": 85.5,
+     "ms_per_frame": 21.5
+    },
+    "base/kalman": {
+     "missed_pct": 41.6,
+     "id_switch": 83,
+     "tracking_failure": 44,
+     "eligible": 4095,
+     "missed": 1703,
+     "det_per_frame": 49.14,
+     "false_det_pct": 85.5,
+     "ms_per_frame": 21.5
+    },
+    "shadow/greedy": {
+     "missed_pct": 38.9,
+     "id_switch": 98,
+     "tracking_failure": 39,
+     "eligible": 4095,
+     "missed": 1594,
+     "det_per_frame": 45.71,
+     "false_det_pct": 84.5,
+     "ms_per_frame": 24.6
+    },
+    "shadow/kalman": {
+     "missed_pct": 38.9,
+     "id_switch": 98,
+     "tracking_failure": 39,
+     "eligible": 4095,
+     "missed": 1594,
+     "det_per_frame": 45.71,
+     "false_det_pct": 84.5,
+     "ms_per_frame": 24.6
+    },
+    "stab/greedy": {
+     "missed_pct": 49.4,
+     "id_switch": 71,
+     "tracking_failure": 56,
+     "eligible": 4095,
+     "missed": 2023,
+     "det_per_frame": 22.23,
+     "false_det_pct": 76.1,
+     "ms_per_frame": 34.2
+    },
+    "stab/kalman": {
+     "missed_pct": 49.4,
+     "id_switch": 77,
+     "tracking_failure": 56,
+     "eligible": 4095,
+     "missed": 2023,
+     "det_per_frame": 22.23,
+     "false_det_pct": 76.1,
+     "ms_per_frame": 34.2
+    },
+    "hog/greedy": {
+     "missed_pct": 40.6,
+     "id_switch": 15,
+     "tracking_failure": 45,
+     "eligible": 4095,
+     "missed": 1662,
+     "det_per_frame": 5.18,
+     "false_det_pct": 19.3,
+     "ms_per_frame": 267.0
+    },
+    "hog/kalman": {
+     "missed_pct": 40.6,
+     "id_switch": 17,
+     "tracking_failure": 45,
+     "eligible": 4095,
+     "missed": 1662,
+     "det_per_frame": 5.18,
+     "false_det_pct": 19.3,
+     "ms_per_frame": 267.0
+    },
+    "hybrid/greedy": {
+     "missed_pct": 40.6,
+     "id_switch": 15,
+     "tracking_failure": 45,
+     "eligible": 4095,
+     "missed": 1662,
+     "det_per_frame": 5.18,
+     "false_det_pct": 19.3,
+     "ms_per_frame": 267.1
+    },
+    "hybrid/kalman": {
+     "missed_pct": 40.6,
+     "id_switch": 17,
+     "tracking_failure": 45,
+     "eligible": 4095,
+     "missed": 1662,
+     "det_per_frame": 5.18,
+     "false_det_pct": 19.3,
+     "ms_per_frame": 267.1
+    }
+   }
+  },
+  {
+   "sequence": "MOT17-13",
+   "camera": "moving",
+   "mean_people_per_frame": 17.8,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 47.1,
+     "id_switch": 98,
+     "tracking_failure": 78,
+     "eligible": 7135,
+     "missed": 3362,
+     "det_per_frame": 51.83,
+     "false_det_pct": 81.5,
+     "ms_per_frame": 21.5
+    },
+    "base/kalman": {
+     "missed_pct": 47.1,
+     "id_switch": 106,
+     "tracking_failure": 78,
+     "eligible": 7135,
+     "missed": 3362,
+     "det_per_frame": 51.83,
+     "false_det_pct": 81.5,
+     "ms_per_frame": 21.5
+    },
+    "shadow/greedy": {
+     "missed_pct": 53.7,
+     "id_switch": 99,
+     "tracking_failure": 99,
+     "eligible": 7135,
+     "missed": 3829,
+     "det_per_frame": 37.57,
+     "false_det_pct": 79.6,
+     "ms_per_frame": 23.7
+    },
+    "shadow/kalman": {
+     "missed_pct": 53.7,
+     "id_switch": 98,
+     "tracking_failure": 99,
+     "eligible": 7135,
+     "missed": 3829,
+     "det_per_frame": 37.57,
+     "false_det_pct": 79.6,
+     "ms_per_frame": 23.7
+    },
+    "stab/greedy": {
+     "missed_pct": 75.6,
+     "id_switch": 43,
+     "tracking_failure": 135,
+     "eligible": 7135,
+     "missed": 5394,
+     "det_per_frame": 13.38,
+     "false_det_pct": 73.7,
+     "ms_per_frame": 35.0
+    },
+    "stab/kalman": {
+     "missed_pct": 75.6,
+     "id_switch": 34,
+     "tracking_failure": 135,
+     "eligible": 7135,
+     "missed": 5394,
+     "det_per_frame": 13.38,
+     "false_det_pct": 73.7,
+     "ms_per_frame": 35.0
+    },
+    "hog/greedy": {
+     "missed_pct": 74.0,
+     "id_switch": 36,
+     "tracking_failure": 126,
+     "eligible": 7135,
+     "missed": 5281,
+     "det_per_frame": 3.94,
+     "false_det_pct": 15.8,
+     "ms_per_frame": 261.9
+    },
+    "hog/kalman": {
+     "missed_pct": 74.0,
+     "id_switch": 25,
+     "tracking_failure": 126,
+     "eligible": 7135,
+     "missed": 5281,
+     "det_per_frame": 3.94,
+     "false_det_pct": 15.8,
+     "ms_per_frame": 261.9
+    },
+    "hybrid/greedy": {
+     "missed_pct": 74.0,
+     "id_switch": 36,
+     "tracking_failure": 126,
+     "eligible": 7135,
+     "missed": 5281,
+     "det_per_frame": 3.94,
+     "false_det_pct": 15.8,
+     "ms_per_frame": 262.0
+    },
+    "hybrid/kalman": {
+     "missed_pct": 74.0,
+     "id_switch": 25,
+     "tracking_failure": 126,
+     "eligible": 7135,
+     "missed": 5281,
+     "det_per_frame": 3.94,
+     "false_det_pct": 15.8,
+     "ms_per_frame": 262.0
+    }
+   }
+  },
+  {
+   "sequence": "MOT17-10",
+   "camera": "moving",
+   "mean_people_per_frame": 20.0,
+   "frames": 600,
+   "results": {
+    "base/greedy": {
+     "missed_pct": 59.0,
+     "id_switch": 90,
+     "tracking_failure": 115,
+     "eligible": 8347,
+     "missed": 4921,
+     "det_per_frame": 43.8,
+     "false_det_pct": 82.8,
+     "ms_per_frame": 18.5
+    },
+    "base/kalman": {
+     "missed_pct": 59.0,
+     "id_switch": 99,
+     "tracking_failure": 115,
+     "eligible": 8347,
+     "missed": 4921,
+     "det_per_frame": 43.8,
+     "false_det_pct": 82.8,
+     "ms_per_frame": 18.5
+    },
+    "shadow/greedy": {
+     "missed_pct": 42.8,
+     "id_switch": 145,
+     "tracking_failure": 105,
+     "eligible": 8347,
+     "missed": 3569,
+     "det_per_frame": 37.68,
+     "false_det_pct": 72.3,
+     "ms_per_frame": 21.6
+    },
+    "shadow/kalman": {
+     "missed_pct": 42.8,
+     "id_switch": 151,
+     "tracking_failure": 105,
+     "eligible": 8347,
+     "missed": 3569,
+     "det_per_frame": 37.68,
+     "false_det_pct": 72.3,
+     "ms_per_frame": 21.6
+    },
+    "stab/greedy": {
+     "missed_pct": 68.4,
+     "id_switch": 47,
+     "tracking_failure": 147,
+     "eligible": 8347,
+     "missed": 5713,
+     "det_per_frame": 15.74,
+     "false_det_pct": 65.0,
+     "ms_per_frame": 28.0
+    },
+    "stab/kalman": {
+     "missed_pct": 68.4,
+     "id_switch": 50,
+     "tracking_failure": 147,
+     "eligible": 8347,
+     "missed": 5713,
+     "det_per_frame": 15.74,
+     "false_det_pct": 65.0,
+     "ms_per_frame": 28.0
+    },
+    "hog/greedy": {
+     "missed_pct": 56.2,
+     "id_switch": 48,
+     "tracking_failure": 126,
+     "eligible": 8347,
+     "missed": 4695,
+     "det_per_frame": 7.14,
+     "false_det_pct": 12.3,
+     "ms_per_frame": 236.3
+    },
+    "hog/kalman": {
+     "missed_pct": 56.2,
+     "id_switch": 42,
+     "tracking_failure": 126,
+     "eligible": 8347,
+     "missed": 4695,
+     "det_per_frame": 7.14,
+     "false_det_pct": 12.3,
+     "ms_per_frame": 236.3
+    },
+    "hybrid/greedy": {
+     "missed_pct": 56.2,
+     "id_switch": 48,
+     "tracking_failure": 126,
+     "eligible": 8347,
+     "missed": 4695,
+     "det_per_frame": 7.14,
+     "false_det_pct": 12.3,
+     "ms_per_frame": 236.4
+    },
+    "hybrid/kalman": {
+     "missed_pct": 56.2,
+     "id_switch": 42,
+     "tracking_failure": 126,
+     "eligible": 8347,
+     "missed": 4695,
+     "det_per_frame": 7.14,
+     "false_det_pct": 12.3,
+     "ms_per_frame": 236.4
+    }
+   }
+  }
+ ]
+}

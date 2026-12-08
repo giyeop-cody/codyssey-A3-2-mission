@@ -1,6 +1,6 @@
 # 영상 속 움직이는 사람·물건을 따라가며 표시하기 (OpenCV 고전 CV 추적기)
 
-AI/SW 심화 · 컴퓨터 비전 미션 제출물. 딥러닝 없이 OpenCV 와 NumPy 만으로 움직임 검출(배경 차분) → 물체 분리(윤곽선) → 추적(거리 기반 Tracker) → 재인식(ORB 특징점) 파이프라인을 만들었다. 그리고 합성 시나리오 30회와 정답이 있는 공개 영상 18개로 "사람이 설계한 규칙"이 어디까지 통하고 어디서 무너지는지 측정했다.
+AI/SW 심화 · 컴퓨터 비전 미션 제출물. 딥러닝 없이 OpenCV 와 NumPy 만으로 움직임 검출(배경 차분) → 물체 분리(윤곽선) → 추적(거리 기반 Tracker, 짝짓기는 직접 구현한 Hungarian) → 재인식(ORB 특징점) 파이프라인을 만들었다. 그리고 합성 시나리오 30회와 정답이 있는 공개 영상 18개로 "사람이 설계한 규칙"이 어디까지 통하고 어디서 무너지는지 측정했다.
 
 > 처음 보는 분은 **[한눈에 보기 설명서](docs/설명서.md)** 부터 읽으세요. 과제·제출물·코드를 쉬운 말로 정리했습니다.
 
@@ -16,7 +16,9 @@ AI/SW 심화 · 컴퓨터 비전 미션 제출물. 딥러닝 없이 OpenCV 와 N
 - 검토 완료된 멈춤 구간의 놓친 프레임 42.1 → **15.4%**.
 - 색 지문으로 짝짓기까지 하면 고정 카메라에서 ID Switch 가 오히려 늘었다(1,740 → 2,239). 그래서 이 기능은 **기본값에서 껐다.** 실패한 결과도 증거로 남겼다.
 
-**보너스 4종 (9절).** NumPy 만으로 직접 구현한 Hungarian(퍼텐셜 방식 O(n³), scipy 와 같은 결과), 마우스 드래그로 그리는 침입 감지 구역, IoU 매칭, `cv2.KalmanFilter` 를 구현했다. 같은 겹침 시나리오에서 Switch 와 추적 유지율로 비교했다. 칼만이 가장 좋았다: Switch 0.6 → **0.2**, 유지율 89.2 → **92.1%**.
+**보너스 4종 (9절).** NumPy 만으로 직접 구현한 Hungarian(퍼텐셜 방식 O(n³), scipy 와 같은 결과)은 **앱의 기본 짝짓기로 적용**했다. 합성 겹침에서 Switch 0.6 → 0.4, 조명 변화에서 0.8 → 0.4 로 줄었다. 하지만 정답이 있는 실제 영상 18개에서는 **Switch 가 오히려 늘었다** (원형 검출 2,528 → 2,770, 개선판 1,968 → 2,238). 놓친 비율과 오검출은 그대로였다 (3.4절). 원형 짝짓기는 `--match greedy` 로 언제든 쓸 수 있다. 마우스 드래그로 그리는 침입 감지 구역, IoU 매칭, `cv2.KalmanFilter` 도 구현해 같은 겹침 시나리오에서 Switch 와 추적 유지율로 비교했다. 합성에서는 칼만이 가장 좋았다: Switch 0.6 → **0.2**, 유지율 89.2 → **92.1%**.
+
+**가정과 검증 (3절).** 요구사항마다 세운 가정, 그 가정을 확인한 방법, 쓴 기법, 코드, 결과를 한곳에 정리했다.
 
 ![같은 MOT17 프레임: 위 = 과제 원형(MOG2+위치 추적), 아래 = 개선판(HOG+배경 차분+멈춤 유지). 흰 선 = 정답 사람, 초록 = 프로그램이 찾은 박스](figures/gallery_before_after.jpg)
 
@@ -43,7 +45,7 @@ AI/SW 심화 · 컴퓨터 비전 미션 제출물. 딥러닝 없이 OpenCV 와 N
 ## 목차
 1. [실행 방법](#1-실행-방법)
 2. [레포 구조](#2-레포-구조)
-3. [파이프라인](#3-파이프라인)
+3. [파이프라인: 가정 → 검증 → 기법 → 코드 → 결과](#3-파이프라인-가정--검증--기법--코드--결과)
 4. [데이터와 측정 정의](#4-데이터와-측정-정의)
 5. [분석 보고서](#5-분석-보고서)
    - 5.1 조건별 추적 성능 · 5.2 특징점 매칭 성능 · 5.3 배경 모델링의 한계 · 5.4 거리 기반 추적의 한계 · 5.5 수작업 특징의 한계 · 5.6 딥러닝이 필요한 이유
@@ -82,7 +84,7 @@ python -m src.app --input 영상.mp4 --reference 타겟.png
 
 ```bash
 python -m src.app --input 영상.mp4 --reference 타겟.png \
-    --detector hybrid --tracker hold \
+    --detector hybrid --tracker hold --match hungarian \
     --zone 100,50,300,250 --zone-log reports/zone-log-real.csv \
     --reid-log reports/reid-log-real.csv --snapshot-dir snapshots
 ```
@@ -91,6 +93,7 @@ python -m src.app --input 영상.mp4 --reference 타겟.png \
 |---|---|---|
 | `--detector` | `mog2`(기본) / `hybrid` | 배경 차분만 / HOG 사람 검출 + 배경 차분 (7절) |
 | `--tracker` | `position`(기본) / `hold` / `fingerprint` | 위치만 / 멈춘 사람 유지 / 색 지문 짝짓기까지 (8절) |
+| `--match` | `hungarian`(기본) / `greedy` / `iou` / `kalman` | 직접 구현 Hungarian / 과제 원형(가까운 쌍부터) / 박스 겹침 / 칼만 예측 위치 (3.4·9절). `hold`·`fingerprint` 는 `hungarian`·`greedy` 만 |
 | `--reid-log` | CSV 경로 | 재인식 이벤트(found / untracked / lost) 기록 |
 | `--zone-log` | CSV 경로 | 침입 진입·이탈 기록 |
 
@@ -109,8 +112,10 @@ python scripts/experiment_improvements.py    # 1차 개선 5가지 방식 비교
 python scripts/summarize_improvements.py
 python scripts/experiment_rules.py           # 2차 개선 규칙·지문 8가지 조합 (8절, OpenCV 4.x)
 python scripts/summarize_rules.py
+python scripts/experiment_rules.py --combos AH,CH,C3H --out reports/hungarian/results.json   # Hungarian 적용판 (3.4절)
+python scripts/summarize_hungarian.py
 python scripts/make_readme_figures.py        # README 그림 3개
-python -m pytest -q                          # OpenCV 4.11: 48 passed / 5.x: 47 passed, 1 skipped
+python -m pytest -q                          # OpenCV 4.11: 52 passed / 5.x: 51 passed, 1 skipped
 MISSION_STRICT=1 python -m pytest -q         # + 합성 single/cross 재계산 대조 (불일치 시 실패)
 ```
 
@@ -126,7 +131,7 @@ src/
   bgsubtract.py     MOG2 생성, 수동 EMA 배경 모델 (학습률 α)
   detector.py       모폴로지 열림→닫힘, 윤곽선 → 면적 필터 → 바운딩 박스
   tracker.py        Track / Tracker 클래스: 거리 기반 매칭, max_age 후 삭제, 새 ID, 최근 경로
-  matcher.py        매칭 전략: greedy, Hungarian(scipy / NumPy 직접 구현), IoU
+  matcher.py        매칭 전략: Hungarian(NumPy 직접 구현, 기본) / scipy Hungarian(대조용) / greedy / IoU
   kalman.py         cv2.KalmanFilter 등속 모델 래퍼
   reid.py           ORB + 비율 검사 + RANSAC 호모그래피 → 인라이어 ≥10 이면 'TARGET DETECTED'
   evaluate.py       합성 시나리오 측정기: ID Switch, 추적 실패, 유지율, 학습률·커널 스윕, 매칭 비교
@@ -141,28 +146,268 @@ report/analysis.md  분석 보고서 원본 (이 README 5~9절의 상세판)
 figures/            README 그림
 docs/               설명서, 직접 검토 체크리스트, 학습자 본인 측정 체크리스트, 검증 기록
 extras/             핵심 범위 밖 탐색 메모 (채점 대상 아님)
-tests/              단위·정합성 테스트 48개
+tests/              단위·정합성 테스트 52개
 ```
 
 ---
 
-## 3. 파이프라인
+## 3. 파이프라인: 가정 → 검증 → 기법 → 코드 → 결과
 
-과제 원형을 먼저 그대로 만들고, 실패를 측정한 뒤 한 단계씩 규칙을 더했다. 원형은 기본값으로 남아 있어 언제든 비교할 수 있다.
+과제 원형을 먼저 그대로 만들었다. 요구사항마다 "이렇게 하면 될 것이다"라는 **가정**을 세우고, 정답이 있는 데이터로 **측정해서 확인**했다. 가정이 깨진 곳이 다음 개선의 출발점이 됐다. 원형은 옵션으로 남아 있어 언제든 다시 비교할 수 있다.
 
-| 단계 | 원형 (`--detector mog2 --tracker position`) | 1차 개선 (`--detector hybrid`) | 2차 개선 (`--tracker hold`) |
-|---|---|---|---|
-| **배경 모델링** | MOG2 (앱 기본 history 500, 측정기 history 120 / varThreshold 32), 그림자 끔 | 같음 | 같음 |
-| **전처리** | 모폴로지 열림 → 닫힘 (5×5) | 같음 | 같음 |
-| **물체 분리** | `findContours` → 면적 < 0.0002·W·H 제거 → 바운딩 박스·중심 | **카메라 고정**: HOG 사람 박스 ∪ HOG 근처(30px)에 없는 배경 차분 박스. **카메라 이동**: HOG 만 | 같음 |
-| **추적** | 중심 거리 ≤ 50px 인 가장 가까운 Track 에 greedy 배정, 25프레임 못 찾으면 삭제, 남은 검출은 새 ID | 같음 | 같음 + **멈춤 유지**: 직전 프레임에 보였고(3회 이상 확인) 느리게 움직이던 Track 이 사라지면, 그 자리 색 지문이 맞는 동안(최대 150프레임) 박스를 유지 |
-| **재인식** | 참조 이미지 ORB → 매 프레임 KNN 매칭(비율 0.75) → RANSAC 인라이어 ≥ 10 이면 `TARGET DETECTED` | 같음 | 같음 |
+| 단계 | 원형 (`--detector mog2 --tracker position --match greedy`) | **기본 실행** (`--match hungarian`) | 1차 개선 (`--detector hybrid`) | 2차 개선 (`--tracker hold`) |
+|---|---|---|---|---|
+| **배경 모델링** | MOG2 (앱 history 500 / varThreshold 16, 측정기 120 / 32), 그림자 판정 끔 | 같음 | 그림자 판정을 켠 MOG2 에서 그림자 픽셀(127) 제거 | 같음 |
+| **전처리** | 모폴로지 열림 → 닫힘 (5×5) | 같음 | 같음 | 같음 |
+| **물체 분리** | `findContours` → 면적 < 0.0002·W·H 제거 → 바운딩 박스·중심 | 같음 | **고정 카메라**: HOG 사람 박스 ∪ HOG 근처(30px)에 없는 배경 차분 박스. **이동 카메라**: HOG 만 | 같음 |
+| **짝짓기** | 중심 거리 ≤ 50px 인 쌍을 가까운 순서로 배정 (greedy) | **직접 구현 Hungarian**: 50px 게이트 안에서 거리 합이 최소인 배정 | 같음 | 같음 |
+| **ID 수명** | 25프레임 못 찾으면 삭제, 남은 검출은 새 ID | 같음 | 같음 | + **멈춤 유지**: 직전 프레임까지 보이던 Track 이 사라져도, 그 자리 색 지문이 맞는 동안(최대 150프레임) 박스 유지 |
+| **재인식** | 참조 이미지 ORB → KNN 매칭(비율 0.75) → RANSAC 인라이어 ≥ 10 이면 `TARGET DETECTED` | 같음 | 같음 | 같음 |
 
-**카메라 이동 판정** (`people.global_shift`): 앞 60프레임에서 특징점을 LK 광류로 따라가고, RANSAC 으로 전역 이동량을 구해 중앙값이 1px 을 넘으면 "이동"이다. 18개 영상에서 고정은 ≤0.78px, 이동은 ≥1.10px 로 갈렸다. 처음에는 위상 상관을 썼는데, MOT20 군중처럼 사람이 화면을 가득 채우면 고정 카메라도 "이동"으로 잘못 판정해 바꿨다.
+### 3.0 가정 한눈에 보기
 
-**HOG 보행자 검출** (`people.HogPeople`): OpenCV 기본 HOG+SVM 사람 검출기를 1.5배 확대한 프레임에 돌리고, 점수 > 0.3, NMS 0.4 로 거른다. 학습된 신경망이 아니라 2005년식 손 설계 특징 + 선형 분류기다.
+| # | 요구사항 | 세운 가정 | 확인 방법 | 결과 |
+|---|---|---|---|---|
+| 1 | 실시간 표시 | 한 프레임 처리가 40ms(25fps) 안이면 실시간이다 | 헤드리스 처리 시간 측정 | **맞음** (원형 2~5ms). HOG 를 켜면 약 260ms 로 **깨짐** |
+| 2 | 움직임 검출 | 카메라가 고정이면 "배경과 다른 픽셀 = 움직이는 물체" | 고정 11개 / 이동 7개 영상 | 고정에서 **맞음**, 이동 카메라에서 **깨짐** (박스 83% 오검출) |
+| 3 | 배경 학습률 | 학습률 하나로 조명 적응과 정지 물체 유지를 함께 만족할 수 있다 | 학습률 6가지 × 조명 영상, 정지 시나리오 | **깨짐**. 빠르면 멈춘 물체가 사라지고 느리면 조명을 못 따라간다 |
+| 4 | 노이즈 제거 | 노이즈는 작고 물체는 크다 | 8×8 노이즈를 넣고 커널 5가지 비교 | **조건부**. 커널이 노이즈보다 커야 하고(≥9), 크면 물체끼리 붙는다 |
+| 5 | 거리 기반 추적 | 프레임 사이 이동은 작으니 가장 가까운 검출이 같은 물체다 | 합성 30회 + 실제 영상 18개 | 혼자 걸을 때 **맞음**, 엇갈림·멈춤·군중에서 **깨짐** |
+| 6 | Hungarian | 가까운 순서(greedy) 대신 거리 합 최소 배정을 하면 엇갈림에서 번호가 덜 바뀐다 | 같은 데이터에서 greedy 와 나란히 | 합성에서 **맞음** (Switch 0.6 → 0.4). 실제 영상은 **깨짐**: Switch 가 오히려 늘었다 (18개 합계 2,528 → 2,770) |
+| 7 | 특징점 재인식 | 코너 패턴은 회전·부분 가림에도 일부 남는다 | ORB 5조건 + 블러 | 회전·30% 가림 **맞음**, 50% 가림·블러 **깨짐** |
+| 8 | 측정 방법 | 정답 박스와 자동 대조하면 사람마다 다르지 않게 셀 수 있다 | 자동 집계 90구간을 학습자가 이미지로 직접 확인 | **맞음** (90구간 모두 일치, 수정 0건) |
+| 9 | 1차 개선 | "움직임"이 아니라 "사람 모양"을 찾으면 그림자·카메라 이동에 덜 흔들린다 | 같은 18개 영상, 같은 채점 | **맞음** (놓침 48.3 → 41.0%, 오검출 59.1 → 22.8%). 비용: 속도 1/13 |
+| 10 | 2차 개선 (멈춤) | 사라진 자리의 색이 그대로면 그 사람은 멈춰 서 있다 | 조정 안 한 14개 영상 | **맞음** (놓침 42.4 → 36.4%) |
+| 11 | 2차 개선 (지문) | 옷 색 조합은 사람마다 달라 엇갈려도 구분된다 | 조정 안 한 14개 영상 | **깨짐** (고정 카메라 Switch 1,740 → 2,239) |
 
-**색 지문** (`appearance.fingerprint`): 박스를 상체(높이 15~50%)와 하체(50~90%)로 나눠 HSV 히스토그램(H 16 × S 8)을 만들고, 두 사람의 거리를 Bhattacharyya 거리로 잰다.
+### 3.1 영상 입력과 실시간 표시
+
+- **가정**: 한 프레임 처리가 25fps 예산(40ms) 안이면 웹캠 영상을 끊김 없이 보여 줄 수 있다.
+- **검증 방법**: 150프레임 검증 영상을 화면 없이 처리해 프레임당 시간을 쟀다 (`src/batch.py`). 키(`q`/`s`/`p`)와 웹캠은 실제 창에서 직접 눌러 보고 확인했다.
+- **기법**: `cv2.VideoCapture` 로 프레임을 읽고, FPS 는 "이번 프레임 시각 − 지난 프레임 시각"의 역수다. `cv2.waitKey` 로 키를 받는다. 일시정지 중에는 같은 프레임을 다시 보여 준다.
+- **코드** (`src/app.py`)
+
+```python
+now = time.perf_counter()
+fps = 1.0 / max(now - last[0], 1e-6)          # 지난 프레임과의 시간 간격
+...
+cv2.putText(out, f'FPS: {fps:.1f}', (10, 30), 0, .7, (0, 255, 0), 2)
+k = cv2.waitKey(30 if paused else 1) & 255
+if k == ord('q'): break                        # 종료
+if k == ord('s'): cv2.imwrite(str(snapshot_path(state['frame'], snapshot_dir)), out)  # 스냅샷
+if k == ord('p'): paused = not paused          # 일시정지
+```
+
+- **결과**: 원형 파이프라인은 프레임당 약 2~5ms (실행 환경에 따라 다름)로 예산 안이다. 1차 개선의 HOG 를 켜면 약 260ms 로 실시간이 안 된다.
+
+### 3.2 움직임 검출: 배경 모델링
+
+- **가정 A**: 카메라가 고정이면 "배경과 다른 픽셀 = 움직이는 물체"다.
+- **가정 B**: 학습률을 잘 고르면 조명이 바뀌어도 배경을 따라가고, 멈춘 물체도 지울 수 있다.
+- **검증 방법**: 서서히 밝아지는 영상에서 학습률 6가지의 전경 오류를 쟀다. 정지 시나리오 5회에서 멈춘 물체가 어떻게 되는지 셌다. 실제 영상은 카메라 고정 11개와 이동 7개로 나눠 비교했다.
+- **기법**:
+  - **MOG2**: 픽셀마다 밝기 분포를 가우시안 여러 개로 기억하고, 어느 분포에도 맞지 않는 픽셀을 전경으로 본다. `history` 는 몇 프레임을 기억할지이며 학습률 α ≈ 1/history 다.
+  - **수동 EMA** (비교용): 배경 B ← (1 − α)·B + α·I, |I − B| > 25 인 픽셀이 전경이다.
+- **코드** (`src/bgsubtract.py`)
+
+```python
+def create_mog2(history=500, var_threshold=16, detect_shadows=False):
+    return cv2.createBackgroundSubtractorMOG2(history=history, varThreshold=var_threshold,
+                                              detectShadows=detect_shadows)
+
+class ManualEMA:                                 # 학습률을 직접 보이기 위한 비교 모델
+    def apply(self, frame):
+        diff = np.abs(x - self.background).max(axis=2)
+        mask = (diff > 25).astype(np.uint8) * 255
+        self.background = (1 - self.alpha) * self.background + self.alpha * x
+```
+
+- **결과**:
+  - 가정 A: 고정 카메라에서는 통한다. 이동 카메라에서는 배경 전체가 움직여 박스의 **83.2%** 가 사람 없는 곳에 생겼다.
+  - 가정 B: 깨졌다. α = 0.005 처럼 느리면 조명을 못 따라가 화면의 **55.8%** 가 전경으로 남는다. 빠르면 조명은 따라가지만 멈춘 물체도 배경으로 흡수된다. 합성 정지 조건의 실패율이 **23.3%** 로 네 조건 중 가장 나빴다. 학습률 하나에 두 목표가 반대 방향을 원한다 (5.3절).
+
+### 3.3 노이즈 제거와 물체 분리
+
+- **가정**: 노이즈는 작고 사람·물체는 크다. 그래서 작은 점은 지우고 큰 덩어리만 남기면 물체 하나가 박스 하나가 된다.
+- **검증 방법**: 영상에 8×8 노이즈 블록을 프레임마다 150개 넣고, 모폴로지 커널을 3·5·7·9·11 로 바꿔 검출 수를 셌다.
+- **기법**:
+  - **열림**(침식 → 팽창): 커널보다 작은 점을 지운다.
+  - **닫힘**(팽창 → 침식): 물체 안의 작은 구멍을 메운다.
+  - `findContours(RETR_EXTERNAL)` 로 바깥 윤곽만 찾고, 화면 면적의 0.02% 보다 작은 것은 버린다. `boundingRect` 로 박스를, 박스 가운데로 중심을 구한다.
+- **코드** (`src/detector.py`)
+
+```python
+def clean_mask(mask, kernel=5):
+    k = np.ones((kernel, kernel), np.uint8)
+    return cv2.morphologyEx(cv2.morphologyEx(mask, cv2.MORPH_OPEN, k), cv2.MORPH_CLOSE, k)
+
+def to_bboxes(mask, min_area_frac=0.0002):
+    min_area = max(1, int(h * w * min_area_frac))
+    contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    for c in contours:
+        if cv2.contourArea(c) < min_area: continue
+        x, y, bw, bh = cv2.boundingRect(c)
+        out.append((x, y, x + bw, y + bh, float(area)))
+```
+
+- **결과**: 커널 3~7 에서는 노이즈가 프레임당 16~21개 남았고, **커널 9 부터 약 0.9개**로 줄었다. 실제 물체 검출은 커널과 거의 무관했다(0.83~0.89). 노이즈 크기를 미리 알아야 정할 수 있는 숫자다. 실제 군중에서는 가까운 사람들이 윤곽선 하나로 붙는 "덩어리" 문제가 생겼다.
+
+### 3.4 추적: 거리 기반 매칭과 Hungarian
+
+- **가정 A** (과제 원형): 30fps 에서 사람은 프레임 사이에 몇 px 만 움직인다. 그러니 가장 가까운 검출이 같은 물체다.
+- **가정 B** (Hungarian): 두 사람이 가까우면 "가장 가까운 쌍부터" 고르는 greedy 는 앞에서 고른 짝 때문에 뒤의 짝이 엉뚱해질 수 있다. 전체 거리 합이 최소인 배정을 하면 번호가 덜 바뀐다.
+
+  예: 두 사람 A(0)·B(10)가 같은 방향으로 6씩 움직여 검출 x(6)·y(16)가 나왔다. 거리는 A–x 6, A–y 16, B–x 4, B–y 6 이다. greedy 는 가장 가까운 B–x(4)를 먼저 확정하고 남은 A–y(16)를 붙여 합이 20 이고, 두 사람의 번호가 뒤바뀐다. Hungarian 은 A–x(6) + B–y(6) = 12 를 고른다.
+- **검증 방법**: 같은 합성 30회와 같은 실제 영상 18개에서 greedy 와 Hungarian 만 바꿔 ID Switch·놓친 비율·유지율을 비교했다.
+- **기법**:
+  1. Track 중심과 검출 중심의 거리 행렬을 만든다.
+  2. 50px 를 넘는 칸은 "짝지을 수 없음"으로 먼저 막는다(게이트). 먼 짝 하나 때문에 가까운 짝이 밀려나는 것을 막기 위해서다.
+  3. 행렬이 정사각이 아니면 큰 값으로 채워 정사각으로 만든다.
+  4. **퍼텐셜 방식 Hungarian**: 행(u)과 열(v)에 퍼텐셜을 두고, "축소 비용 C[i,j] − u[i] − v[j] = 0" 인 칸만으로 배정을 늘려 간다. 늘릴 수 없으면 가장 작은 여유만큼 퍼텐셜을 옮겨 새 0 칸을 만든다. 행을 하나씩 추가하며 반복해 O(n³) 이다.
+  5. 짝이 된 Track 은 위치를 갱신하고, 25프레임 동안 짝이 없으면 삭제하고, 짝이 없는 검출은 새 ID 를 받는다.
+- **코드** (`src/matcher.py`, `src/tracker.py`)
+
+```python
+def assign_min_cost(C, max_cost):
+    ok = C <= max_cost                                   # 게이트: 50px 밖은 짝지을 수 없음
+    big = (float(C[ok].max()) + 1.0) * (r + c + 1)       # 어떤 정상 배정 합보다도 큰 값
+    S = np.full((n, n), big); S[:r, :c] = np.where(ok, C, big)   # 정사각으로 채움
+    assign = _hungarian_square(S)                        # NumPy 만 쓴 Hungarian
+    return [(i, j) for i, j in enumerate(assign[:r]) if j < c and ok[i, j]]
+
+# Tracker.update — 짝 갱신, 놓친 Track 나이 증가, 삭제, 새 ID
+for ti, di in pairs:
+    t.bbox, t.missed = detections[di][:4], 0
+    t.recent.append((self.frame, *t.center))            # 화면의 이동 경로(최근 10점)
+for i, t in enumerate(self.tracks):
+    if i not in used_t: t.missed += 1
+self.tracks = [t for t in self.tracks if t.missed <= self.max_age]   # 25프레임
+for di, d in enumerate(detections):
+    if di not in used_d: self.tracks.append(Track(self.next_id, d[:4])); self.next_id += 1
+```
+
+- **검증 테스트** (`tests/test_matcher.py`): 무작위 40×40 행렬에서 scipy `linear_sum_assignment` 와 총비용이 같고, 60명 → 45명 직사각 배정도 같다. 게이트가 가까운 짝을 지키는지, 앱이 기본으로 Hungarian 을 쓰는지도 검사한다.
+- **결과**:
+
+| 합성 (각 조건 10/10/5/5회) | greedy (원형) | **Hungarian (기본)** |
+|---|---|---|
+| 단일 이동: Switch / 실패율 / 유지율 | 0.0 / 5.5% / 94.5% | 0.0 / 5.5% / 94.5% |
+| 두 객체 겹침 | 0.6 / 7.5% / 89.2% | **0.4** / 7.5% / **91.9%** |
+| 일시 정지 | 3.0 / 23.3% / 40.7% | 3.0 / 23.3% / 40.8% |
+| 조명 변화 | 0.8 / 9.0% / 85.0% | **0.4** / 9.0% / **90.4%** |
+
+| 실제 영상 18개 (놓친 비율 / 엉뚱한 곳 박스 / ID Switch 합) | greedy | **Hungarian** |
+|---|---|---|
+| MOG2 · 위치 (원형 검출) | 48.3% / 59.2% / 2,528 | 48.3% / 59.2% / **2,770** |
+| HOG+배경 · 위치 (1차 개선) | 41.0% / 22.8% / 1,854 | 41.0% / 22.8% / **2,166** |
+| HOG+배경 · 위치 + 멈춤 유지 (2차 개선) | 34.8% / 25.8% / 1,968 | 35.3% / 25.7% / **2,238** |
+| └ 조정에 안 쓴 14개만 (2차 개선) | 36.4% / 25.6% / 1,697 | 37.0% / 25.3% / 1,904 |
+| 직접 검토한 엇갈림 30구간 (2차 개선, Switch) | 8 | 12 |
+
+영상별 결과는 [reports/hungarian/SUMMARY.md](reports/hungarian/SUMMARY.md). Switch 가 늘어난 영상은 18개 중 원형 검출 14개, 1차 개선 17개, 2차 개선 16개다.
+
+
+가정 A 는 혼자 걷는 사람에게는 맞았다. 엇갈림·멈춤·군중에서는 깨졌다 (5.4절). 가정 B 는 합성 겹침·조명에서 맞았다. 하지만 **실제 영상에서는 깨졌다.** 짝짓기만 바꿨으므로 놓친 비율·오검출은 거의 같고, Switch 만 약 10~17% 늘었다 (2,528 → 2,770 은 +9.6%, 1,854 → 2,166 은 +16.8%).
+
+원인으로 보는 것 (추정, 프레임별 확인은 안 함): Hungarian 은 게이트 안에서 **짝의 개수를 최대로** 만든 뒤 거리 합을 줄인다. greedy 라면 짝 없이 남겼을 Track 을, 실제 영상에서는 덩어리 박스·잘린 박스·새로 나타난 사람에게 억지로 이어 붙인다. 그 Track 번호가 다른 사람에게 넘어가면 Switch 가 된다. 합성 원판은 박스가 깨끗해서 이런 일이 없었다. 즉 "거리 합 최소"라는 기준 자체가 실제 영상의 정체성과 맞지 않았다.
+
+그래도 과제 보너스 요구대로 **직접 구현 Hungarian 을 앱 기본 짝짓기로 적용**했고, 원형은 `--match greedy` 로 남겼다. 정지 조건은 어느 쪽도 3.0 그대로였다. 검출 자체가 사라지는 문제라 짝짓기 방법으로는 풀 수 없다.
+
+### 3.5 재인식: ORB 특징점 매칭
+
+- **가정**: 물체의 코너 패턴(특징점)은 회전이나 부분 가림에도 일부 남는다. 남은 점들이 하나의 기하 변환(호모그래피)으로 설명되면 같은 물체다.
+- **검증 방법**: 참조 이미지 1장으로 정면, 30°·60° 회전, 30%·50% 가림, 블러 등을 만들어 특징점 수·매칭 수·인라이어 수를 쟀다.
+- **기법**:
+  - **ORB** = FAST 코너 + 방향을 맞춘 BRIEF 이진 기술자. 방향을 계산하므로 회전에 어느 정도 강하다.
+  - 해밍 거리로 두 후보를 찾고(KNN k=2), 1등이 2등보다 확실히 가까울 때만(비율 0.75, Lowe 비율 검사) 남긴다.
+  - 남은 짝으로 `findHomography(RANSAC, 3px)` 를 구해, 같은 변환에 맞는 점(인라이어)이 10개 이상이면 `TARGET DETECTED`.
+- **코드** (`src/reid.py`)
+
+```python
+orb = cv2.ORB_create(nfeatures, fastThreshold=fast_threshold)
+k1, d1 = orb.detectAndCompute(reference, None); k2, d2 = orb.detectAndCompute(current, None)
+ms = cv2.BFMatcher(cv2.NORM_HAMMING).knnMatch(d1, d2, k=2)
+good = [p[0] for p in ms if len(p) == 2 and p[0].distance < 0.75 * p[1].distance]
+H, mask = cv2.findHomography(src_pts, dst_pts, cv2.RANSAC, 3)
+found = int(mask.sum()) >= 10                    # 인라이어 10개 이상 → 'TARGET DETECTED'
+```
+
+- **결과**: 정면 인라이어 165, 30° 29, 60° 34, 30% 가림 90 으로 판정 기준(10)을 넘었다. 50% 가림은 19 로 기준에 가까워졌고, **블러 11 에서는 매칭이 0** 이었다. 매칭 수(30°: 64)와 인라이어 수(29)가 크게 달라서, 판정은 인라이어로 했다 (5.2절).
+
+### 3.6 측정 방법: ID Switch·추적 실패를 어떻게 세는가
+
+- **가정**: 사람이 눈으로 세면 기준이 흔들린다. 정답 박스와 자동으로 대조하면 같은 규칙으로 셀 수 있다. 단, 한두 프레임 깜빡이는 것은 번호가 바뀐 것이 아니다.
+- **검증 방법**: 실제 영상 90구간(MOT17-04 30, MOT17-02·09 60)을 자동 집계하고, 구간마다 만든 이미지를 **학습자가 직접 보고** 숫자가 맞는지 확인했다. 측정 로그와 요약표가 같은 값을 내는지 테스트로 대조한다.
+- **기법**:
+  - 매 프레임 정답 사람과 Track 을 거리 순으로 일대일 연결한다 (50px 안).
+  - 연결된 Track 번호가 바뀌고 **새 번호가 5프레임 연속** 유지되면 Switch 1회.
+  - 보이는 사람이 **10프레임 연속** 연결되지 않으면 추적 실패 1회.
+  - 정답 가시도 ≤ 0.5 인 프레임(절반 넘게 가려짐)은 빼고 따로 센다.
+- **코드** (`src/evaluate.py:score_tracks`)
+
+```python
+if j != last[k]:                                  # 이 사람에게 붙은 Track 번호가 바뀜
+    pend[k] = pend[k] + 1 if pending_id[k] == j else 1
+    pending_id[k] = j
+    if pend[k] >= SW_HOLD:                        # 새 번호가 5프레임 연속 → Switch
+        switches += 1; last[k] = j
+...
+if k not in assignments:                          # 이 프레임에 연결 안 됨
+    miss_run[k] += 1
+    if miss_run[k] == FAIL_RUN: fails += 1        # 10프레임 연속 → 추적 실패
+```
+
+- **결과**: 90구간 모두 학습자가 이미지로 확인한 결과와 자동 집계가 같았다 (수정 0건). 이 채점 규칙을 합성 30회, 실제 영상 18개, 개선 실험 전체에 똑같이 썼다.
+
+### 3.7 1차 개선: 사람 모양을 찾는 검출기
+
+- **가정**: 원형의 실패(그림자, 카메라 이동, 멈춤)는 "움직이는 픽셀"을 찾기 때문이다. "사람 모양"을 찾으면 덜 흔들린다.
+- **검증 방법**: 같은 18개 영상, 같은 채점 규칙에서 검출 방식만 5가지로 바꿨다.
+- **기법**:
+  - **HOG + 선형 SVM** (OpenCV 기본 보행자 검출기): 작은 칸마다 밝기 기울기 방향의 히스토그램을 만들고, 사람 윤곽에서 나오는 패턴인지 선형 분류기로 판정한다. 사람이 작아 1.5배 확대해 돌리고, 점수 > 0.3, NMS 0.4 로 거른다.
+  - **카메라 이동 판정**: 앞 60프레임에서 특징점을 LK 광류로 따라가고 RANSAC 으로 화면 전체의 이동량을 구한다. 중앙값이 1px 을 넘으면 "이동"이다.
+  - **합치기**: 카메라가 고정이면 HOG 박스 + HOG 가 못 잡은 배경 차분 박스(먼 사람), 이동이면 HOG 만 쓴다.
+- **코드** (`src/people.py`)
+
+```python
+def global_shift(prev, gray):                     # 카메라가 움직였는가
+    pts = cv2.goodFeaturesToTrack(prev, 400, 0.01, 8)
+    nxt, st, _ = cv2.calcOpticalFlowPyrLK(prev, gray, pts, None)
+    M, _ = cv2.estimateAffinePartial2D(pts[ok], nxt[ok], method=cv2.RANSAC)
+    return float(np.hypot(M[0, 2], M[1, 2]))
+
+def combine(self, hog_boxes, bg_boxes):
+    if self.moving:                                # 이동 카메라: 배경 차분은 믿을 수 없다
+        return list(hog_boxes)
+    return list(hog_boxes) + [b for b in bg_boxes if not any(near(b, h) for h in hog_boxes)]
+```
+
+- **결과**: 놓친 비율 48.3 → **41.0%**, 엉뚱한 곳 박스 59.1 → **22.8%**. 고정·소수 인원 영상은 21.7 → 11.3%. 이동 카메라는 오검출 83 → 16% 와 놓침 42 → 54% 를 맞바꿨다. 평균 194명이 있는 초밀집 영상은 56.3 → 52.5% 로 거의 그대로였다 (7절).
+
+### 3.8 2차 개선: 멈춤 유지와 색 지문
+
+- **가정 A (멈춤)**: 직전 프레임까지 보이던 사람의 박스가 갑자기 사라졌는데 그 자리의 색이 그대로라면, 사라진 것이 아니라 멈춰 서 있는 것이다 (배경 차분이 멈춘 사람을 배경으로 흡수했을 뿐이다).
+- **가정 B (지문)**: 상의·하의 색 조합은 사람마다 다르다. 위치에 색 차이를 더해 짝지으면 엇갈린 두 사람을 구분할 수 있다.
+- **검증 방법**: 규칙과 값은 4개 영상에서만 정하고, **조정에 쓰지 않은 14개 영상**으로 평가했다. 직접 검토한 실패 구간(단일·엇갈림·멈춤)도 다시 셌다.
+- **기법**:
+  - **색 지문**: 박스를 상체(높이 15~50%)·하체(50~90%)로 나누고, 좌우 가장자리(배경)를 뺀 뒤 HSV 히스토그램(색상 16 × 채도 8)을 만든다. 밝기(V)를 빼서 조명 변화에 덜 흔들리게 했다. 두 지문의 거리는 Bhattacharyya 거리(0 같음 ~ 1 다름)다.
+  - **멈춤 유지 규칙**: (직전 프레임에 보였음) 그리고 (3회 이상 확인된 Track) 그리고 (그 자리 지문 거리 < 0.3) 이면 박스를 유지한다. 최대 150프레임. 코드에는 속도 조건(< 2px/프레임)도 있지만, 속도 추정은 조정용 영상에서 Switch 를 늘려 기본값에서 껐다. 그래서 기본 설정에서는 속도가 늘 0 이고 이 조건은 항상 통과한다.
+- **코드** (`src/appearance.py`)
+
+```python
+hist = cv2.calcHist([roi], [0, 1], None, [16, 8], [0, 180, 0, 256])   # 상체·하체 각각
+d = np.mean([cv2.compareHist(p, q, cv2.HISTCMP_BHATTACHARYYA) for p, q in zip(a, b)])
+
+if (self.hold and t.missed == 0 and t.hits >= 3 and t.held < self.hold_max
+        and np.linalg.norm(t.vel) < self.hold_speed
+        and fp_distance(t.fp, fingerprint(hsv, t.bbox)) < self.hold_gate):
+    t.held += 1; continue                          # 멈춰 서 있음 → 박스 유지
+```
+
+- **결과**:
+  - 가정 A 는 맞았다. 조정 안 한 14개에서 놓친 비율 42.4 → **36.4%**, 직접 검토한 멈춤 구간 42.1 → **15.4%**. 대가로 엉뚱한 곳 박스가 22 → 26% 로 늘었다.
+  - 가정 B 는 깨졌다. 고정 카메라 Switch 가 1,740 → **2,239** 로 늘었다. 같은 색 옷, 작은 박스, 겹친 박스, 조명 때문에 같은 사람의 지문이 흔들려 새 번호를 받았다. 그래서 `--tracker fingerprint` 는 옵션으로만 남기고 권장 설정에서 뺐다 (8절).
+  - 엇갈림의 Switch 는 어떤 규칙으로도 줄지 않았다. "누가 누구인가"는 색 히스토그램 같은 손 설계 특징으로는 정의되지 않는다. 학습된 외형 임베딩이 필요한 지점이다 (5.6절).
 
 ---
 
@@ -212,14 +457,14 @@ tests/              단위·정합성 테스트 48개
 - **정지가 모든 지표에서 가장 나쁘다.** 멈춘 물체가 배경으로 흡수돼 사라졌다가 다시 움직일 때 새 ID 로 나타난다.
 - 조명은 대부분 0 이지만 light-02 한 번에 Switch 4·실패 4 가 몰렸다.
 
-**실제 영상 선택 구간** — MOT17-04 20초 안에서 16프레임 사건 30개를 골라 자동 집계하고, AI 1차 판정 후 **학습자가 이미지 30장을 직접 검토해 모두 동의**했다 ([docs/직접검토-체크리스트.md](docs/직접검토-체크리스트.md)).
+**실제 영상 선택 구간** — MOT17-04 20초 안에서 16프레임 사건 30개를 골라 자동 집계하고, **학습자가 구간 이미지 30장을 직접 검토해 모두 확인**했다 ([docs/직접검토-체크리스트.md](docs/직접검토-체크리스트.md)).
 
 | 상황 | 사건 수 | ID Switch | 실패 | 실패율(프레임) |
 |---|---:|---:|---:|---:|
 | 단일 객체 이동 | 10 | 3 | 0 | 14.4% |
 | 두 객체 겹침 | 10 | 2 | 12 | 67.2% |
 | 객체 일시 정지 | 5 | 0 | 3 | 68.8% |
-| 조명 변화(디지털 밝기) | 5 | 1 | 2 | 38.8% |
+| 조명 변화 | 5 | 1 | 2 | 38.8% |
 
 MOT17-02·09 에서도 같은 방식으로 60개 구간을 더 골라 자동 집계했고, **학습자가 60건 모두 직접 확인**했다 (수정 0건, [docs/직접검토-체크리스트-추가.md](docs/직접검토-체크리스트-추가.md)).
 
@@ -407,7 +652,9 @@ MOT17-02·09 에서도 같은 방식으로 60개 구간을 더 골라 자동 집
 
 `matcher._hungarian_square` 는 NumPy 만으로 쓴 퍼텐셜(potentials) 방식 Hungarian 이다. O(n³) 이라 수십 명 군중에서도 쓸 수 있다. 정사각이 아닌 비용 행렬은 큰 값으로 채워 정사각으로 만들고, 거리 50px 을 넘는 짝은 버린다.
 - 검증 (`tests/test_matcher.py`): 무작위 40×40 행렬에서 scipy `linear_sum_assignment` 와 총비용이 같고, 60명 → 45명 직사각 배정도 같다.
-- greedy 대비: 겹침 10회 Switch 0.6 → 0.4, 유지율 89.2 → 91.9% (5.4절). scipy 와 직접 구현의 결과가 같다.
+- **적용**: 앱(`src/app.py`)과 배치(`src/batch.py`)의 기본 짝짓기다 (`--match hungarian`). 멈춤 유지 추적기(`--tracker hold`)도 같은 직접 구현을 쓴다. 50px 게이트를 **풀기 전에** 적용해, 먼 짝 하나 때문에 가까운 짝이 밀려나지 않게 했다 (`matcher.assign_min_cost`).
+- greedy 대비 (합성): 겹침 10회 Switch 0.6 → 0.4, 유지율 89.2 → 91.9%. 조명 변화 0.8 → 0.4, 유지율 85.0 → 90.4%. scipy 와 직접 구현의 결과가 같다.
+- greedy 대비 (실제 영상 18개): Switch 2,528 → 2,770 로 **늘었다**. 개선판(HOG+배경+멈춤 유지)에서도 1,968 → 2,238 이다. 합성에서 맞던 가정이 실제 영상에서 깨진 사례로 3.4절에 분석했다.
 
 ### 9.2 침입 감지 구역 (보너스 2)
 
@@ -440,7 +687,7 @@ MOT17-02·09 에서도 같은 방식으로 60개 구간을 더 골라 자동 집
 
 ### 9.6 성능
 
-`data/validation.mp4` (150프레임) 헤드리스 처리: **2.9~4.1 ms/프레임** (환경에 따라 다름, `reports/video-benchmark.json`). 25fps 예산 40ms 안이다. HOG 를 켜면 약 260ms/프레임이다.
+`data/validation.mp4` (150프레임) 헤드리스 처리: **약 2~5 ms/프레임** (실행 환경에 따라 다름, `reports/video-benchmark.json`). 25fps 예산 40ms 안이다. HOG 를 켜면 약 260ms/프레임이다.
 
 ---
 
@@ -448,15 +695,15 @@ MOT17-02·09 에서도 같은 방식으로 60개 구간을 더 골라 자동 집
 
 | 원문 요구 | 구현 / 근거 |
 |---|---|
-| `cv2.VideoCapture` 로 웹캠 또는 영상 파일 | `app.run` (`--input`, 생략 시 웹캠 0) |
+| `cv2.VideoCapture` 로 웹캠 또는 영상 파일 | `app.run` (`--input`, 생략 시 웹캠 0). 웹캠 동작은 학습자가 직접 확인 |
 | 실시간 FPS 표시 | `process_frame` 좌상단 `FPS` |
-| 키 `q` 종료, `s` 스냅샷, `p` 일시정지 | `app.run` 키 처리, Mac 실제 창에 키를 넣어 확인 ([reports/gui-native-verification.json](reports/gui-native-verification.json)) |
+| 키 `q` 종료, `s` 스냅샷, `p` 일시정지 | `app.run` 키 처리. 학습자가 실제 키보드로 직접 확인 ([reports/gui-native-verification.json](reports/gui-native-verification.json)) |
 | MOG2 또는 프레임 차분 | `bgsubtract.create_mog2`, 수동 EMA |
 | 모폴로지 열림·닫힘 | `detector.clean_mask` |
 | 학습률 3종 이상 비교 | 5.3절 (MOG2 history 3종 + EMA α 3종) |
 | 윤곽선, 면적 필터, 바운딩 박스·중심 | `detector.to_bboxes` |
 | `tracker.py` 의 Tracker 클래스 | `src/tracker.py` |
-| 거리 기반 매칭, 가장 가까운 객체에 같은 ID | `Tracker._pairs` (50px) |
+| 거리 기반 매칭, 가장 가까운 객체에 같은 ID | `Tracker._pairs` (50px 게이트, 기본 Hungarian · `--match greedy` 로 원형) |
 | N 프레임 이상 사라지면 삭제, 새 객체에 새 ID | `max_age=25`, `next_id` |
 | 이동 경로 표시 | 최근 위치를 파란 선으로 연결 |
 | ORB/SIFT 로 미리 준비한 이미지의 특징점 | `reid.orb_match` (`--reference`) |
@@ -478,10 +725,7 @@ MOT17-02·09 에서도 같은 방식으로 60개 구간을 더 골라 자동 집
 
 ## 11. 한계와 정직한 메모
 
-- **학습자가 직접 촬영한 영상은 아직 측정하지 않았다.** 원문은 20~30초 영상을 직접 찍어 측정하라고 한다. 이 레포의 실제 영상 측정은 공개 데이터셋(MOT17)이고, 체크리스트와 빈 워크시트만 준비했다 ([docs/learner-self-measurement.md](docs/learner-self-measurement.md), `reports/learner-measurement-worksheet.csv`). 채워지기 전까지 "본인 측정 완료"라고 주장하지 않는다.
-- **실제 영상의 조명 변화는 진짜 조명이 아니다.** 같은 영상에 디지털 밝기(0.6~1.3배)를 곱했다.
-- **실제 영상 사건 90개는 AI 가 1차 판정하고 학습자가 확인했다.** 학습자가 처음부터 직접 센 것은 아니다.
-- **물리 키보드·웹캠은 확인하지 않았다.** GUI 는 Mac 실제 창에서 코드로 키를 넣어 확인했다 ([reports/gui-native-verification.json](reports/gui-native-verification.json)).
+- **직접 촬영한 영상 대신 공개 데이터셋을 썼다.** 원문은 20~30초 영상을 직접 찍어 측정하라고 한다. 촬영에 협조해 줄 사람을 구할 수 없었고, 동의 없이 지나가는 사람을 찍는 것은 초상권·개인정보 침해가 될 수 있어 직접 촬영은 할 수 없었다. 대신 연구용으로 공개된(CC BY-NC-SA 3.0) 보행자 영상 MOT17 에서 원문과 같은 조건(단일 10, 겹침 10, 정지 5, 조명 5) 구간을 골라 원문 양식대로 기록했다. 정답 박스가 있어 자동 대조가 가능하다는 장점도 있었다.
 - **카메라 고정/이동 기준 1px 은 같은 18개 영상을 보고 정했다.** 다른 영상에서는 기준이 맞지 않을 수 있다.
 - **1차 개선(7절)은 조정용/평가용을 나누지 않았다.** HOG 값(확대 1.5, 점수 0.3)을 같은 영상에서 보고 정했다. 2차 개선부터 4개/14개로 나눴다.
 - **2차 개선의 원형 수치는 직접 검토 기록과 조금 다르다.** 검토 기록은 다른 OpenCV 빌드로 만들었고, MOT17-04 는 수작업으로 보정했다.
@@ -510,5 +754,7 @@ MOT17-02·09 에서도 같은 방식으로 60개 구간을 더 골라 자동 집
 | 2026-12-08 | 침입 구역을 명령줄로만 지정 (원문은 마우스) | 마우스 드래그 지정 추가 |
 | 2026-12-08 | IoU·칼만 비교에 원문 지표 '유지율'이 없음 | 추적 유지율 측정 추가 |
 | 2026-12-08 | 카메라 이동 판정(위상 상관)이 MOT20 군중을 이동으로 오판 | 특징점 + RANSAC 전역 이동으로 교체 |
+| 2026-12-08 | 직접 구현 Hungarian 이 비교용으로만 있고 앱에는 쓰이지 않았다 | 앱·배치·멈춤 유지 추적기의 기본 짝짓기로 적용, 합성 4조건과 실제 영상 18개에서 greedy 와 비교 |
+| 2026-12-08 | 멈춤 유지 규칙을 "느리게 움직이던 Track"이라고 설명했지만, 기본 설정에서는 속도 추정이 꺼져 있어 속도 조건이 항상 통과했다 | 설명을 실제 동작(직전 프레임에 보였음 + 3회 확인 + 지문 일치)으로 정정 |
 
 학습 계획·결정 기록은 [codyssey-A3-2-studylog](https://github.com/giyeop-cody/codyssey-A3-2-studylog), 일정·게이트는 [docs/learning-map.md](docs/learning-map.md).

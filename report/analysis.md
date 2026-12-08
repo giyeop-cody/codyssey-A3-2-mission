@@ -69,6 +69,9 @@ MISSION_STRICT=1 python -m pytest -q
 - IoU 매칭은 Switch 는 greedy 와 같지만 유지율이 가장 낮다(84.2%). 박스가 프레임 사이에 겹치지 않을 만큼 움직이면 같은 물체를 잇지 못하기 때문으로 본다(추정, 프레임별 확인은 안 함).
 - 칼만은 `cv2.KalmanFilter`(등속 모델)로 예측한 위치로 짝을 짓는다. 적용 전(greedy) 대비 Switch 0.6→0.2, 유지율 89.2→92.1%.
 - 하지만 어떤 매칭도 **정지 조건(Switch 3.0)** 은 못 고친다. 원인이 매칭이 아니라 검출(배경 흡수)이기 때문이다.
+- **직접 구현 Hungarian 적용(2026-12-08)**: 앱·배치의 기본 짝짓기로 바꿨다(`--match hungarian`, 원형은 `--match greedy`). 합성 4조건(`metrics.json:scenarios_hungarian`): single 0.0→0.0, cross 0.6→0.4, pause 3.0→3.0, light 0.8→0.4.
+  실제 영상 18개(`reports/hungarian/SUMMARY.md`)에서는 Switch 가 **늘었다**: 원형 검출 2,528→2,770, HOG+배경 1,854→2,166, +멈춤 유지 1,968→2,238. 놓친 비율·오검출은 거의 같다.
+  Hungarian 은 게이트 안에서 짝 수를 최대화하므로, greedy 라면 비워 뒀을 Track 을 덩어리·잘린 박스·새 사람에게 이어 붙여 번호가 넘어가는 것으로 본다(추정).
 
 ## 4. 특징점 매칭 성능 (원문 5조건 + 확장, ORB 기본값)
 

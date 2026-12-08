@@ -1,573 +1,579 @@
 {
- "source_sequence": "MOT17-02-FRCNN",
- "frames": [
-  1,
-  600
- ],
- "fps": 30,
- "duration_seconds": 20.0,
- "rules": {
-  "id_switch_hold": 5,
-  "failure_run": 10,
-  "visibility_excluded_at_or_below": 0.5
- },
- "gain_schedule": {
-  "100": 0.6,
-  "200": 1.3,
-  "300": 0.65,
-  "400": 1.25,
-  "500": 0.7
- },
- "reviewer": "automatic count only — pending learner visual review",
- "totals": {
-  "single": {
-   "events": 10,
-   "id_switch": 1,
-   "tracking_failure": 4,
-   "eligible": 160,
-   "missed": 76,
-   "missed_pct": 47.5
+  "source_sequence": "MOT17-02-FRCNN",
+  "frames": [
+    1,
+    600
+  ],
+  "fps": 30,
+  "duration_seconds": 20.0,
+  "rules": {
+    "id_switch_hold": 5,
+    "failure_run": 10,
+    "visibility_excluded_at_or_below": 0.5
   },
-  "cross": {
-   "events": 10,
-   "id_switch": 1,
-   "tracking_failure": 6,
-   "eligible": 222,
-   "missed": 142,
-   "missed_pct": 63.96
+  "gain_schedule": {
+    "100": 0.6,
+    "200": 1.3,
+    "300": 0.65,
+    "400": 1.25,
+    "500": 0.7
   },
-  "pause": {
-   "events": 5,
-   "id_switch": 1,
-   "tracking_failure": 3,
-   "eligible": 80,
-   "missed": 53,
-   "missed_pct": 66.25
+  "reviewer": "automatic count by the original rules, then confirmed by the learner's own visual review",
+  "totals": {
+    "single": {
+      "events": 10,
+      "id_switch": 1,
+      "tracking_failure": 4,
+      "eligible": 160,
+      "missed": 76,
+      "missed_pct": 47.5
+    },
+    "cross": {
+      "events": 10,
+      "id_switch": 1,
+      "tracking_failure": 6,
+      "eligible": 222,
+      "missed": 142,
+      "missed_pct": 63.96
+    },
+    "pause": {
+      "events": 5,
+      "id_switch": 1,
+      "tracking_failure": 3,
+      "eligible": 80,
+      "missed": 53,
+      "missed_pct": 66.25
+    },
+    "light": {
+      "events": 5,
+      "id_switch": 0,
+      "tracking_failure": 2,
+      "eligible": 80,
+      "missed": 47,
+      "missed_pct": 58.75
+    }
   },
-  "light": {
-   "events": 5,
-   "id_switch": 0,
-   "tracking_failure": 2,
-   "eligible": 80,
-   "missed": 47,
-   "missed_pct": 58.75
+  "events": [
+    {
+      "event_id": "single-01",
+      "condition": "single",
+      "ids": [
+        21
+      ],
+      "start": 40,
+      "end": 55,
+      "source": "original",
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 16,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-01.jpg"
+    },
+    {
+      "event_id": "single-02",
+      "condition": "single",
+      "ids": [
+        14
+      ],
+      "start": 100,
+      "end": 115,
+      "source": "original",
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 16,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-02.jpg"
+    },
+    {
+      "event_id": "single-03",
+      "condition": "single",
+      "ids": [
+        3
+      ],
+      "start": 180,
+      "end": 195,
+      "source": "original",
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 15,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-03.jpg"
+    },
+    {
+      "event_id": "single-04",
+      "condition": "single",
+      "ids": [
+        23
+      ],
+      "start": 250,
+      "end": 265,
+      "source": "original",
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 3,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-04.jpg"
+    },
+    {
+      "event_id": "single-05",
+      "condition": "single",
+      "ids": [
+        38
+      ],
+      "start": 260,
+      "end": 275,
+      "source": "original",
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 0,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-05.jpg"
+    },
+    {
+      "event_id": "single-06",
+      "condition": "single",
+      "ids": [
+        32
+      ],
+      "start": 320,
+      "end": 335,
+      "source": "original",
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 3,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-06.jpg"
+    },
+    {
+      "event_id": "single-07",
+      "condition": "single",
+      "ids": [
+        39
+      ],
+      "start": 320,
+      "end": 335,
+      "source": "original",
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 15,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-07.jpg"
+    },
+    {
+      "event_id": "single-08",
+      "condition": "single",
+      "ids": [
+        33
+      ],
+      "start": 340,
+      "end": 355,
+      "source": "original",
+      "auto_id_switch": 1,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 1,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-08.jpg"
+    },
+    {
+      "event_id": "single-09",
+      "condition": "single",
+      "ids": [
+        34
+      ],
+      "start": 360,
+      "end": 375,
+      "source": "original",
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 1,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-09.jpg"
+    },
+    {
+      "event_id": "single-10",
+      "condition": "single",
+      "ids": [
+        35
+      ],
+      "start": 380,
+      "end": 395,
+      "source": "original",
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 6,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/single-10.jpg"
+    },
+    {
+      "event_id": "cross-01",
+      "condition": "cross",
+      "ids": [
+        3,
+        36
+      ],
+      "start": 40,
+      "end": 55,
+      "source": "original",
+      "proposal_overlap": 0.175,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 2,
+      "eligible_object_frames": 32,
+      "missed_object_frames": 32,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-01.jpg"
+    },
+    {
+      "event_id": "cross-02",
+      "condition": "cross",
+      "ids": [
+        19,
+        69
+      ],
+      "start": 55,
+      "end": 70,
+      "source": "original",
+      "proposal_overlap": 0.179,
+      "auto_id_switch": 1,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 18,
+      "missed_object_frames": 8,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-02.jpg"
+    },
+    {
+      "event_id": "cross-03",
+      "condition": "cross",
+      "ids": [
+        3,
+        19
+      ],
+      "start": 70,
+      "end": 85,
+      "source": "original",
+      "proposal_overlap": 0.16,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 32,
+      "missed_object_frames": 5,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-03.jpg"
+    },
+    {
+      "event_id": "cross-04",
+      "condition": "cross",
+      "ids": [
+        27,
+        29
+      ],
+      "start": 85,
+      "end": 100,
+      "source": "original",
+      "proposal_overlap": 0.156,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 22,
+      "missed_object_frames": 22,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-04.jpg"
+    },
+    {
+      "event_id": "cross-05",
+      "condition": "cross",
+      "ids": [
+        29,
+        31
+      ],
+      "start": 100,
+      "end": 115,
+      "source": "original",
+      "proposal_overlap": 0.327,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 20,
+      "missed_object_frames": 20,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-05.jpg"
+    },
+    {
+      "event_id": "cross-06",
+      "condition": "cross",
+      "ids": [
+        17,
+        39
+      ],
+      "start": 145,
+      "end": 160,
+      "source": "original",
+      "proposal_overlap": 0.306,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 31,
+      "missed_object_frames": 23,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-06.jpg"
+    },
+    {
+      "event_id": "cross-07",
+      "condition": "cross",
+      "ids": [
+        20,
+        37
+      ],
+      "start": 160,
+      "end": 175,
+      "source": "original",
+      "proposal_overlap": 0.178,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 22,
+      "missed_object_frames": 5,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-07.jpg"
+    },
+    {
+      "event_id": "cross-08",
+      "condition": "cross",
+      "ids": [
+        10,
+        17
+      ],
+      "start": 190,
+      "end": 205,
+      "source": "original",
+      "proposal_overlap": 0.4,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 10,
+      "missed_object_frames": 10,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-08.jpg"
+    },
+    {
+      "event_id": "cross-09",
+      "condition": "cross",
+      "ids": [
+        14,
+        37
+      ],
+      "start": 205,
+      "end": 220,
+      "source": "original",
+      "proposal_overlap": 0.368,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 3,
+      "missed_object_frames": 1,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-09.jpg"
+    },
+    {
+      "event_id": "cross-10",
+      "condition": "cross",
+      "ids": [
+        36,
+        68
+      ],
+      "start": 220,
+      "end": 235,
+      "source": "original",
+      "proposal_overlap": 0.122,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 32,
+      "missed_object_frames": 16,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/cross-10.jpg"
+    },
+    {
+      "event_id": "pause-01",
+      "condition": "pause",
+      "ids": [
+        19
+      ],
+      "start": 321,
+      "end": 336,
+      "source": "original",
+      "stop_after_motion": true,
+      "auto_id_switch": 1,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 0,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/pause-01.jpg"
+    },
+    {
+      "event_id": "pause-02",
+      "condition": "pause",
+      "ids": [
+        23
+      ],
+      "start": 321,
+      "end": 336,
+      "source": "original",
+      "stop_after_motion": true,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 16,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/pause-02.jpg"
+    },
+    {
+      "event_id": "pause-03",
+      "condition": "pause",
+      "ids": [
+        38
+      ],
+      "start": 541,
+      "end": 556,
+      "source": "original",
+      "stop_after_motion": true,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 16,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/pause-03.jpg"
+    },
+    {
+      "event_id": "pause-04",
+      "condition": "pause",
+      "ids": [
+        3
+      ],
+      "start": 71,
+      "end": 86,
+      "source": "original",
+      "stop_after_motion": false,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 5,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/pause-04.jpg"
+    },
+    {
+      "event_id": "pause-05",
+      "condition": "pause",
+      "ids": [
+        29
+      ],
+      "start": 151,
+      "end": 166,
+      "source": "original",
+      "stop_after_motion": false,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 16,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/pause-05.jpg"
+    },
+    {
+      "event_id": "light-01",
+      "condition": "light",
+      "ids": [
+        9
+      ],
+      "start": 95,
+      "end": 110,
+      "source": "gain-stress",
+      "gain_change_frame": 100,
+      "gain": 0.6,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 16,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/light-01.jpg"
+    },
+    {
+      "event_id": "light-02",
+      "condition": "light",
+      "ids": [
+        3
+      ],
+      "start": 195,
+      "end": 210,
+      "source": "gain-stress",
+      "gain_change_frame": 200,
+      "gain": 1.3,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 3,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/light-02.jpg"
+    },
+    {
+      "event_id": "light-03",
+      "condition": "light",
+      "ids": [
+        19
+      ],
+      "start": 295,
+      "end": 310,
+      "source": "gain-stress",
+      "gain_change_frame": 300,
+      "gain": 0.65,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 7,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/light-03.jpg"
+    },
+    {
+      "event_id": "light-04",
+      "condition": "light",
+      "ids": [
+        19
+      ],
+      "start": 395,
+      "end": 410,
+      "source": "gain-stress",
+      "gain_change_frame": 400,
+      "gain": 1.25,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 0,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 6,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/light-04.jpg"
+    },
+    {
+      "event_id": "light-05",
+      "condition": "light",
+      "ids": [
+        10
+      ],
+      "start": 495,
+      "end": 510,
+      "source": "gain-stress",
+      "gain_change_frame": 500,
+      "gain": 0.7,
+      "auto_id_switch": 0,
+      "auto_tracking_failure": 1,
+      "eligible_object_frames": 16,
+      "missed_object_frames": 15,
+      "status": "learner_confirmed",
+      "review_image": "reports/manual-review-02/light-05.jpg"
+    }
+  ],
+  "learner_review": {
+    "date": "2026-12-08",
+    "events_reviewed": 30,
+    "result": "learner reviewed all contact sheets and agreed with every automatic count; no corrections",
+    "checklist": "docs/직접검토-체크리스트-추가.md"
   }
- },
- "events": [
-  {
-   "event_id": "single-01",
-   "condition": "single",
-   "ids": [
-    21
-   ],
-   "start": 40,
-   "end": 55,
-   "source": "original",
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 16,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-01.jpg"
-  },
-  {
-   "event_id": "single-02",
-   "condition": "single",
-   "ids": [
-    14
-   ],
-   "start": 100,
-   "end": 115,
-   "source": "original",
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 16,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-02.jpg"
-  },
-  {
-   "event_id": "single-03",
-   "condition": "single",
-   "ids": [
-    3
-   ],
-   "start": 180,
-   "end": 195,
-   "source": "original",
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 15,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-03.jpg"
-  },
-  {
-   "event_id": "single-04",
-   "condition": "single",
-   "ids": [
-    23
-   ],
-   "start": 250,
-   "end": 265,
-   "source": "original",
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 3,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-04.jpg"
-  },
-  {
-   "event_id": "single-05",
-   "condition": "single",
-   "ids": [
-    38
-   ],
-   "start": 260,
-   "end": 275,
-   "source": "original",
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 0,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-05.jpg"
-  },
-  {
-   "event_id": "single-06",
-   "condition": "single",
-   "ids": [
-    32
-   ],
-   "start": 320,
-   "end": 335,
-   "source": "original",
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 3,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-06.jpg"
-  },
-  {
-   "event_id": "single-07",
-   "condition": "single",
-   "ids": [
-    39
-   ],
-   "start": 320,
-   "end": 335,
-   "source": "original",
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 15,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-07.jpg"
-  },
-  {
-   "event_id": "single-08",
-   "condition": "single",
-   "ids": [
-    33
-   ],
-   "start": 340,
-   "end": 355,
-   "source": "original",
-   "auto_id_switch": 1,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 1,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-08.jpg"
-  },
-  {
-   "event_id": "single-09",
-   "condition": "single",
-   "ids": [
-    34
-   ],
-   "start": 360,
-   "end": 375,
-   "source": "original",
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 1,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-09.jpg"
-  },
-  {
-   "event_id": "single-10",
-   "condition": "single",
-   "ids": [
-    35
-   ],
-   "start": 380,
-   "end": 395,
-   "source": "original",
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 6,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/single-10.jpg"
-  },
-  {
-   "event_id": "cross-01",
-   "condition": "cross",
-   "ids": [
-    3,
-    36
-   ],
-   "start": 40,
-   "end": 55,
-   "source": "original",
-   "proposal_overlap": 0.175,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 2,
-   "eligible_object_frames": 32,
-   "missed_object_frames": 32,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-01.jpg"
-  },
-  {
-   "event_id": "cross-02",
-   "condition": "cross",
-   "ids": [
-    19,
-    69
-   ],
-   "start": 55,
-   "end": 70,
-   "source": "original",
-   "proposal_overlap": 0.179,
-   "auto_id_switch": 1,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 18,
-   "missed_object_frames": 8,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-02.jpg"
-  },
-  {
-   "event_id": "cross-03",
-   "condition": "cross",
-   "ids": [
-    3,
-    19
-   ],
-   "start": 70,
-   "end": 85,
-   "source": "original",
-   "proposal_overlap": 0.16,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 32,
-   "missed_object_frames": 5,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-03.jpg"
-  },
-  {
-   "event_id": "cross-04",
-   "condition": "cross",
-   "ids": [
-    27,
-    29
-   ],
-   "start": 85,
-   "end": 100,
-   "source": "original",
-   "proposal_overlap": 0.156,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 22,
-   "missed_object_frames": 22,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-04.jpg"
-  },
-  {
-   "event_id": "cross-05",
-   "condition": "cross",
-   "ids": [
-    29,
-    31
-   ],
-   "start": 100,
-   "end": 115,
-   "source": "original",
-   "proposal_overlap": 0.327,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 20,
-   "missed_object_frames": 20,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-05.jpg"
-  },
-  {
-   "event_id": "cross-06",
-   "condition": "cross",
-   "ids": [
-    17,
-    39
-   ],
-   "start": 145,
-   "end": 160,
-   "source": "original",
-   "proposal_overlap": 0.306,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 31,
-   "missed_object_frames": 23,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-06.jpg"
-  },
-  {
-   "event_id": "cross-07",
-   "condition": "cross",
-   "ids": [
-    20,
-    37
-   ],
-   "start": 160,
-   "end": 175,
-   "source": "original",
-   "proposal_overlap": 0.178,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 22,
-   "missed_object_frames": 5,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-07.jpg"
-  },
-  {
-   "event_id": "cross-08",
-   "condition": "cross",
-   "ids": [
-    10,
-    17
-   ],
-   "start": 190,
-   "end": 205,
-   "source": "original",
-   "proposal_overlap": 0.4,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 10,
-   "missed_object_frames": 10,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-08.jpg"
-  },
-  {
-   "event_id": "cross-09",
-   "condition": "cross",
-   "ids": [
-    14,
-    37
-   ],
-   "start": 205,
-   "end": 220,
-   "source": "original",
-   "proposal_overlap": 0.368,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 3,
-   "missed_object_frames": 1,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-09.jpg"
-  },
-  {
-   "event_id": "cross-10",
-   "condition": "cross",
-   "ids": [
-    36,
-    68
-   ],
-   "start": 220,
-   "end": 235,
-   "source": "original",
-   "proposal_overlap": 0.122,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 32,
-   "missed_object_frames": 16,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/cross-10.jpg"
-  },
-  {
-   "event_id": "pause-01",
-   "condition": "pause",
-   "ids": [
-    19
-   ],
-   "start": 321,
-   "end": 336,
-   "source": "original",
-   "stop_after_motion": true,
-   "auto_id_switch": 1,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 0,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/pause-01.jpg"
-  },
-  {
-   "event_id": "pause-02",
-   "condition": "pause",
-   "ids": [
-    23
-   ],
-   "start": 321,
-   "end": 336,
-   "source": "original",
-   "stop_after_motion": true,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 16,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/pause-02.jpg"
-  },
-  {
-   "event_id": "pause-03",
-   "condition": "pause",
-   "ids": [
-    38
-   ],
-   "start": 541,
-   "end": 556,
-   "source": "original",
-   "stop_after_motion": true,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 16,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/pause-03.jpg"
-  },
-  {
-   "event_id": "pause-04",
-   "condition": "pause",
-   "ids": [
-    3
-   ],
-   "start": 71,
-   "end": 86,
-   "source": "original",
-   "stop_after_motion": false,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 5,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/pause-04.jpg"
-  },
-  {
-   "event_id": "pause-05",
-   "condition": "pause",
-   "ids": [
-    29
-   ],
-   "start": 151,
-   "end": 166,
-   "source": "original",
-   "stop_after_motion": false,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 16,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/pause-05.jpg"
-  },
-  {
-   "event_id": "light-01",
-   "condition": "light",
-   "ids": [
-    9
-   ],
-   "start": 95,
-   "end": 110,
-   "source": "gain-stress",
-   "gain_change_frame": 100,
-   "gain": 0.6,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 16,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/light-01.jpg"
-  },
-  {
-   "event_id": "light-02",
-   "condition": "light",
-   "ids": [
-    3
-   ],
-   "start": 195,
-   "end": 210,
-   "source": "gain-stress",
-   "gain_change_frame": 200,
-   "gain": 1.3,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 3,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/light-02.jpg"
-  },
-  {
-   "event_id": "light-03",
-   "condition": "light",
-   "ids": [
-    19
-   ],
-   "start": 295,
-   "end": 310,
-   "source": "gain-stress",
-   "gain_change_frame": 300,
-   "gain": 0.65,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 7,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/light-03.jpg"
-  },
-  {
-   "event_id": "light-04",
-   "condition": "light",
-   "ids": [
-    19
-   ],
-   "start": 395,
-   "end": 410,
-   "source": "gain-stress",
-   "gain_change_frame": 400,
-   "gain": 1.25,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 0,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 6,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/light-04.jpg"
-  },
-  {
-   "event_id": "light-05",
-   "condition": "light",
-   "ids": [
-    10
-   ],
-   "start": 495,
-   "end": 510,
-   "source": "gain-stress",
-   "gain_change_frame": 500,
-   "gain": 0.7,
-   "auto_id_switch": 0,
-   "auto_tracking_failure": 1,
-   "eligible_object_frames": 16,
-   "missed_object_frames": 15,
-   "status": "auto_counted_pending_learner_review",
-   "review_image": "reports/manual-review-02/light-05.jpg"
-  }
- ]
 }

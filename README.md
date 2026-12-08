@@ -49,7 +49,7 @@ python -m src.app --input 영상.mp4 --reference 타겟.png --zone 100,50,300,25
 - 보너스 4종: Hungarian(직접)·IoU·Kalman·**침입 감지 구역** 모두 구현
 - 테스트 **32 passed**(`MISSION_STRICT=1` 포함) · 게이트 3개는 `tests/test_gates.py` 가 산출물을 실측 검증
 - 실제 영상(MOT17-04) 30사건 기록: AI(Codex) 1차 판정 → **학습자 직접 검토로 30건 전부 확인**(2026-12-08) — [`docs/직접검토-체크리스트.md`](docs/직접검토-체크리스트.md)
-- 추가 실제 영상 MOT17-02·09 에서 60개 구간 자동 집계 완료, **학습자 검토 대기** — [`docs/직접검토-체크리스트-추가.md`](docs/직접검토-체크리스트-추가.md) · 영상: [`videos/`](videos/)
+- 추가 실제 영상 MOT17-02·09 에서 60개 구간 자동 집계 → **학습자 직접 검토로 60건 전부 확인**(2026-12-08) — [`docs/직접검토-체크리스트-추가.md`](docs/직접검토-체크리스트-추가.md) · 영상: [`videos/`](videos/)
 - 확장 검증: MOT15·MOT17·MOT20 고유 영상 **18개** 자동 측정 — 고정·소수 21.7%, 고정·군중 50.4% 놓침, 이동 카메라는 박스 83%가 오검출 — [`reports/benchmarks/SUMMARY.md`](reports/benchmarks/SUMMARY.md)
 - 학습자가 **직접 촬영한** 영상 측정은 미완료 — [`docs/learner-self-measurement.md`](docs/learner-self-measurement.md)
 - 아래 정정 이력·날짜별 기록에 나오는 테스트 개수(14·15·18·19·26)는 **그 시점 값**이다. 현재 값은 이 절의 32개다.

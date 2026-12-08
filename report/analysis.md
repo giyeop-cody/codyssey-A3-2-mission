@@ -146,7 +146,7 @@ MISSION_STRICT=1 python -m pytest -q
 
 ## 8. 실제 영상 선택 구간 사건 기록 (10/10/5/5)
 
-MOT17-04 20초 안에서 고른 16프레임 사건 30개를 프레임별로 검토한 결과(`reports/manual-review/README.md`).
+MOT17-04 20초 안에서 고른 16프레임 사건 30개를 프레임별로 검토한 결과(`reports/manual-review/README.md`). AI 1차 판정 → 학습자 직접 검토 확인.
 
 | 조건 | 사건 수 | ID Switch | 실패 사건 | 실패율(프레임) |
 |---|---:|---:|---:|---:|
@@ -156,9 +156,10 @@ MOT17-04 20초 안에서 고른 16프레임 사건 30개를 프레임별로 검�
 | light | 5 | 1 | 2 | 38.8% |
 
 **한계(감추지 않음):**
-- 이 30개 검토는 **AI(Codex) 시각 검토**이며 학습자 본인 측정이 아니다.
+- 이 30개 구간은 AI(Codex)가 1차 판정하고, **학습자가 이미지 30장을 직접 검토해 전부 동의했다**(2026-12-08, 수정 없음 — `docs/직접검토-체크리스트.md`).
+- 단, 영상은 공개 데이터셋(MOT17-04)이며 학습자가 직접 촬영한 영상은 아니다.
 - single 은 군중 속 한 사람이고, light 는 실제 조명 변화가 아니라 같은 영상에 디지털 밝기(gain)를 건 것이다.
-- 학습자 본인 영상·실제 조명·물리 키보드 확인은 [`docs/learner-self-measurement.md`](../docs/learner-self-measurement.md) 체크리스트와
+- 학습자가 직접 촬영한 영상·실제 조명·물리 키보드 확인은 [`docs/learner-self-measurement.md`](../docs/learner-self-measurement.md) 체크리스트와
   `reports/learner-measurement-worksheet.csv` 로 받는다. 채워지기 전까지는 '본인 측정 완료'라고 주장하지 않는다.
 
 ## 9. 고전적 CV 의 한계와 딥러닝이 필요한 이유 (실측 근거)

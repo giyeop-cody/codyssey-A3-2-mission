@@ -2,7 +2,7 @@
 
 30 selected 16-frame event windows within two 20-second streams; not 30 independent clips or a whole-clip manual census. Single means one reviewed target in a crowded scene. Lighting is digital gain stress on real footage, not physical lamp variation.
 
-Codex frame-by-frame visual review of 30 contact sheets, assisted by automatic proposals; not a human learner self-measurement
+Codex frame-by-frame first-pass review of 30 contact sheets, assisted by automatic proposals. **Learner visual review (2026-12-08): all 30 contact sheets checked, every count agreed, no corrections** — see `docs/직접검토-체크리스트.md`.
 
 One source frame counted once. New ID >=5 consecutive eligible frames; visible misses >=10 consecutive frames; visibility <=0.5 excluded; initial ID established within each event window.
 

@@ -48,7 +48,8 @@ python -m src.app --input 영상.mp4 --reference 타겟.png --zone 100,50,300,25
 - 태스크 13개 **모두 완료(☑)** — T11 재인식 로그 추가로 마지막 부분 완료 항목 해소. 상세는 [`docs/learning-map.md`](docs/learning-map.md) 3절
 - 보너스 4종: Hungarian(직접)·IoU·Kalman·**침입 감지 구역** 모두 구현
 - 테스트 **32 passed**(`MISSION_STRICT=1` 포함) · 게이트 3개는 `tests/test_gates.py` 가 산출물을 실측 검증
-- **학습자 본인 측정은 미완료** — 실제 영상 30사건 기록은 AI(Codex) 검토다. 체크리스트: [`docs/learner-self-measurement.md`](docs/learner-self-measurement.md)
+- 실제 영상(MOT17-04) 30사건 기록: AI(Codex) 1차 판정 → **학습자 직접 검토로 30건 전부 확인**(2026-12-08) — [`docs/직접검토-체크리스트.md`](docs/직접검토-체크리스트.md)
+- 학습자가 **직접 촬영한** 영상 측정은 미완료 — [`docs/learner-self-measurement.md`](docs/learner-self-measurement.md)
 - 아래 정정 이력·날짜별 기록에 나오는 테스트 개수(14·15·18·19·26)는 **그 시점 값**이다. 현재 값은 이 절의 32개다.
 - `reports/gates.json` 은 `src/evaluate.py` 가 **실행해서 잰 값**으로 생성한다(measured=true).
   2026-10-10 이전 판은 숫자를 하드코딩했다 — 검증에서 적발·교체됨(아래 '정정 이력')
@@ -92,7 +93,7 @@ python -m src.app --input 영상.mp4 --reference 타겟.png --zone 100,50,300,25
 
 | 요구 | 현재 | 부족분 | 계획 |
 |---|---|---|---|
-| 실영상 검증 | 합성 10/10/5/5 + MOT17-04/11 각 20초 자동 대조 + 선택 30사건 AI 검토 | **학습자 본인 촬영·측정 0/30** | [`docs/learner-self-measurement.md`](docs/learner-self-measurement.md) · `reports/learner-measurement-worksheet.csv` |
+| 실영상 검증 | 합성 10/10/5/5 + MOT17-04/11 각 20초 자동 대조 + 선택 30사건(AI 1차 판정, 학습자 직접 검토 확인) | **학습자 직접 촬영 영상 0/30** | [`docs/learner-self-measurement.md`](docs/learner-self-measurement.md) · `reports/learner-measurement-worksheet.csv` |
 | 가림≥50% 제외 규칙 | 합성: pause-04 에서만 38프레임 발동 · MOT17: visibility ≤0.5 로 2,268/9,499 프레임 제외 | — | 완료 |
 | 실제 조명 변화 | MOT17-04 에 디지털 밝기(gain) 적용 | 실제 조명 켜기/끄기 촬영 없음 | 본인 체크리스트 2절 |
 | GUI 수동 검증(q/s/p·웹캠) | Mac 실제 창에서 코드로 키 주입 확인 | 물리 키보드·웹캠 확인 없음 | 본인 체크리스트 1절 |

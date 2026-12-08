@@ -1,6 +1,6 @@
 {
   "proposals_only": false,
-  "reviewer": "Codex frame-by-frame visual review of 30 contact sheets, assisted by automatic proposals; not a human learner self-measurement",
+  "reviewer": "Codex frame-by-frame first-pass review of 30 contact sheets (assisted by automatic proposals), then confirmed by the learner's own visual review",
   "source_sequence": "MOT17-04-FRCNN",
   "fps": 30,
   "input_frames": [
@@ -6602,5 +6602,12 @@
     }
   },
   "scope": "30 selected 16-frame event windows within two 20-second streams; not 30 independent clips or a whole-clip manual census. Single means one reviewed target in a crowded scene. Lighting is digital gain stress on real footage, not physical lamp variation.",
-  "counting": "One source frame counted once. New ID >=5 consecutive eligible frames; visible misses >=10 consecutive frames; visibility <=0.5 excluded; initial ID established within each event window."
+  "counting": "One source frame counted once. New ID >=5 consecutive eligible frames; visible misses >=10 consecutive frames; visibility <=0.5 excluded; initial ID established within each event window.",
+  "learner_review": {
+    "date": "2026-12-08",
+    "events_reviewed": 30,
+    "result": "learner reviewed all 30 contact sheets and agreed with every first-pass count; no corrections",
+    "checklist": "docs/직접검토-체크리스트.md",
+    "scope": "visual confirmation of selected MOT17-04 events; not learner-filmed video, not physical lighting"
+  }
 }

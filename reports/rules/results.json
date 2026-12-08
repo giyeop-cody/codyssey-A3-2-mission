@@ -1,0 +1,6064 @@
+{
+ "maxf": 600,
+ "combos": {
+  "A": [
+   "base",
+   "greedy"
+  ],
+  "A2": [
+   "base",
+   "fp"
+  ],
+  "A3": [
+   "base",
+   "pos_hold"
+  ],
+  "C": [
+   "hyb",
+   "greedy"
+  ],
+  "C2": [
+   "hyb",
+   "fp"
+  ],
+  "C3": [
+   "hyb",
+   "pos_hold"
+  ],
+  "C4": [
+   "hyb",
+   "fp_hold"
+  ],
+  "D3": [
+   "hyb_r",
+   "pos_hold"
+  ]
+ },
+ "names": {
+  "A": "MOG2 · 위치만(원형)",
+  "A2": "MOG2 · 지문 매칭",
+  "A3": "MOG2 · 위치+멈춤유지",
+  "C": "HOG+배경 · 위치만",
+  "C2": "HOG+배경 · 지문 매칭",
+  "C3": "HOG+배경 · 위치+멈춤유지",
+  "C4": "HOG+배경 · 지문 매칭+멈춤유지",
+  "D3": "HOG+배경+작은조각 규칙 · 위치+멈춤유지"
+ },
+ "videos": [
+  {
+   "sequence": "TUD-Campus",
+   "tuning": false,
+   "camera": "static",
+   "mean_people_per_frame": 5.1,
+   "frames": 71,
+   "results": {
+    "A": {
+     "missed_pct": 14.8,
+     "id_switch": 15,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 53,
+     "shown_per_frame": 16.62,
+     "false_box_pct": 56.1,
+     "n_box": 1180,
+     "n_false": 662
+    },
+    "A2": {
+     "missed_pct": 14.8,
+     "id_switch": 5,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 53,
+     "shown_per_frame": 16.62,
+     "false_box_pct": 56.1,
+     "n_box": 1180,
+     "n_false": 662
+    },
+    "A3": {
+     "missed_pct": 14.2,
+     "id_switch": 15,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 51,
+     "shown_per_frame": 16.94,
+     "false_box_pct": 56.8,
+     "n_box": 1203,
+     "n_false": 683
+    },
+    "C": {
+     "missed_pct": 13.9,
+     "id_switch": 9,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 50,
+     "shown_per_frame": 14.17,
+     "false_box_pct": 50.8,
+     "n_box": 1006,
+     "n_false": 511
+    },
+    "C2": {
+     "missed_pct": 13.9,
+     "id_switch": 7,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 50,
+     "shown_per_frame": 14.17,
+     "false_box_pct": 50.8,
+     "n_box": 1006,
+     "n_false": 511
+    },
+    "C3": {
+     "missed_pct": 12.5,
+     "id_switch": 11,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 45,
+     "shown_per_frame": 14.42,
+     "false_box_pct": 50.5,
+     "n_box": 1024,
+     "n_false": 517
+    },
+    "C4": {
+     "missed_pct": 12.3,
+     "id_switch": 9,
+     "tracking_failure": 0,
+     "eligible": 359,
+     "missed": 44,
+     "shown_per_frame": 14.76,
+     "false_box_pct": 49.6,
+     "n_box": 1048,
+     "n_false": 520
+    },
+    "D3": {
+     "missed_pct": 20.1,
+     "id_switch": 10,
+     "tracking_failure": 1,
+     "eligible": 359,
+     "missed": 72,
+     "shown_per_frame": 9.66,
+     "false_box_pct": 43.0,
+     "n_box": 686,
+     "n_false": 295
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "KITTI-17",
+   "tuning": false,
+   "camera": "static",
+   "mean_people_per_frame": 4.7,
+   "frames": 145,
+   "results": {
+    "A": {
+     "missed_pct": 15.2,
+     "id_switch": 18,
+     "tracking_failure": 2,
+     "eligible": 683,
+     "missed": 104,
+     "shown_per_frame": 8.61,
+     "false_box_pct": 36.3,
+     "n_box": 1248,
+     "n_false": 453
+    },
+    "A2": {
+     "missed_pct": 15.2,
+     "id_switch": 15,
+     "tracking_failure": 2,
+     "eligible": 683,
+     "missed": 104,
+     "shown_per_frame": 8.61,
+     "false_box_pct": 36.3,
+     "n_box": 1248,
+     "n_false": 453
+    },
+    "A3": {
+     "missed_pct": 14.5,
+     "id_switch": 18,
+     "tracking_failure": 1,
+     "eligible": 683,
+     "missed": 99,
+     "shown_per_frame": 8.8,
+     "false_box_pct": 35.7,
+     "n_box": 1276,
+     "n_false": 456
+    },
+    "C": {
+     "missed_pct": 16.7,
+     "id_switch": 13,
+     "tracking_failure": 4,
+     "eligible": 683,
+     "missed": 114,
+     "shown_per_frame": 6.83,
+     "false_box_pct": 31.3,
+     "n_box": 990,
+     "n_false": 310
+    },
+    "C2": {
+     "missed_pct": 16.7,
+     "id_switch": 14,
+     "tracking_failure": 4,
+     "eligible": 683,
+     "missed": 114,
+     "shown_per_frame": 6.83,
+     "false_box_pct": 31.3,
+     "n_box": 990,
+     "n_false": 310
+    },
+    "C3": {
+     "missed_pct": 16.4,
+     "id_switch": 13,
+     "tracking_failure": 4,
+     "eligible": 683,
+     "missed": 112,
+     "shown_per_frame": 7.68,
+     "false_box_pct": 35.7,
+     "n_box": 1113,
+     "n_false": 397
+    },
+    "C4": {
+     "missed_pct": 16.3,
+     "id_switch": 14,
+     "tracking_failure": 4,
+     "eligible": 683,
+     "missed": 111,
+     "shown_per_frame": 8.29,
+     "false_box_pct": 39.7,
+     "n_box": 1202,
+     "n_false": 477
+    },
+    "D3": {
+     "missed_pct": 19.6,
+     "id_switch": 15,
+     "tracking_failure": 5,
+     "eligible": 683,
+     "missed": 134,
+     "shown_per_frame": 5.38,
+     "false_box_pct": 20.8,
+     "n_box": 780,
+     "n_false": 162
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "PETS09-S2L1",
+   "tuning": false,
+   "camera": "static",
+   "mean_people_per_frame": 5.2,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 21.7,
+     "id_switch": 38,
+     "tracking_failure": 19,
+     "eligible": 3121,
+     "missed": 678,
+     "shown_per_frame": 4.8,
+     "false_box_pct": 10.4,
+     "n_box": 2878,
+     "n_false": 300
+    },
+    "A2": {
+     "missed_pct": 21.7,
+     "id_switch": 38,
+     "tracking_failure": 19,
+     "eligible": 3121,
+     "missed": 678,
+     "shown_per_frame": 4.8,
+     "false_box_pct": 10.4,
+     "n_box": 2878,
+     "n_false": 300
+    },
+    "A3": {
+     "missed_pct": 21.2,
+     "id_switch": 38,
+     "tracking_failure": 18,
+     "eligible": 3121,
+     "missed": 663,
+     "shown_per_frame": 4.83,
+     "false_box_pct": 10.5,
+     "n_box": 2900,
+     "n_false": 304
+    },
+    "C": {
+     "missed_pct": 8.6,
+     "id_switch": 30,
+     "tracking_failure": 4,
+     "eligible": 3121,
+     "missed": 268,
+     "shown_per_frame": 5.47,
+     "false_box_pct": 9.2,
+     "n_box": 3280,
+     "n_false": 303
+    },
+    "C2": {
+     "missed_pct": 8.6,
+     "id_switch": 27,
+     "tracking_failure": 4,
+     "eligible": 3121,
+     "missed": 268,
+     "shown_per_frame": 5.47,
+     "false_box_pct": 9.2,
+     "n_box": 3280,
+     "n_false": 303
+    },
+    "C3": {
+     "missed_pct": 7.3,
+     "id_switch": 29,
+     "tracking_failure": 4,
+     "eligible": 3121,
+     "missed": 227,
+     "shown_per_frame": 7.04,
+     "false_box_pct": 23.3,
+     "n_box": 4224,
+     "n_false": 986
+    },
+    "C4": {
+     "missed_pct": 6.8,
+     "id_switch": 26,
+     "tracking_failure": 4,
+     "eligible": 3121,
+     "missed": 212,
+     "shown_per_frame": 7.35,
+     "false_box_pct": 24.0,
+     "n_box": 4411,
+     "n_false": 1057
+    },
+    "D3": {
+     "missed_pct": 7.6,
+     "id_switch": 34,
+     "tracking_failure": 4,
+     "eligible": 3121,
+     "missed": 237,
+     "shown_per_frame": 6.92,
+     "false_box_pct": 23.4,
+     "n_box": 4151,
+     "n_false": 972
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "TUD-Stadtmitte",
+   "tuning": true,
+   "camera": "static",
+   "mean_people_per_frame": 6.5,
+   "frames": 179,
+   "results": {
+    "A": {
+     "missed_pct": 27.4,
+     "id_switch": 28,
+     "tracking_failure": 4,
+     "eligible": 1156,
+     "missed": 317,
+     "shown_per_frame": 14.17,
+     "false_box_pct": 49.2,
+     "n_box": 2537,
+     "n_false": 1249
+    },
+    "A2": {
+     "missed_pct": 27.4,
+     "id_switch": 26,
+     "tracking_failure": 4,
+     "eligible": 1156,
+     "missed": 317,
+     "shown_per_frame": 14.17,
+     "false_box_pct": 49.2,
+     "n_box": 2537,
+     "n_false": 1249
+    },
+    "A3": {
+     "missed_pct": 27.4,
+     "id_switch": 28,
+     "tracking_failure": 4,
+     "eligible": 1156,
+     "missed": 317,
+     "shown_per_frame": 14.27,
+     "false_box_pct": 49.5,
+     "n_box": 2554,
+     "n_false": 1265
+    },
+    "C": {
+     "missed_pct": 14.6,
+     "id_switch": 21,
+     "tracking_failure": 2,
+     "eligible": 1156,
+     "missed": 169,
+     "shown_per_frame": 11.31,
+     "false_box_pct": 34.2,
+     "n_box": 2025,
+     "n_false": 692
+    },
+    "C2": {
+     "missed_pct": 14.6,
+     "id_switch": 21,
+     "tracking_failure": 2,
+     "eligible": 1156,
+     "missed": 169,
+     "shown_per_frame": 11.31,
+     "false_box_pct": 34.2,
+     "n_box": 2025,
+     "n_false": 692
+    },
+    "C3": {
+     "missed_pct": 13.7,
+     "id_switch": 17,
+     "tracking_failure": 2,
+     "eligible": 1156,
+     "missed": 158,
+     "shown_per_frame": 11.56,
+     "false_box_pct": 33.6,
+     "n_box": 2070,
+     "n_false": 695
+    },
+    "C4": {
+     "missed_pct": 11.8,
+     "id_switch": 20,
+     "tracking_failure": 2,
+     "eligible": 1156,
+     "missed": 136,
+     "shown_per_frame": 12.61,
+     "false_box_pct": 33.4,
+     "n_box": 2257,
+     "n_false": 754
+    },
+    "D3": {
+     "missed_pct": 19.1,
+     "id_switch": 15,
+     "tracking_failure": 9,
+     "eligible": 1156,
+     "missed": 221,
+     "shown_per_frame": 8.37,
+     "false_box_pct": 20.5,
+     "n_box": 1498,
+     "n_false": 307
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "MOT17-09",
+   "tuning": true,
+   "camera": "static",
+   "mean_people_per_frame": 10.1,
+   "frames": 525,
+   "results": {
+    "A": {
+     "missed_pct": 35.0,
+     "id_switch": 64,
+     "tracking_failure": 29,
+     "eligible": 3142,
+     "missed": 1099,
+     "shown_per_frame": 13.28,
+     "false_box_pct": 59.8,
+     "n_box": 6971,
+     "n_false": 4172
+    },
+    "A2": {
+     "missed_pct": 35.0,
+     "id_switch": 53,
+     "tracking_failure": 29,
+     "eligible": 3142,
+     "missed": 1099,
+     "shown_per_frame": 13.28,
+     "false_box_pct": 59.8,
+     "n_box": 6971,
+     "n_false": 4172
+    },
+    "A3": {
+     "missed_pct": 30.3,
+     "id_switch": 73,
+     "tracking_failure": 26,
+     "eligible": 3142,
+     "missed": 951,
+     "shown_per_frame": 15.47,
+     "false_box_pct": 62.5,
+     "n_box": 8121,
+     "n_false": 5078
+    },
+    "C": {
+     "missed_pct": 12.3,
+     "id_switch": 69,
+     "tracking_failure": 6,
+     "eligible": 3142,
+     "missed": 385,
+     "shown_per_frame": 15.41,
+     "false_box_pct": 48.7,
+     "n_box": 8088,
+     "n_false": 3937
+    },
+    "C2": {
+     "missed_pct": 12.3,
+     "id_switch": 66,
+     "tracking_failure": 6,
+     "eligible": 3142,
+     "missed": 385,
+     "shown_per_frame": 15.41,
+     "false_box_pct": 48.7,
+     "n_box": 8088,
+     "n_false": 3937
+    },
+    "C3": {
+     "missed_pct": 9.1,
+     "id_switch": 73,
+     "tracking_failure": 6,
+     "eligible": 3142,
+     "missed": 287,
+     "shown_per_frame": 18.05,
+     "false_box_pct": 50.9,
+     "n_box": 9478,
+     "n_false": 4827
+    },
+    "C4": {
+     "missed_pct": 7.7,
+     "id_switch": 73,
+     "tracking_failure": 5,
+     "eligible": 3142,
+     "missed": 243,
+     "shown_per_frame": 20.24,
+     "false_box_pct": 53.9,
+     "n_box": 10625,
+     "n_false": 5732
+    },
+    "D3": {
+     "missed_pct": 10.0,
+     "id_switch": 73,
+     "tracking_failure": 6,
+     "eligible": 3142,
+     "missed": 315,
+     "shown_per_frame": 14.61,
+     "false_box_pct": 43.2,
+     "n_box": 7669,
+     "n_false": 3316
+    }
+   },
+   "events": {
+    "A": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 5
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 4
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 12
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 13
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 14,
+      "missed": 6
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 27
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 1,
+      "eligible": 26,
+      "missed": 14
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 15
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 9
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 21
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 19
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 19,
+      "missed": 0
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 10
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "A2": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 5
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 4
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 12
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 13
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 14,
+      "missed": 6
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 27
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 1,
+      "eligible": 26,
+      "missed": 14
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 15
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 9
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 21
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 19
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 19,
+      "missed": 0
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 10
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "A3": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 5
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 4
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 12
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 6
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 14,
+      "missed": 6
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 23
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 26,
+      "missed": 1
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 15
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 2,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 6
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 9
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 20
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 19
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 19,
+      "missed": 0
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 8
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "C": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 14,
+      "missed": 0
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 4
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 26,
+      "missed": 3
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 0
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 2,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 2
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 1
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 7
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 19,
+      "missed": 1
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 2
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "C2": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 14,
+      "missed": 0
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 4
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 26,
+      "missed": 3
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 0
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 2,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 2
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 1
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 7
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 19,
+      "missed": 1
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 2
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "C3": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 14,
+      "missed": 0
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 2,
+      "tracking_failure": 0,
+      "eligible": 26,
+      "missed": 0
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 0
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 2,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 1
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 1
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 1
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 19,
+      "missed": 1
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 2
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "C4": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 14,
+      "missed": 0
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 26,
+      "missed": 2
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 0
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 2,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 0
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 1
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 19,
+      "missed": 1
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 2
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "D3": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 14,
+      "missed": 0
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 2,
+      "tracking_failure": 0,
+      "eligible": 26,
+      "missed": 1
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 0
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 2,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 1
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 20,
+      "missed": 1
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 1
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 19,
+      "missed": 1
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 2
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    }
+   }
+  },
+  {
+   "sequence": "MOT20-01",
+   "tuning": false,
+   "camera": "static",
+   "mean_people_per_frame": 46.3,
+   "frames": 429,
+   "results": {
+    "A": {
+     "missed_pct": 35.3,
+     "id_switch": 193,
+     "tracking_failure": 70,
+     "eligible": 9040,
+     "missed": 3187,
+     "shown_per_frame": 60.97,
+     "false_box_pct": 56.8,
+     "n_box": 26154,
+     "n_false": 14855
+    },
+    "A2": {
+     "missed_pct": 35.3,
+     "id_switch": 176,
+     "tracking_failure": 70,
+     "eligible": 9040,
+     "missed": 3187,
+     "shown_per_frame": 60.97,
+     "false_box_pct": 56.8,
+     "n_box": 26154,
+     "n_false": 14855
+    },
+    "A3": {
+     "missed_pct": 34.8,
+     "id_switch": 195,
+     "tracking_failure": 70,
+     "eligible": 9040,
+     "missed": 3150,
+     "shown_per_frame": 68.98,
+     "false_box_pct": 60.5,
+     "n_box": 29593,
+     "n_false": 17918
+    },
+    "C": {
+     "missed_pct": 29.7,
+     "id_switch": 155,
+     "tracking_failure": 76,
+     "eligible": 9040,
+     "missed": 2688,
+     "shown_per_frame": 47.4,
+     "false_box_pct": 47.4,
+     "n_box": 20335,
+     "n_false": 9630
+    },
+    "C2": {
+     "missed_pct": 29.7,
+     "id_switch": 159,
+     "tracking_failure": 76,
+     "eligible": 9040,
+     "missed": 2688,
+     "shown_per_frame": 47.4,
+     "false_box_pct": 47.4,
+     "n_box": 20335,
+     "n_false": 9630
+    },
+    "C3": {
+     "missed_pct": 23.2,
+     "id_switch": 161,
+     "tracking_failure": 63,
+     "eligible": 9040,
+     "missed": 2100,
+     "shown_per_frame": 56.75,
+     "false_box_pct": 49.8,
+     "n_box": 24345,
+     "n_false": 12131
+    },
+    "C4": {
+     "missed_pct": 19.3,
+     "id_switch": 178,
+     "tracking_failure": 58,
+     "eligible": 9040,
+     "missed": 1749,
+     "shown_per_frame": 65.52,
+     "false_box_pct": 51.5,
+     "n_box": 28106,
+     "n_false": 14479
+    },
+    "D3": {
+     "missed_pct": 32.5,
+     "id_switch": 140,
+     "tracking_failure": 80,
+     "eligible": 9040,
+     "missed": 2936,
+     "shown_per_frame": 45.81,
+     "false_box_pct": 52.1,
+     "n_box": 19653,
+     "n_false": 10239
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "MOT20-02",
+   "tuning": false,
+   "camera": "static",
+   "mean_people_per_frame": 41.3,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 39.2,
+     "id_switch": 251,
+     "tracking_failure": 111,
+     "eligible": 11919,
+     "missed": 4676,
+     "shown_per_frame": 54.93,
+     "false_box_pct": 57.3,
+     "n_box": 32956,
+     "n_false": 18899
+    },
+    "A2": {
+     "missed_pct": 39.2,
+     "id_switch": 244,
+     "tracking_failure": 111,
+     "eligible": 11919,
+     "missed": 4676,
+     "shown_per_frame": 54.93,
+     "false_box_pct": 57.3,
+     "n_box": 32956,
+     "n_false": 18899
+    },
+    "A3": {
+     "missed_pct": 35.9,
+     "id_switch": 289,
+     "tracking_failure": 104,
+     "eligible": 11919,
+     "missed": 4274,
+     "shown_per_frame": 66.45,
+     "false_box_pct": 61.4,
+     "n_box": 39868,
+     "n_false": 24495
+    },
+    "C": {
+     "missed_pct": 24.5,
+     "id_switch": 206,
+     "tracking_failure": 77,
+     "eligible": 11919,
+     "missed": 2925,
+     "shown_per_frame": 41.6,
+     "false_box_pct": 41.5,
+     "n_box": 24960,
+     "n_false": 10354
+    },
+    "C2": {
+     "missed_pct": 24.5,
+     "id_switch": 190,
+     "tracking_failure": 77,
+     "eligible": 11919,
+     "missed": 2925,
+     "shown_per_frame": 41.6,
+     "false_box_pct": 41.5,
+     "n_box": 24960,
+     "n_false": 10354
+    },
+    "C3": {
+     "missed_pct": 17.4,
+     "id_switch": 206,
+     "tracking_failure": 60,
+     "eligible": 11919,
+     "missed": 2069,
+     "shown_per_frame": 54.41,
+     "false_box_pct": 47.2,
+     "n_box": 32645,
+     "n_false": 15404
+    },
+    "C4": {
+     "missed_pct": 15.9,
+     "id_switch": 201,
+     "tracking_failure": 56,
+     "eligible": 11919,
+     "missed": 1891,
+     "shown_per_frame": 63.18,
+     "false_box_pct": 48.1,
+     "n_box": 37908,
+     "n_false": 18240
+    },
+    "D3": {
+     "missed_pct": 23.5,
+     "id_switch": 163,
+     "tracking_failure": 85,
+     "eligible": 11919,
+     "missed": 2805,
+     "shown_per_frame": 39.52,
+     "false_box_pct": 41.1,
+     "n_box": 23715,
+     "n_false": 9750
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "MOT20-03",
+   "tuning": false,
+   "camera": "static",
+   "mean_people_per_frame": 93.2,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 46.2,
+     "id_switch": 527,
+     "tracking_failure": 443,
+     "eligible": 41467,
+     "missed": 19139,
+     "shown_per_frame": 58.02,
+     "false_box_pct": 24.0,
+     "n_box": 34811,
+     "n_false": 8366
+    },
+    "A2": {
+     "missed_pct": 46.2,
+     "id_switch": 764,
+     "tracking_failure": 443,
+     "eligible": 41467,
+     "missed": 19139,
+     "shown_per_frame": 58.02,
+     "false_box_pct": 24.0,
+     "n_box": 34811,
+     "n_false": 8366
+    },
+    "A3": {
+     "missed_pct": 43.7,
+     "id_switch": 576,
+     "tracking_failure": 428,
+     "eligible": 41467,
+     "missed": 18112,
+     "shown_per_frame": 64.45,
+     "false_box_pct": 27.2,
+     "n_box": 38671,
+     "n_false": 10517
+    },
+    "C": {
+     "missed_pct": 31.7,
+     "id_switch": 314,
+     "tracking_failure": 311,
+     "eligible": 41467,
+     "missed": 13136,
+     "shown_per_frame": 58.45,
+     "false_box_pct": 11.0,
+     "n_box": 35070,
+     "n_false": 3854
+    },
+    "C2": {
+     "missed_pct": 31.7,
+     "id_switch": 487,
+     "tracking_failure": 311,
+     "eligible": 41467,
+     "missed": 13136,
+     "shown_per_frame": 58.45,
+     "false_box_pct": 11.0,
+     "n_box": 35070,
+     "n_false": 3854
+    },
+    "C3": {
+     "missed_pct": 23.2,
+     "id_switch": 328,
+     "tracking_failure": 239,
+     "eligible": 41467,
+     "missed": 9614,
+     "shown_per_frame": 68.74,
+     "false_box_pct": 12.4,
+     "n_box": 41246,
+     "n_false": 5132
+    },
+    "C4": {
+     "missed_pct": 20.0,
+     "id_switch": 518,
+     "tracking_failure": 205,
+     "eligible": 41467,
+     "missed": 8308,
+     "shown_per_frame": 75.67,
+     "false_box_pct": 13.1,
+     "n_box": 45401,
+     "n_false": 5962
+    },
+    "D3": {
+     "missed_pct": 27.5,
+     "id_switch": 223,
+     "tracking_failure": 297,
+     "eligible": 41467,
+     "missed": 11397,
+     "shown_per_frame": 59.21,
+     "false_box_pct": 7.3,
+     "n_box": 35527,
+     "n_false": 2609
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "MOT17-04",
+   "tuning": true,
+   "camera": "static",
+   "mean_people_per_frame": 44.6,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 49.2,
+     "id_switch": 180,
+     "tracking_failure": 151,
+     "eligible": 17275,
+     "missed": 8506,
+     "shown_per_frame": 21.04,
+     "false_box_pct": 10.8,
+     "n_box": 12622,
+     "n_false": 1363
+    },
+    "A2": {
+     "missed_pct": 49.2,
+     "id_switch": 232,
+     "tracking_failure": 151,
+     "eligible": 17275,
+     "missed": 8506,
+     "shown_per_frame": 21.04,
+     "false_box_pct": 10.8,
+     "n_box": 12622,
+     "n_false": 1363
+    },
+    "A3": {
+     "missed_pct": 47.7,
+     "id_switch": 189,
+     "tracking_failure": 145,
+     "eligible": 17275,
+     "missed": 8237,
+     "shown_per_frame": 22.23,
+     "false_box_pct": 11.3,
+     "n_box": 13335,
+     "n_false": 1505
+    },
+    "C": {
+     "missed_pct": 28.7,
+     "id_switch": 117,
+     "tracking_failure": 111,
+     "eligible": 17275,
+     "missed": 4957,
+     "shown_per_frame": 26.34,
+     "false_box_pct": 7.5,
+     "n_box": 15804,
+     "n_false": 1191
+    },
+    "C2": {
+     "missed_pct": 28.7,
+     "id_switch": 166,
+     "tracking_failure": 111,
+     "eligible": 17275,
+     "missed": 4957,
+     "shown_per_frame": 26.34,
+     "false_box_pct": 7.5,
+     "n_box": 15804,
+     "n_false": 1191
+    },
+    "C3": {
+     "missed_pct": 19.0,
+     "id_switch": 113,
+     "tracking_failure": 68,
+     "eligible": 17275,
+     "missed": 3279,
+     "shown_per_frame": 32.98,
+     "false_box_pct": 11.1,
+     "n_box": 19786,
+     "n_false": 2190
+    },
+    "C4": {
+     "missed_pct": 16.7,
+     "id_switch": 156,
+     "tracking_failure": 62,
+     "eligible": 17275,
+     "missed": 2877,
+     "shown_per_frame": 36.48,
+     "false_box_pct": 11.5,
+     "n_box": 21887,
+     "n_false": 2511
+    },
+    "D3": {
+     "missed_pct": 24.0,
+     "id_switch": 91,
+     "tracking_failure": 83,
+     "eligible": 17275,
+     "missed": 4147,
+     "shown_per_frame": 28.81,
+     "false_box_pct": 10.9,
+     "n_box": 17284,
+     "n_false": 1880
+    }
+   },
+   "events": {
+    "A": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 9
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 2
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 10
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 29,
+      "missed": 19
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 2
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 10
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 2,
+      "eligible": 32,
+      "missed": 32
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 26
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 26
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 20
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 4
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 14
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 22
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 15
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 7
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 15
+     }
+    },
+    "A2": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 9
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 2
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 10
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 29,
+      "missed": 19
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 2,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 2
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 10
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 2,
+      "eligible": 32,
+      "missed": 32
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 26
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 26
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 20
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 4
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 14
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 22
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 15
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 7
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 15
+     }
+    },
+    "A3": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 9
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 6
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 29,
+      "missed": 19
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 2
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 9
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 2,
+      "eligible": 32,
+      "missed": 32
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 25
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 26
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 20
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 4
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 14
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 22
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 15
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 6
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 15
+     }
+    },
+    "C": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 14
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 11
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 29,
+      "missed": 25
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 4
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 5
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 21
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 26
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "C2": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 14
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 11
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 29,
+      "missed": 25
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 4
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 5
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 21
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 26
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "C3": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 14
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 29,
+      "missed": 3
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 4
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 6
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "C4": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 4
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 29,
+      "missed": 3
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 4
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    },
+    "D3": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 2
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 4
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 29,
+      "missed": 3
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 6
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 1
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 6
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 0
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     }
+    }
+   }
+  },
+  {
+   "sequence": "MOT20-05",
+   "tuning": false,
+   "camera": "static",
+   "mean_people_per_frame": 193.9,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 56.3,
+     "id_switch": 698,
+     "tracking_failure": 831,
+     "eligible": 58729,
+     "missed": 33054,
+     "shown_per_frame": 62.86,
+     "false_box_pct": 9.3,
+     "n_box": 37718,
+     "n_false": 3513
+    },
+    "A2": {
+     "missed_pct": 56.3,
+     "id_switch": 997,
+     "tracking_failure": 831,
+     "eligible": 58729,
+     "missed": 33054,
+     "shown_per_frame": 62.86,
+     "false_box_pct": 9.3,
+     "n_box": 37718,
+     "n_false": 3513
+    },
+    "A3": {
+     "missed_pct": 55.5,
+     "id_switch": 726,
+     "tracking_failure": 815,
+     "eligible": 58729,
+     "missed": 32605,
+     "shown_per_frame": 64.81,
+     "false_box_pct": 9.7,
+     "n_box": 38886,
+     "n_false": 3790
+    },
+    "C": {
+     "missed_pct": 52.5,
+     "id_switch": 684,
+     "tracking_failure": 883,
+     "eligible": 58729,
+     "missed": 30827,
+     "shown_per_frame": 64.41,
+     "false_box_pct": 8.8,
+     "n_box": 38644,
+     "n_false": 3418
+    },
+    "C2": {
+     "missed_pct": 52.5,
+     "id_switch": 920,
+     "tracking_failure": 883,
+     "eligible": 58729,
+     "missed": 30827,
+     "shown_per_frame": 64.41,
+     "false_box_pct": 8.8,
+     "n_box": 38644,
+     "n_false": 3418
+    },
+    "C3": {
+     "missed_pct": 48.6,
+     "id_switch": 736,
+     "tracking_failure": 814,
+     "eligible": 58729,
+     "missed": 28544,
+     "shown_per_frame": 70.39,
+     "false_box_pct": 8.8,
+     "n_box": 42236,
+     "n_false": 3711
+    },
+    "C4": {
+     "missed_pct": 45.0,
+     "id_switch": 1091,
+     "tracking_failure": 756,
+     "eligible": 58729,
+     "missed": 26444,
+     "shown_per_frame": 78.3,
+     "false_box_pct": 8.7,
+     "n_box": 46982,
+     "n_false": 4091
+    },
+    "D3": {
+     "missed_pct": 63.0,
+     "id_switch": 392,
+     "tracking_failure": 1010,
+     "eligible": 58729,
+     "missed": 37004,
+     "shown_per_frame": 44.89,
+     "false_box_pct": 7.3,
+     "n_box": 26932,
+     "n_false": 1964
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "MOT17-02",
+   "tuning": true,
+   "camera": "static",
+   "mean_people_per_frame": 31.0,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 74.4,
+     "id_switch": 71,
+     "tracking_failure": 93,
+     "eligible": 7237,
+     "missed": 5387,
+     "shown_per_frame": 12.58,
+     "false_box_pct": 53.7,
+     "n_box": 7546,
+     "n_false": 4051
+    },
+    "A2": {
+     "missed_pct": 74.4,
+     "id_switch": 50,
+     "tracking_failure": 93,
+     "eligible": 7237,
+     "missed": 5387,
+     "shown_per_frame": 12.58,
+     "false_box_pct": 53.7,
+     "n_box": 7546,
+     "n_false": 4051
+    },
+    "A3": {
+     "missed_pct": 73.6,
+     "id_switch": 73,
+     "tracking_failure": 93,
+     "eligible": 7237,
+     "missed": 5326,
+     "shown_per_frame": 13.51,
+     "false_box_pct": 54.1,
+     "n_box": 8103,
+     "n_false": 4383
+    },
+    "C": {
+     "missed_pct": 57.8,
+     "id_switch": 65,
+     "tracking_failure": 74,
+     "eligible": 7237,
+     "missed": 4181,
+     "shown_per_frame": 13.36,
+     "false_box_pct": 35.5,
+     "n_box": 8016,
+     "n_false": 2848
+    },
+    "C2": {
+     "missed_pct": 57.8,
+     "id_switch": 60,
+     "tracking_failure": 74,
+     "eligible": 7237,
+     "missed": 4181,
+     "shown_per_frame": 13.36,
+     "false_box_pct": 35.5,
+     "n_box": 8016,
+     "n_false": 2848
+    },
+    "C3": {
+     "missed_pct": 52.7,
+     "id_switch": 68,
+     "tracking_failure": 67,
+     "eligible": 7237,
+     "missed": 3816,
+     "shown_per_frame": 15.01,
+     "false_box_pct": 34.6,
+     "n_box": 9008,
+     "n_false": 3115
+    },
+    "C4": {
+     "missed_pct": 51.8,
+     "id_switch": 66,
+     "tracking_failure": 66,
+     "eligible": 7237,
+     "missed": 3747,
+     "shown_per_frame": 15.88,
+     "false_box_pct": 33.3,
+     "n_box": 9527,
+     "n_false": 3177
+    },
+    "D3": {
+     "missed_pct": 54.1,
+     "id_switch": 61,
+     "tracking_failure": 71,
+     "eligible": 7237,
+     "missed": 3912,
+     "shown_per_frame": 11.1,
+     "false_box_pct": 23.6,
+     "n_box": 6660,
+     "n_false": 1573
+    }
+   },
+   "events": {
+    "A": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 15
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 15
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 6
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 2,
+      "eligible": 32,
+      "missed": 32
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 18,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 5
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 22,
+      "missed": 22
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 20,
+      "missed": 20
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 31,
+      "missed": 23
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 22,
+      "missed": 5
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 10,
+      "missed": 10
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 3,
+      "missed": 1
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 5
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     }
+    },
+    "A2": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 15
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 15
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 6
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 2,
+      "eligible": 32,
+      "missed": 32
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 18,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 5
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 22,
+      "missed": 22
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 20,
+      "missed": 20
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 31,
+      "missed": 23
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 22,
+      "missed": 5
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 10,
+      "missed": 10
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 3,
+      "missed": 1
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 5
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     }
+    },
+    "A3": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 15
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 15
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 1
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 6
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 2,
+      "eligible": 32,
+      "missed": 32
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 18,
+      "missed": 8
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 5
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 22,
+      "missed": 22
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 20,
+      "missed": 20
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 31,
+      "missed": 23
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 22,
+      "missed": 5
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 10,
+      "missed": 10
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 3,
+      "missed": 1
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 5
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     }
+    },
+    "C": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 8
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 10
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 18,
+      "missed": 11
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 10
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 22,
+      "missed": 22
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 20,
+      "missed": 20
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 31,
+      "missed": 14
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 22,
+      "missed": 0
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 10,
+      "missed": 5
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 3,
+      "missed": 2
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 5
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     }
+    },
+    "C2": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 8
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 10
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 18,
+      "missed": 11
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 10
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 22,
+      "missed": 22
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 20,
+      "missed": 20
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 31,
+      "missed": 14
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 22,
+      "missed": 0
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 10,
+      "missed": 5
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 3,
+      "missed": 2
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 5
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     }
+    },
+    "C3": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 8
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 10
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 18,
+      "missed": 5
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 10
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 22,
+      "missed": 22
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 20,
+      "missed": 20
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 31,
+      "missed": 6
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 22,
+      "missed": 0
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 10,
+      "missed": 5
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 3,
+      "missed": 0
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     }
+    },
+    "C4": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 8
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 10
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 18,
+      "missed": 4
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 32,
+      "missed": 10
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 22,
+      "missed": 22
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 20,
+      "missed": 20
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 31,
+      "missed": 5
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 22,
+      "missed": 0
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 10,
+      "missed": 5
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 3,
+      "missed": 0
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     }
+    },
+    "D3": {
+     "single-01": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 8
+     },
+     "single-02": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 3
+     },
+     "single-03": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-04": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-05": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-06": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-07": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 11
+     },
+     "single-08": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-09": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "single-10": {
+      "condition": "single",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "cross-01": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "cross-02": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 18,
+      "missed": 7
+     },
+     "cross-03": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 15
+     },
+     "cross-04": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 22,
+      "missed": 22
+     },
+     "cross-05": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 20,
+      "missed": 20
+     },
+     "cross-06": {
+      "condition": "cross",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 31,
+      "missed": 5
+     },
+     "cross-07": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 22,
+      "missed": 0
+     },
+     "cross-08": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 10,
+      "missed": 5
+     },
+     "cross-09": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 3,
+      "missed": 0
+     },
+     "cross-10": {
+      "condition": "cross",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 32,
+      "missed": 16
+     },
+     "pause-01": {
+      "condition": "pause",
+      "id_switch": 1,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-02": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-03": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-04": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 0,
+      "eligible": 16,
+      "missed": 0
+     },
+     "pause-05": {
+      "condition": "pause",
+      "id_switch": 0,
+      "tracking_failure": 1,
+      "eligible": 16,
+      "missed": 16
+     }
+    }
+   }
+  },
+  {
+   "sequence": "ETH-Sunnyday",
+   "tuning": false,
+   "camera": "moving",
+   "mean_people_per_frame": 5.2,
+   "frames": 354,
+   "results": {
+    "A": {
+     "missed_pct": 13.1,
+     "id_switch": 43,
+     "tracking_failure": 1,
+     "eligible": 1858,
+     "missed": 244,
+     "shown_per_frame": 51.0,
+     "false_box_pct": 83.4,
+     "n_box": 18053,
+     "n_false": 15056
+    },
+    "A2": {
+     "missed_pct": 13.1,
+     "id_switch": 26,
+     "tracking_failure": 1,
+     "eligible": 1858,
+     "missed": 244,
+     "shown_per_frame": 51.0,
+     "false_box_pct": 83.4,
+     "n_box": 18053,
+     "n_false": 15056
+    },
+    "A3": {
+     "missed_pct": 12.3,
+     "id_switch": 49,
+     "tracking_failure": 1,
+     "eligible": 1858,
+     "missed": 229,
+     "shown_per_frame": 54.33,
+     "false_box_pct": 84.0,
+     "n_box": 19233,
+     "n_false": 16158
+    },
+    "C": {
+     "missed_pct": 24.3,
+     "id_switch": 13,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 451,
+     "shown_per_frame": 4.73,
+     "false_box_pct": 12.7,
+     "n_box": 1674,
+     "n_false": 213
+    },
+    "C2": {
+     "missed_pct": 24.3,
+     "id_switch": 13,
+     "tracking_failure": 7,
+     "eligible": 1858,
+     "missed": 451,
+     "shown_per_frame": 4.73,
+     "false_box_pct": 12.7,
+     "n_box": 1674,
+     "n_false": 213
+    },
+    "C3": {
+     "missed_pct": 14.3,
+     "id_switch": 19,
+     "tracking_failure": 5,
+     "eligible": 1858,
+     "missed": 266,
+     "shown_per_frame": 6.08,
+     "false_box_pct": 16.5,
+     "n_box": 2153,
+     "n_false": 356
+    },
+    "C4": {
+     "missed_pct": 13.3,
+     "id_switch": 17,
+     "tracking_failure": 4,
+     "eligible": 1858,
+     "missed": 247,
+     "shown_per_frame": 6.27,
+     "false_box_pct": 16.6,
+     "n_box": 2219,
+     "n_false": 369
+    },
+    "D3": {
+     "missed_pct": 14.3,
+     "id_switch": 19,
+     "tracking_failure": 5,
+     "eligible": 1858,
+     "missed": 266,
+     "shown_per_frame": 6.08,
+     "false_box_pct": 16.5,
+     "n_box": 2153,
+     "n_false": 356
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "KITTI-13",
+   "tuning": false,
+   "camera": "moving",
+   "mean_people_per_frame": 2.2,
+   "frames": 340,
+   "results": {
+    "A": {
+     "missed_pct": 17.7,
+     "id_switch": 10,
+     "tracking_failure": 1,
+     "eligible": 762,
+     "missed": 135,
+     "shown_per_frame": 43.18,
+     "false_box_pct": 92.7,
+     "n_box": 14682,
+     "n_false": 13617
+    },
+    "A2": {
+     "missed_pct": 17.7,
+     "id_switch": 10,
+     "tracking_failure": 1,
+     "eligible": 762,
+     "missed": 135,
+     "shown_per_frame": 43.18,
+     "false_box_pct": 92.7,
+     "n_box": 14682,
+     "n_false": 13617
+    },
+    "A3": {
+     "missed_pct": 16.4,
+     "id_switch": 8,
+     "tracking_failure": 1,
+     "eligible": 762,
+     "missed": 125,
+     "shown_per_frame": 45.7,
+     "false_box_pct": 92.9,
+     "n_box": 15539,
+     "n_false": 14430
+    },
+    "C": {
+     "missed_pct": 52.9,
+     "id_switch": 4,
+     "tracking_failure": 7,
+     "eligible": 762,
+     "missed": 403,
+     "shown_per_frame": 1.56,
+     "false_box_pct": 31.4,
+     "n_box": 529,
+     "n_false": 166
+    },
+    "C2": {
+     "missed_pct": 52.9,
+     "id_switch": 2,
+     "tracking_failure": 7,
+     "eligible": 762,
+     "missed": 403,
+     "shown_per_frame": 1.56,
+     "false_box_pct": 31.4,
+     "n_box": 529,
+     "n_false": 166
+    },
+    "C3": {
+     "missed_pct": 51.2,
+     "id_switch": 6,
+     "tracking_failure": 7,
+     "eligible": 762,
+     "missed": 390,
+     "shown_per_frame": 1.79,
+     "false_box_pct": 36.1,
+     "n_box": 607,
+     "n_false": 219
+    },
+    "C4": {
+     "missed_pct": 50.4,
+     "id_switch": 3,
+     "tracking_failure": 7,
+     "eligible": 762,
+     "missed": 384,
+     "shown_per_frame": 1.8,
+     "false_box_pct": 36.2,
+     "n_box": 611,
+     "n_false": 221
+    },
+    "D3": {
+     "missed_pct": 51.2,
+     "id_switch": 6,
+     "tracking_failure": 7,
+     "eligible": 762,
+     "missed": 390,
+     "shown_per_frame": 1.79,
+     "false_box_pct": 36.1,
+     "n_box": 607,
+     "n_false": 219
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "ETH-Bahnhof",
+   "tuning": false,
+   "camera": "moving",
+   "mean_people_per_frame": 5.7,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 24.6,
+     "id_switch": 70,
+     "tracking_failure": 14,
+     "eligible": 3392,
+     "missed": 833,
+     "shown_per_frame": 34.85,
+     "false_box_pct": 79.2,
+     "n_box": 20913,
+     "n_false": 16562
+    },
+    "A2": {
+     "missed_pct": 24.6,
+     "id_switch": 48,
+     "tracking_failure": 14,
+     "eligible": 3392,
+     "missed": 833,
+     "shown_per_frame": 34.85,
+     "false_box_pct": 79.2,
+     "n_box": 20913,
+     "n_false": 16562
+    },
+    "A3": {
+     "missed_pct": 21.9,
+     "id_switch": 76,
+     "tracking_failure": 13,
+     "eligible": 3392,
+     "missed": 744,
+     "shown_per_frame": 38.68,
+     "false_box_pct": 80.4,
+     "n_box": 23208,
+     "n_false": 18651
+    },
+    "C": {
+     "missed_pct": 33.6,
+     "id_switch": 31,
+     "tracking_failure": 21,
+     "eligible": 3392,
+     "missed": 1140,
+     "shown_per_frame": 4.86,
+     "false_box_pct": 17.9,
+     "n_box": 2914,
+     "n_false": 521
+    },
+    "C2": {
+     "missed_pct": 33.6,
+     "id_switch": 21,
+     "tracking_failure": 21,
+     "eligible": 3392,
+     "missed": 1140,
+     "shown_per_frame": 4.86,
+     "false_box_pct": 17.9,
+     "n_box": 2914,
+     "n_false": 521
+    },
+    "C3": {
+     "missed_pct": 24.5,
+     "id_switch": 39,
+     "tracking_failure": 16,
+     "eligible": 3392,
+     "missed": 831,
+     "shown_per_frame": 6.11,
+     "false_box_pct": 20.6,
+     "n_box": 3668,
+     "n_false": 756
+    },
+    "C4": {
+     "missed_pct": 24.4,
+     "id_switch": 27,
+     "tracking_failure": 15,
+     "eligible": 3392,
+     "missed": 829,
+     "shown_per_frame": 6.14,
+     "false_box_pct": 21.4,
+     "n_box": 3685,
+     "n_false": 789
+    },
+    "D3": {
+     "missed_pct": 24.5,
+     "id_switch": 39,
+     "tracking_failure": 16,
+     "eligible": 3392,
+     "missed": 831,
+     "shown_per_frame": 6.06,
+     "false_box_pct": 20.0,
+     "n_box": 3638,
+     "n_false": 728
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "MOT17-05",
+   "tuning": false,
+   "camera": "moving",
+   "mean_people_per_frame": 8.0,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 25.9,
+     "id_switch": 49,
+     "tracking_failure": 10,
+     "eligible": 2427,
+     "missed": 629,
+     "shown_per_frame": 48.19,
+     "false_box_pct": 80.8,
+     "n_box": 28912,
+     "n_false": 23366
+    },
+    "A2": {
+     "missed_pct": 25.9,
+     "id_switch": 23,
+     "tracking_failure": 10,
+     "eligible": 2427,
+     "missed": 629,
+     "shown_per_frame": 48.19,
+     "false_box_pct": 80.8,
+     "n_box": 28912,
+     "n_false": 23366
+    },
+    "A3": {
+     "missed_pct": 25.1,
+     "id_switch": 52,
+     "tracking_failure": 10,
+     "eligible": 2427,
+     "missed": 608,
+     "shown_per_frame": 51.09,
+     "false_box_pct": 81.4,
+     "n_box": 30655,
+     "n_false": 24943
+    },
+    "C": {
+     "missed_pct": 58.3,
+     "id_switch": 24,
+     "tracking_failure": 21,
+     "eligible": 2427,
+     "missed": 1414,
+     "shown_per_frame": 2.92,
+     "false_box_pct": 21.3,
+     "n_box": 1749,
+     "n_false": 373
+    },
+    "C2": {
+     "missed_pct": 58.3,
+     "id_switch": 19,
+     "tracking_failure": 21,
+     "eligible": 2427,
+     "missed": 1414,
+     "shown_per_frame": 2.92,
+     "false_box_pct": 21.3,
+     "n_box": 1749,
+     "n_false": 373
+    },
+    "C3": {
+     "missed_pct": 49.3,
+     "id_switch": 32,
+     "tracking_failure": 20,
+     "eligible": 2427,
+     "missed": 1197,
+     "shown_per_frame": 4.92,
+     "false_box_pct": 29.5,
+     "n_box": 2949,
+     "n_false": 870
+    },
+    "C4": {
+     "missed_pct": 48.5,
+     "id_switch": 24,
+     "tracking_failure": 20,
+     "eligible": 2427,
+     "missed": 1178,
+     "shown_per_frame": 5.05,
+     "false_box_pct": 28.9,
+     "n_box": 3029,
+     "n_false": 876
+    },
+    "D3": {
+     "missed_pct": 49.3,
+     "id_switch": 32,
+     "tracking_failure": 20,
+     "eligible": 2427,
+     "missed": 1197,
+     "shown_per_frame": 4.92,
+     "false_box_pct": 29.5,
+     "n_box": 2949,
+     "n_false": 870
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "MOT17-11",
+   "tuning": false,
+   "camera": "moving",
+   "mean_people_per_frame": 10.6,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 41.6,
+     "id_switch": 85,
+     "tracking_failure": 44,
+     "eligible": 4095,
+     "missed": 1703,
+     "shown_per_frame": 49.14,
+     "false_box_pct": 85.5,
+     "n_box": 29482,
+     "n_false": 25216
+    },
+    "A2": {
+     "missed_pct": 41.6,
+     "id_switch": 68,
+     "tracking_failure": 44,
+     "eligible": 4095,
+     "missed": 1703,
+     "shown_per_frame": 49.14,
+     "false_box_pct": 85.5,
+     "n_box": 29482,
+     "n_false": 25216
+    },
+    "A3": {
+     "missed_pct": 37.9,
+     "id_switch": 92,
+     "tracking_failure": 39,
+     "eligible": 4095,
+     "missed": 1554,
+     "shown_per_frame": 54.94,
+     "false_box_pct": 85.9,
+     "n_box": 32962,
+     "n_false": 28324
+    },
+    "C": {
+     "missed_pct": 40.6,
+     "id_switch": 15,
+     "tracking_failure": 45,
+     "eligible": 4095,
+     "missed": 1662,
+     "shown_per_frame": 5.18,
+     "false_box_pct": 19.3,
+     "n_box": 3107,
+     "n_false": 599
+    },
+    "C2": {
+     "missed_pct": 40.6,
+     "id_switch": 10,
+     "tracking_failure": 45,
+     "eligible": 4095,
+     "missed": 1662,
+     "shown_per_frame": 5.18,
+     "false_box_pct": 19.3,
+     "n_box": 3107,
+     "n_false": 599
+    },
+    "C3": {
+     "missed_pct": 31.4,
+     "id_switch": 21,
+     "tracking_failure": 37,
+     "eligible": 4095,
+     "missed": 1286,
+     "shown_per_frame": 6.63,
+     "false_box_pct": 22.6,
+     "n_box": 3978,
+     "n_false": 898
+    },
+    "C4": {
+     "missed_pct": 30.8,
+     "id_switch": 16,
+     "tracking_failure": 36,
+     "eligible": 4095,
+     "missed": 1261,
+     "shown_per_frame": 6.54,
+     "false_box_pct": 23.5,
+     "n_box": 3923,
+     "n_false": 920
+    },
+    "D3": {
+     "missed_pct": 31.4,
+     "id_switch": 21,
+     "tracking_failure": 37,
+     "eligible": 4095,
+     "missed": 1286,
+     "shown_per_frame": 6.63,
+     "false_box_pct": 22.6,
+     "n_box": 3978,
+     "n_false": 898
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "MOT17-13",
+   "tuning": false,
+   "camera": "moving",
+   "mean_people_per_frame": 17.8,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 47.1,
+     "id_switch": 98,
+     "tracking_failure": 78,
+     "eligible": 7135,
+     "missed": 3362,
+     "shown_per_frame": 51.83,
+     "false_box_pct": 81.5,
+     "n_box": 31098,
+     "n_false": 25359
+    },
+    "A2": {
+     "missed_pct": 47.1,
+     "id_switch": 97,
+     "tracking_failure": 78,
+     "eligible": 7135,
+     "missed": 3362,
+     "shown_per_frame": 51.83,
+     "false_box_pct": 81.5,
+     "n_box": 31098,
+     "n_false": 25359
+    },
+    "A3": {
+     "missed_pct": 44.9,
+     "id_switch": 115,
+     "tracking_failure": 77,
+     "eligible": 7135,
+     "missed": 3205,
+     "shown_per_frame": 58.69,
+     "false_box_pct": 82.8,
+     "n_box": 35211,
+     "n_false": 29142
+    },
+    "C": {
+     "missed_pct": 74.0,
+     "id_switch": 36,
+     "tracking_failure": 126,
+     "eligible": 7135,
+     "missed": 5281,
+     "shown_per_frame": 3.94,
+     "false_box_pct": 15.8,
+     "n_box": 2364,
+     "n_false": 373
+    },
+    "C2": {
+     "missed_pct": 74.0,
+     "id_switch": 29,
+     "tracking_failure": 126,
+     "eligible": 7135,
+     "missed": 5281,
+     "shown_per_frame": 3.94,
+     "false_box_pct": 15.8,
+     "n_box": 2364,
+     "n_false": 373
+    },
+    "C3": {
+     "missed_pct": 68.8,
+     "id_switch": 44,
+     "tracking_failure": 125,
+     "eligible": 7135,
+     "missed": 4906,
+     "shown_per_frame": 5.57,
+     "false_box_pct": 25.7,
+     "n_box": 3344,
+     "n_false": 858
+    },
+    "C4": {
+     "missed_pct": 68.3,
+     "id_switch": 40,
+     "tracking_failure": 123,
+     "eligible": 7135,
+     "missed": 4873,
+     "shown_per_frame": 5.75,
+     "false_box_pct": 25.9,
+     "n_box": 3450,
+     "n_false": 893
+    },
+    "D3": {
+     "missed_pct": 68.8,
+     "id_switch": 44,
+     "tracking_failure": 125,
+     "eligible": 7135,
+     "missed": 4906,
+     "shown_per_frame": 5.57,
+     "false_box_pct": 25.7,
+     "n_box": 3344,
+     "n_false": 858
+    }
+   },
+   "events": {}
+  },
+  {
+   "sequence": "MOT17-10",
+   "tuning": false,
+   "camera": "moving",
+   "mean_people_per_frame": 20.0,
+   "frames": 600,
+   "results": {
+    "A": {
+     "missed_pct": 59.0,
+     "id_switch": 90,
+     "tracking_failure": 115,
+     "eligible": 8347,
+     "missed": 4921,
+     "shown_per_frame": 43.8,
+     "false_box_pct": 82.8,
+     "n_box": 26282,
+     "n_false": 21757
+    },
+    "A2": {
+     "missed_pct": 59.0,
+     "id_switch": 69,
+     "tracking_failure": 115,
+     "eligible": 8347,
+     "missed": 4921,
+     "shown_per_frame": 43.8,
+     "false_box_pct": 82.8,
+     "n_box": 26282,
+     "n_false": 21757
+    },
+    "A3": {
+     "missed_pct": 51.9,
+     "id_switch": 135,
+     "tracking_failure": 93,
+     "eligible": 8347,
+     "missed": 4328,
+     "shown_per_frame": 50.77,
+     "false_box_pct": 82.4,
+     "n_box": 30464,
+     "n_false": 25088
+    },
+    "C": {
+     "missed_pct": 56.2,
+     "id_switch": 48,
+     "tracking_failure": 126,
+     "eligible": 8347,
+     "missed": 4694,
+     "shown_per_frame": 7.14,
+     "false_box_pct": 12.3,
+     "n_box": 4282,
+     "n_false": 525
+    },
+    "C2": {
+     "missed_pct": 56.2,
+     "id_switch": 35,
+     "tracking_failure": 126,
+     "eligible": 8347,
+     "missed": 4694,
+     "shown_per_frame": 7.14,
+     "false_box_pct": 12.3,
+     "n_box": 4282,
+     "n_false": 525
+    },
+    "C3": {
+     "missed_pct": 50.1,
+     "id_switch": 52,
+     "tracking_failure": 119,
+     "eligible": 8347,
+     "missed": 4180,
+     "shown_per_frame": 8.95,
+     "false_box_pct": 17.8,
+     "n_box": 5369,
+     "n_false": 957
+    },
+    "C4": {
+     "missed_pct": 49.5,
+     "id_switch": 41,
+     "tracking_failure": 118,
+     "eligible": 8347,
+     "missed": 4135,
+     "shown_per_frame": 9.01,
+     "false_box_pct": 18.3,
+     "n_box": 5408,
+     "n_false": 991
+    },
+    "D3": {
+     "missed_pct": 50.1,
+     "id_switch": 52,
+     "tracking_failure": 119,
+     "eligible": 8347,
+     "missed": 4180,
+     "shown_per_frame": 8.95,
+     "false_box_pct": 17.8,
+     "n_box": 5369,
+     "n_false": 957
+    }
+   },
+   "events": {}
+  }
+ ]
+}

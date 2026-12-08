@@ -70,3 +70,15 @@ def test_size_model_learns_perspective_and_filters_fragments():
     assert abs(sm.height(250) - 100) < 8
     kept = pp.refine_boxes([(0, 280, 10, 300), (0, 200, 40, 300)], sm)
     assert kept == [(0, 200, 40, 300)]  # 키 20px 조각은 그 위치 예상 키(약 120px)의 35% 미만이라 버림
+
+
+def test_app_accepts_hold_tracker():
+    from src.app import make_state, process_frame
+    st = make_state(tracker='hold')
+    frame = np.zeros((120, 160, 3), np.uint8)
+    for _ in range(3):
+        out, tracks, fps, found = process_frame(frame, st)
+    assert out.shape == frame.shape
+    import pytest
+    with pytest.raises(ValueError):
+        make_state(tracker='nope')

@@ -3,7 +3,7 @@
 > 자동 생성(`hub/tools/gen_mission_repos.py`) · 원본: [studylog `docs/04-plan.md`](https://github.com/giyeop-cody/codyssey-A3-2-studylog/blob/main/docs/04-plan.md) ·
 > 과정 전체 맵·태스크 보드는 [hub](https://github.com/giyeop-cody/codyssey-A-studylog-hub) `docs/02·03`. **이 파일은 발췌본이며 손으로 갱신하지 않는다.**
 > ⚠ 2026-10-10 / 2026-12-08: 허브 생성기를 오프라인에서 돌릴 수 없어, 검증 세션이 아래 2·3절의
-> 상태란을 실측 근거(커밋된 reports/*.json · pytest 38 passed)로 수동 갱신한다.
+> 상태란을 실측 근거(커밋된 reports/*.json · pytest 44 passed)로 수동 갱신한다.
 > 생성기 재동기 시 이 판을 기준으로 삼는다(근거 열 참조).
 
 ## 1. 단계 (시간·산출물·Done)

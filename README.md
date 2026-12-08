@@ -33,7 +33,7 @@ python data/synth.py --out data/synth --video data/validation.mp4   # 결정론�
 python -m src.evaluate        # 4시나리오 10/10/5/5 시행 실측 → reports/metrics.json·gates.json
 python -m src.batch --input data/validation.mp4 --report reports/video-benchmark.json
 python scripts/demo_reid_zone.py    # 재인식 로그·침입 구역 시연 → reports/reid-log.csv·zone-log.csv
-python -m pytest -q                 # 산출물 구조·정합성 검사(38개)
+python -m pytest -q                 # 산출물 구조·정합성 검사(44개)
 MISSION_STRICT=1 python -m pytest -q  # + single/cross 재계산 대조(불일치 시 실패)
 python -m src.app --input 영상.mp4 --reference 타겟.png --zone 100,50,300,250 \
     --reid-log reports/reid-log-real.csv --zone-log reports/zone-log-real.csv --snapshot-dir snapshots
@@ -47,13 +47,14 @@ python -m src.app --input 영상.mp4 --reference 타겟.png --zone 100,50,300,25
 
 - 태스크 13개 **모두 완료(☑)** — T11 재인식 로그 추가로 마지막 부분 완료 항목 해소. 상세는 [`docs/learning-map.md`](docs/learning-map.md) 3절
 - 보너스 4종: Hungarian(직접)·IoU·Kalman·**침입 감지 구역** 모두 구현
-- 테스트 **38 passed**(OpenCV 4.x 기준, 5.x 에서는 HOG 검사 1개 skip · `MISSION_STRICT=1` 포함) · 게이트 3개는 `tests/test_gates.py` 가 산출물을 실측 검증
+- 테스트 **44 passed**(OpenCV 4.x 기준, 5.x 에서는 HOG 검사 1개 skip · `MISSION_STRICT=1` 포함) · 게이트 3개는 `tests/test_gates.py` 가 산출물을 실측 검증
 - 실제 영상(MOT17-04) 30사건 기록: AI(Codex) 1차 판정 → **학습자 직접 검토로 30건 전부 확인**(2026-12-08) — [`docs/직접검토-체크리스트.md`](docs/직접검토-체크리스트.md)
 - 추가 실제 영상 MOT17-02·09 에서 60개 구간 자동 집계 → **학습자 직접 검토로 60건 전부 확인**(2026-12-08) — [`docs/직접검토-체크리스트-추가.md`](docs/직접검토-체크리스트-추가.md) · 영상: [`videos/`](videos/)
 - 확장 검증: MOT15·MOT17·MOT20 고유 영상 **18개** 자동 측정 — 고정·소수 21.7%, 고정·군중 50.4% 놓침, 이동 카메라는 박스 83%가 오검출 — [`reports/benchmarks/SUMMARY.md`](reports/benchmarks/SUMMARY.md)
 - 개선 시도(딥러닝 없음): HOG 보행자 검출 + 배경 차분(`--detector hybrid`)으로 18개 영상 전체 놓친 비율 48.3→41.0%, 엉뚱한 곳 박스 59.1→22.8%. 이동 카메라·초밀집 군중은 여전히 한계 — [`reports/improvements/SUMMARY.md`](reports/improvements/SUMMARY.md)
+- 정교한 규칙 + 외형 지문(`--tracker hold`): 조정에 안 쓴 14개 영상에서 놓친 비율 42.4→36.4%, 멈춤 구간 42.1→15.4%. 색 지문으로 짝짓기는 ID Switch 를 오히려 늘림 — [`reports/rules/SUMMARY.md`](reports/rules/SUMMARY.md)
 - 학습자가 **직접 촬영한** 영상 측정은 미완료 — [`docs/learner-self-measurement.md`](docs/learner-self-measurement.md)
-- 아래 정정 이력·날짜별 기록에 나오는 테스트 개수(14·15·18·19·26·32)는 **그 시점 값**이다. 현재 값은 이 절의 38개다.
+- 아래 정정 이력·날짜별 기록에 나오는 테스트 개수(14·15·18·19·26·32·38)는 **그 시점 값**이다. 현재 값은 이 절의 44개다.
 - `reports/gates.json` 은 `src/evaluate.py` 가 **실행해서 잰 값**으로 생성한다(measured=true).
   2026-10-10 이전 판은 숫자를 하드코딩했다 — 검증에서 적발·교체됨(아래 '정정 이력')
 

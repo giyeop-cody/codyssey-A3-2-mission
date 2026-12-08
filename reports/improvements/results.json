@@ -23,7 +23,7 @@
      "missed": 53,
      "det_per_frame": 16.62,
      "false_det_pct": 56.1,
-     "ms_per_frame": 14.6
+     "ms_per_frame": 14.1
     },
     "base/kalman": {
      "missed_pct": 14.8,
@@ -33,7 +33,7 @@
      "missed": 53,
      "det_per_frame": 16.62,
      "false_det_pct": 56.1,
-     "ms_per_frame": 14.6
+     "ms_per_frame": 14.1
     },
     "shadow/greedy": {
      "missed_pct": 21.2,
@@ -43,7 +43,7 @@
      "missed": 76,
      "det_per_frame": 13.27,
      "false_det_pct": 52.9,
-     "ms_per_frame": 15.2
+     "ms_per_frame": 15.9
     },
     "shadow/kalman": {
      "missed_pct": 21.2,
@@ -53,7 +53,7 @@
      "missed": 76,
      "det_per_frame": 13.27,
      "false_det_pct": 52.9,
-     "ms_per_frame": 15.2
+     "ms_per_frame": 15.9
     },
     "stab/greedy": {
      "missed_pct": 35.7,
@@ -63,7 +63,7 @@
      "missed": 128,
      "det_per_frame": 7.7,
      "false_det_pct": 43.5,
-     "ms_per_frame": 28.8
+     "ms_per_frame": 26.2
     },
     "stab/kalman": {
      "missed_pct": 35.7,
@@ -73,7 +73,7 @@
      "missed": 128,
      "det_per_frame": 7.7,
      "false_det_pct": 43.5,
-     "ms_per_frame": 28.8
+     "ms_per_frame": 26.2
     },
     "hog/greedy": {
      "missed_pct": 48.7,
@@ -83,7 +83,7 @@
      "missed": 175,
      "det_per_frame": 3.08,
      "false_det_pct": 13.7,
-     "ms_per_frame": 233.2
+     "ms_per_frame": 189.3
     },
     "hog/kalman": {
      "missed_pct": 48.7,
@@ -93,7 +93,7 @@
      "missed": 175,
      "det_per_frame": 3.08,
      "false_det_pct": 13.7,
-     "ms_per_frame": 233.2
+     "ms_per_frame": 189.3
     },
     "hybrid/greedy": {
      "missed_pct": 13.9,
@@ -103,7 +103,7 @@
      "missed": 50,
      "det_per_frame": 14.17,
      "false_det_pct": 50.8,
-     "ms_per_frame": 248.4
+     "ms_per_frame": 205.2
     },
     "hybrid/kalman": {
      "missed_pct": 13.9,
@@ -113,7 +113,7 @@
      "missed": 50,
      "det_per_frame": 14.17,
      "false_det_pct": 50.8,
-     "ms_per_frame": 248.4
+     "ms_per_frame": 205.2
     }
    }
   },
@@ -132,7 +132,7 @@
      "missed": 104,
      "det_per_frame": 8.61,
      "false_det_pct": 36.3,
-     "ms_per_frame": 14.8
+     "ms_per_frame": 13.5
     },
     "base/kalman": {
      "missed_pct": 15.2,
@@ -142,7 +142,7 @@
      "missed": 104,
      "det_per_frame": 8.61,
      "false_det_pct": 36.3,
-     "ms_per_frame": 14.8
+     "ms_per_frame": 13.5
     },
     "shadow/greedy": {
      "missed_pct": 19.0,
@@ -152,7 +152,7 @@
      "missed": 130,
      "det_per_frame": 6.84,
      "false_det_pct": 27.4,
-     "ms_per_frame": 14.9
+     "ms_per_frame": 13.6
     },
     "shadow/kalman": {
      "missed_pct": 19.0,
@@ -162,7 +162,7 @@
      "missed": 130,
      "det_per_frame": 6.84,
      "false_det_pct": 27.4,
-     "ms_per_frame": 14.9
+     "ms_per_frame": 13.6
     },
     "stab/greedy": {
      "missed_pct": 65.4,
@@ -172,7 +172,7 @@
      "missed": 447,
      "det_per_frame": 5.39,
      "false_det_pct": 68.4,
-     "ms_per_frame": 29.4
+     "ms_per_frame": 25.6
     },
     "stab/kalman": {
      "missed_pct": 65.4,
@@ -182,7 +182,7 @@
      "missed": 447,
      "det_per_frame": 5.39,
      "false_det_pct": 68.4,
-     "ms_per_frame": 29.4
+     "ms_per_frame": 25.6
     },
     "hog/greedy": {
      "missed_pct": 44.8,
@@ -192,7 +192,7 @@
      "missed": 306,
      "det_per_frame": 2.92,
      "false_det_pct": 9.2,
-     "ms_per_frame": 188.2
+     "ms_per_frame": 156.9
     },
     "hog/kalman": {
      "missed_pct": 44.8,
@@ -202,7 +202,7 @@
      "missed": 306,
      "det_per_frame": 2.92,
      "false_det_pct": 9.2,
-     "ms_per_frame": 188.2
+     "ms_per_frame": 156.9
     },
     "hybrid/greedy": {
      "missed_pct": 16.7,
@@ -212,7 +212,7 @@
      "missed": 114,
      "det_per_frame": 6.83,
      "false_det_pct": 31.3,
-     "ms_per_frame": 203.1
+     "ms_per_frame": 170.5
     },
     "hybrid/kalman": {
      "missed_pct": 16.7,
@@ -222,7 +222,7 @@
      "missed": 114,
      "det_per_frame": 6.83,
      "false_det_pct": 31.3,
-     "ms_per_frame": 203.1
+     "ms_per_frame": 170.5
     }
    }
   },
@@ -241,7 +241,7 @@
      "missed": 678,
      "det_per_frame": 4.8,
      "false_det_pct": 10.4,
-     "ms_per_frame": 17.3
+     "ms_per_frame": 17.0
     },
     "base/kalman": {
      "missed_pct": 21.7,
@@ -251,7 +251,7 @@
      "missed": 678,
      "det_per_frame": 4.8,
      "false_det_pct": 10.4,
-     "ms_per_frame": 17.3
+     "ms_per_frame": 17.0
     },
     "shadow/greedy": {
      "missed_pct": 18.5,
@@ -261,7 +261,7 @@
      "missed": 576,
      "det_per_frame": 4.96,
      "false_det_pct": 9.7,
-     "ms_per_frame": 17.0
+     "ms_per_frame": 16.4
     },
     "shadow/kalman": {
      "missed_pct": 18.5,
@@ -271,7 +271,7 @@
      "missed": 576,
      "det_per_frame": 4.96,
      "false_det_pct": 9.7,
-     "ms_per_frame": 17.0
+     "ms_per_frame": 16.4
     },
     "stab/greedy": {
      "missed_pct": 20.9,
@@ -281,7 +281,7 @@
      "missed": 653,
      "det_per_frame": 4.95,
      "false_det_pct": 11.1,
-     "ms_per_frame": 38.0
+     "ms_per_frame": 35.1
     },
     "stab/kalman": {
      "missed_pct": 20.9,
@@ -291,7 +291,7 @@
      "missed": 653,
      "det_per_frame": 4.95,
      "false_det_pct": 11.1,
-     "ms_per_frame": 38.0
+     "ms_per_frame": 35.1
     },
     "hog/greedy": {
      "missed_pct": 14.5,
@@ -301,7 +301,7 @@
      "missed": 452,
      "det_per_frame": 4.72,
      "false_det_pct": 3.8,
-     "ms_per_frame": 292.9
+     "ms_per_frame": 287.0
     },
     "hog/kalman": {
      "missed_pct": 14.5,
@@ -311,27 +311,27 @@
      "missed": 452,
      "det_per_frame": 4.72,
      "false_det_pct": 3.8,
-     "ms_per_frame": 292.9
+     "ms_per_frame": 287.0
     },
     "hybrid/greedy": {
      "missed_pct": 8.6,
      "id_switch": 30,
      "tracking_failure": 4,
      "eligible": 3121,
-     "missed": 269,
-     "det_per_frame": 5.46,
+     "missed": 268,
+     "det_per_frame": 5.47,
      "false_det_pct": 9.2,
-     "ms_per_frame": 309.9
+     "ms_per_frame": 303.4
     },
     "hybrid/kalman": {
      "missed_pct": 8.6,
      "id_switch": 13,
      "tracking_failure": 4,
      "eligible": 3121,
-     "missed": 269,
-     "det_per_frame": 5.46,
+     "missed": 268,
+     "det_per_frame": 5.47,
      "false_det_pct": 9.2,
-     "ms_per_frame": 309.9
+     "ms_per_frame": 303.4
     }
    }
   },
@@ -350,7 +350,7 @@
      "missed": 317,
      "det_per_frame": 14.17,
      "false_det_pct": 49.2,
-     "ms_per_frame": 15.2
+     "ms_per_frame": 12.5
     },
     "base/kalman": {
      "missed_pct": 27.4,
@@ -360,7 +360,7 @@
      "missed": 317,
      "det_per_frame": 14.17,
      "false_det_pct": 49.2,
-     "ms_per_frame": 15.2
+     "ms_per_frame": 12.5
     },
     "shadow/greedy": {
      "missed_pct": 36.2,
@@ -370,7 +370,7 @@
      "missed": 419,
      "det_per_frame": 9.69,
      "false_det_pct": 39.8,
-     "ms_per_frame": 14.6
+     "ms_per_frame": 12.9
     },
     "shadow/kalman": {
      "missed_pct": 36.2,
@@ -380,7 +380,7 @@
      "missed": 419,
      "det_per_frame": 9.69,
      "false_det_pct": 39.8,
-     "ms_per_frame": 14.6
+     "ms_per_frame": 12.9
     },
     "stab/greedy": {
      "missed_pct": 28.4,
@@ -390,7 +390,7 @@
      "missed": 328,
      "det_per_frame": 11.73,
      "false_det_pct": 40.1,
-     "ms_per_frame": 29.2
+     "ms_per_frame": 24.1
     },
     "stab/kalman": {
      "missed_pct": 28.4,
@@ -400,7 +400,7 @@
      "missed": 328,
      "det_per_frame": 11.73,
      "false_det_pct": 40.1,
-     "ms_per_frame": 29.2
+     "ms_per_frame": 24.1
     },
     "hog/greedy": {
      "missed_pct": 32.2,
@@ -410,7 +410,7 @@
      "missed": 372,
      "det_per_frame": 4.54,
      "false_det_pct": 2.2,
-     "ms_per_frame": 222.0
+     "ms_per_frame": 184.2
     },
     "hog/kalman": {
      "missed_pct": 32.2,
@@ -420,7 +420,7 @@
      "missed": 372,
      "det_per_frame": 4.54,
      "false_det_pct": 2.2,
-     "ms_per_frame": 222.0
+     "ms_per_frame": 184.2
     },
     "hybrid/greedy": {
      "missed_pct": 14.6,
@@ -430,7 +430,7 @@
      "missed": 169,
      "det_per_frame": 11.31,
      "false_det_pct": 34.2,
-     "ms_per_frame": 236.6
+     "ms_per_frame": 197.1
     },
     "hybrid/kalman": {
      "missed_pct": 14.6,
@@ -440,7 +440,7 @@
      "missed": 169,
      "det_per_frame": 11.31,
      "false_det_pct": 34.2,
-     "ms_per_frame": 236.6
+     "ms_per_frame": 197.1
     }
    }
   },
@@ -459,7 +459,7 @@
      "missed": 1099,
      "det_per_frame": 13.28,
      "false_det_pct": 59.8,
-     "ms_per_frame": 22.5
+     "ms_per_frame": 22.3
     },
     "base/kalman": {
      "missed_pct": 35.0,
@@ -469,7 +469,7 @@
      "missed": 1099,
      "det_per_frame": 13.28,
      "false_det_pct": 59.8,
-     "ms_per_frame": 22.5
+     "ms_per_frame": 22.3
     },
     "shadow/greedy": {
      "missed_pct": 31.2,
@@ -479,7 +479,7 @@
      "missed": 980,
      "det_per_frame": 11.76,
      "false_det_pct": 52.1,
-     "ms_per_frame": 23.3
+     "ms_per_frame": 23.5
     },
     "shadow/kalman": {
      "missed_pct": 31.2,
@@ -489,7 +489,7 @@
      "missed": 980,
      "det_per_frame": 11.76,
      "false_det_pct": 52.1,
-     "ms_per_frame": 23.3
+     "ms_per_frame": 23.5
     },
     "stab/greedy": {
      "missed_pct": 34.9,
@@ -499,7 +499,7 @@
      "missed": 1095,
      "det_per_frame": 11.02,
      "false_det_pct": 52.2,
-     "ms_per_frame": 42.3
+     "ms_per_frame": 40.6
     },
     "stab/kalman": {
      "missed_pct": 34.9,
@@ -509,47 +509,47 @@
      "missed": 1095,
      "det_per_frame": 11.02,
      "false_det_pct": 52.2,
-     "ms_per_frame": 42.3
+     "ms_per_frame": 40.6
     },
     "hog/greedy": {
-     "missed_pct": 25.4,
+     "missed_pct": 25.5,
      "id_switch": 53,
      "tracking_failure": 14,
      "eligible": 3142,
-     "missed": 799,
+     "missed": 800,
      "det_per_frame": 6.32,
      "false_det_pct": 25.6,
-     "ms_per_frame": 339.7
+     "ms_per_frame": 320.6
     },
     "hog/kalman": {
-     "missed_pct": 25.4,
+     "missed_pct": 25.5,
      "id_switch": 41,
      "tracking_failure": 14,
      "eligible": 3142,
-     "missed": 799,
+     "missed": 800,
      "det_per_frame": 6.32,
      "false_det_pct": 25.6,
-     "ms_per_frame": 339.7
+     "ms_per_frame": 320.6
     },
     "hybrid/greedy": {
      "missed_pct": 12.3,
      "id_switch": 69,
      "tracking_failure": 6,
      "eligible": 3142,
-     "missed": 385,
-     "det_per_frame": 15.41,
+     "missed": 386,
+     "det_per_frame": 15.4,
      "false_det_pct": 48.7,
-     "ms_per_frame": 362.9
+     "ms_per_frame": 344.1
     },
     "hybrid/kalman": {
      "missed_pct": 12.3,
-     "id_switch": 61,
+     "id_switch": 62,
      "tracking_failure": 6,
      "eligible": 3142,
-     "missed": 385,
-     "det_per_frame": 15.41,
+     "missed": 386,
+     "det_per_frame": 15.4,
      "false_det_pct": 48.7,
-     "ms_per_frame": 362.9
+     "ms_per_frame": 344.1
     }
    }
   },
@@ -568,7 +568,7 @@
      "missed": 3187,
      "det_per_frame": 60.97,
      "false_det_pct": 56.8,
-     "ms_per_frame": 25.4
+     "ms_per_frame": 25.2
     },
     "base/kalman": {
      "missed_pct": 35.3,
@@ -578,7 +578,7 @@
      "missed": 3187,
      "det_per_frame": 60.97,
      "false_det_pct": 56.8,
-     "ms_per_frame": 25.4
+     "ms_per_frame": 25.2
     },
     "shadow/greedy": {
      "missed_pct": 48.6,
@@ -588,7 +588,7 @@
      "missed": 4392,
      "det_per_frame": 41.92,
      "false_det_pct": 53.1,
-     "ms_per_frame": 27.4
+     "ms_per_frame": 27.6
     },
     "shadow/kalman": {
      "missed_pct": 48.6,
@@ -598,7 +598,7 @@
      "missed": 4392,
      "det_per_frame": 41.92,
      "false_det_pct": 53.1,
-     "ms_per_frame": 27.4
+     "ms_per_frame": 27.6
     },
     "stab/greedy": {
      "missed_pct": 53.9,
@@ -608,7 +608,7 @@
      "missed": 4869,
      "det_per_frame": 15.05,
      "false_det_pct": 10.3,
-     "ms_per_frame": 46.0
+     "ms_per_frame": 42.3
     },
     "stab/kalman": {
      "missed_pct": 53.9,
@@ -618,47 +618,47 @@
      "missed": 4869,
      "det_per_frame": 15.05,
      "false_det_pct": 10.3,
-     "ms_per_frame": 46.0
+     "ms_per_frame": 42.3
     },
     "hog/greedy": {
      "missed_pct": 54.7,
-     "id_switch": 73,
+     "id_switch": 72,
      "tracking_failure": 130,
      "eligible": 9040,
-     "missed": 4943,
+     "missed": 4941,
      "det_per_frame": 11.72,
      "false_det_pct": 2.5,
-     "ms_per_frame": 338.9
+     "ms_per_frame": 329.3
     },
     "hog/kalman": {
      "missed_pct": 54.7,
      "id_switch": 76,
      "tracking_failure": 130,
      "eligible": 9040,
-     "missed": 4943,
+     "missed": 4941,
      "det_per_frame": 11.72,
      "false_det_pct": 2.5,
-     "ms_per_frame": 338.9
+     "ms_per_frame": 329.3
     },
     "hybrid/greedy": {
      "missed_pct": 29.7,
-     "id_switch": 151,
+     "id_switch": 152,
      "tracking_failure": 76,
      "eligible": 9040,
      "missed": 2688,
      "det_per_frame": 47.4,
      "false_det_pct": 47.4,
-     "ms_per_frame": 366.3
+     "ms_per_frame": 356.9
     },
     "hybrid/kalman": {
      "missed_pct": 29.7,
-     "id_switch": 161,
+     "id_switch": 160,
      "tracking_failure": 76,
      "eligible": 9040,
      "missed": 2688,
      "det_per_frame": 47.4,
      "false_det_pct": 47.4,
-     "ms_per_frame": 366.3
+     "ms_per_frame": 356.9
     }
    }
   },
@@ -677,7 +677,7 @@
      "missed": 4676,
      "det_per_frame": 54.93,
      "false_det_pct": 57.3,
-     "ms_per_frame": 23.4
+     "ms_per_frame": 23.1
     },
     "base/kalman": {
      "missed_pct": 39.2,
@@ -687,7 +687,7 @@
      "missed": 4676,
      "det_per_frame": 54.93,
      "false_det_pct": 57.3,
-     "ms_per_frame": 23.4
+     "ms_per_frame": 23.1
     },
     "shadow/greedy": {
      "missed_pct": 44.3,
@@ -697,7 +697,7 @@
      "missed": 5286,
      "det_per_frame": 35.11,
      "false_det_pct": 45.6,
-     "ms_per_frame": 25.4
+     "ms_per_frame": 25.1
     },
     "shadow/kalman": {
      "missed_pct": 44.3,
@@ -707,7 +707,7 @@
      "missed": 5286,
      "det_per_frame": 35.11,
      "false_det_pct": 45.6,
-     "ms_per_frame": 25.4
+     "ms_per_frame": 25.1
     },
     "stab/greedy": {
      "missed_pct": 50.3,
@@ -717,7 +717,7 @@
      "missed": 5993,
      "det_per_frame": 17.8,
      "false_det_pct": 15.1,
-     "ms_per_frame": 40.6
+     "ms_per_frame": 39.0
     },
     "stab/kalman": {
      "missed_pct": 50.3,
@@ -727,47 +727,47 @@
      "missed": 5993,
      "det_per_frame": 17.8,
      "false_det_pct": 15.1,
-     "ms_per_frame": 40.6
+     "ms_per_frame": 39.0
     },
     "hog/greedy": {
      "missed_pct": 48.2,
      "id_switch": 89,
      "tracking_failure": 147,
      "eligible": 11919,
-     "missed": 5748,
+     "missed": 5747,
      "det_per_frame": 13.84,
      "false_det_pct": 11.4,
-     "ms_per_frame": 315.2
+     "ms_per_frame": 308.6
     },
     "hog/kalman": {
      "missed_pct": 48.2,
      "id_switch": 94,
      "tracking_failure": 147,
      "eligible": 11919,
-     "missed": 5748,
+     "missed": 5747,
      "det_per_frame": 13.84,
      "false_det_pct": 11.4,
-     "ms_per_frame": 315.2
+     "ms_per_frame": 308.6
     },
     "hybrid/greedy": {
      "missed_pct": 24.5,
-     "id_switch": 206,
+     "id_switch": 207,
      "tracking_failure": 77,
      "eligible": 11919,
-     "missed": 2925,
+     "missed": 2924,
      "det_per_frame": 41.6,
      "false_det_pct": 41.5,
-     "ms_per_frame": 340.5
+     "ms_per_frame": 333.6
     },
     "hybrid/kalman": {
      "missed_pct": 24.5,
      "id_switch": 200,
      "tracking_failure": 77,
      "eligible": 11919,
-     "missed": 2925,
+     "missed": 2924,
      "det_per_frame": 41.6,
      "false_det_pct": 41.5,
-     "ms_per_frame": 340.5
+     "ms_per_frame": 333.6
     }
    }
   },
@@ -786,7 +786,7 @@
      "missed": 19139,
      "det_per_frame": 58.02,
      "false_det_pct": 24.0,
-     "ms_per_frame": 25.9
+     "ms_per_frame": 26.9
     },
     "base/kalman": {
      "missed_pct": 46.2,
@@ -796,7 +796,7 @@
      "missed": 19139,
      "det_per_frame": 58.02,
      "false_det_pct": 24.0,
-     "ms_per_frame": 25.9
+     "ms_per_frame": 26.9
     },
     "shadow/greedy": {
      "missed_pct": 59.6,
@@ -806,7 +806,7 @@
      "missed": 24723,
      "det_per_frame": 36.24,
      "false_det_pct": 14.1,
-     "ms_per_frame": 28.2
+     "ms_per_frame": 28.8
     },
     "shadow/kalman": {
      "missed_pct": 59.6,
@@ -816,7 +816,7 @@
      "missed": 24723,
      "det_per_frame": 36.24,
      "false_det_pct": 14.1,
-     "ms_per_frame": 28.2
+     "ms_per_frame": 28.8
     },
     "stab/greedy": {
      "missed_pct": 94.9,
@@ -826,7 +826,7 @@
      "missed": 39350,
      "det_per_frame": 4.25,
      "false_det_pct": 11.4,
-     "ms_per_frame": 43.1
+     "ms_per_frame": 44.5
     },
     "stab/kalman": {
      "missed_pct": 94.9,
@@ -836,47 +836,47 @@
      "missed": 39350,
      "det_per_frame": 4.25,
      "false_det_pct": 11.4,
-     "ms_per_frame": 43.1
+     "ms_per_frame": 44.5
     },
     "hog/greedy": {
      "missed_pct": 46.7,
      "id_switch": 159,
-     "tracking_failure": 413,
+     "tracking_failure": 412,
      "eligible": 41467,
-     "missed": 19349,
-     "det_per_frame": 40.01,
+     "missed": 19348,
+     "det_per_frame": 40.0,
      "false_det_pct": 4.2,
-     "ms_per_frame": 378.5
+     "ms_per_frame": 391.3
     },
     "hog/kalman": {
      "missed_pct": 46.7,
-     "id_switch": 163,
-     "tracking_failure": 413,
+     "id_switch": 164,
+     "tracking_failure": 412,
      "eligible": 41467,
-     "missed": 19349,
-     "det_per_frame": 40.01,
+     "missed": 19348,
+     "det_per_frame": 40.0,
      "false_det_pct": 4.2,
-     "ms_per_frame": 378.5
+     "ms_per_frame": 391.3
     },
     "hybrid/greedy": {
      "missed_pct": 31.7,
-     "id_switch": 316,
+     "id_switch": 312,
      "tracking_failure": 311,
      "eligible": 41467,
-     "missed": 13139,
+     "missed": 13138,
      "det_per_frame": 58.44,
      "false_det_pct": 11.0,
-     "ms_per_frame": 406.6
+     "ms_per_frame": 420.2
     },
     "hybrid/kalman": {
      "missed_pct": 31.7,
      "id_switch": 317,
      "tracking_failure": 311,
      "eligible": 41467,
-     "missed": 13139,
+     "missed": 13138,
      "det_per_frame": 58.44,
      "false_det_pct": 11.0,
-     "ms_per_frame": 406.6
+     "ms_per_frame": 420.2
     }
    }
   },
@@ -915,7 +915,7 @@
      "missed": 10155,
      "det_per_frame": 15.34,
      "false_det_pct": 4.4,
-     "ms_per_frame": 18.8
+     "ms_per_frame": 19.1
     },
     "shadow/kalman": {
      "missed_pct": 58.8,
@@ -925,7 +925,7 @@
      "missed": 10155,
      "det_per_frame": 15.34,
      "false_det_pct": 4.4,
-     "ms_per_frame": 18.8
+     "ms_per_frame": 19.1
     },
     "stab/greedy": {
      "missed_pct": 86.8,
@@ -935,7 +935,7 @@
      "missed": 14991,
      "det_per_frame": 6.38,
      "false_det_pct": 23.2,
-     "ms_per_frame": 36.0
+     "ms_per_frame": 36.1
     },
     "stab/kalman": {
      "missed_pct": 86.8,
@@ -945,47 +945,47 @@
      "missed": 14991,
      "det_per_frame": 6.38,
      "false_det_pct": 23.2,
-     "ms_per_frame": 36.0
+     "ms_per_frame": 36.1
     },
     "hog/greedy": {
      "missed_pct": 41.8,
-     "id_switch": 63,
-     "tracking_failure": 151,
+     "id_switch": 62,
+     "tracking_failure": 150,
      "eligible": 17275,
-     "missed": 7222,
+     "missed": 7223,
      "det_per_frame": 19.45,
      "false_det_pct": 6.8,
-     "ms_per_frame": 281.5
+     "ms_per_frame": 297.8
     },
     "hog/kalman": {
      "missed_pct": 41.8,
-     "id_switch": 71,
-     "tracking_failure": 151,
+     "id_switch": 70,
+     "tracking_failure": 150,
      "eligible": 17275,
-     "missed": 7222,
+     "missed": 7223,
      "det_per_frame": 19.45,
      "false_det_pct": 6.8,
-     "ms_per_frame": 281.5
+     "ms_per_frame": 297.8
     },
     "hybrid/greedy": {
      "missed_pct": 28.7,
-     "id_switch": 115,
-     "tracking_failure": 111,
+     "id_switch": 114,
+     "tracking_failure": 110,
      "eligible": 17275,
-     "missed": 4958,
+     "missed": 4959,
      "det_per_frame": 26.34,
      "false_det_pct": 7.5,
-     "ms_per_frame": 300.3
+     "ms_per_frame": 316.9
     },
     "hybrid/kalman": {
      "missed_pct": 28.7,
-     "id_switch": 115,
-     "tracking_failure": 111,
+     "id_switch": 113,
+     "tracking_failure": 110,
      "eligible": 17275,
-     "missed": 4958,
+     "missed": 4959,
      "det_per_frame": 26.34,
      "false_det_pct": 7.5,
-     "ms_per_frame": 300.3
+     "ms_per_frame": 316.9
     }
    }
   },
@@ -1004,7 +1004,7 @@
      "missed": 33054,
      "det_per_frame": 62.86,
      "false_det_pct": 9.3,
-     "ms_per_frame": 24.1
+     "ms_per_frame": 25.9
     },
     "base/kalman": {
      "missed_pct": 56.3,
@@ -1014,7 +1014,7 @@
      "missed": 33054,
      "det_per_frame": 62.86,
      "false_det_pct": 9.3,
-     "ms_per_frame": 24.1
+     "ms_per_frame": 25.9
     },
     "shadow/greedy": {
      "missed_pct": 61.2,
@@ -1024,7 +1024,7 @@
      "missed": 35920,
      "det_per_frame": 53.53,
      "false_det_pct": 8.7,
-     "ms_per_frame": 25.3
+     "ms_per_frame": 27.3
     },
     "shadow/kalman": {
      "missed_pct": 61.2,
@@ -1034,7 +1034,7 @@
      "missed": 35920,
      "det_per_frame": 53.53,
      "false_det_pct": 8.7,
-     "ms_per_frame": 25.3
+     "ms_per_frame": 27.3
     },
     "stab/greedy": {
      "missed_pct": 90.1,
@@ -1044,7 +1044,7 @@
      "missed": 52895,
      "det_per_frame": 11.26,
      "false_det_pct": 0.8,
-     "ms_per_frame": 40.4
+     "ms_per_frame": 42.9
     },
     "stab/kalman": {
      "missed_pct": 90.1,
@@ -1054,7 +1054,7 @@
      "missed": 52895,
      "det_per_frame": 11.26,
      "false_det_pct": 0.8,
-     "ms_per_frame": 40.4
+     "ms_per_frame": 42.9
     },
     "hog/greedy": {
      "missed_pct": 80.0,
@@ -1064,7 +1064,7 @@
      "missed": 46995,
      "det_per_frame": 22.36,
      "false_det_pct": 6.5,
-     "ms_per_frame": 325.1
+     "ms_per_frame": 348.3
     },
     "hog/kalman": {
      "missed_pct": 80.0,
@@ -1074,7 +1074,7 @@
      "missed": 46995,
      "det_per_frame": 22.36,
      "false_det_pct": 6.5,
-     "ms_per_frame": 325.1
+     "ms_per_frame": 348.3
     },
     "hybrid/greedy": {
      "missed_pct": 52.5,
@@ -1084,7 +1084,7 @@
      "missed": 30827,
      "det_per_frame": 64.41,
      "false_det_pct": 8.8,
-     "ms_per_frame": 348.6
+     "ms_per_frame": 373.9
     },
     "hybrid/kalman": {
      "missed_pct": 52.5,
@@ -1094,7 +1094,7 @@
      "missed": 30827,
      "det_per_frame": 64.41,
      "false_det_pct": 8.8,
-     "ms_per_frame": 348.6
+     "ms_per_frame": 373.9
     }
    }
   },
@@ -1113,7 +1113,7 @@
      "missed": 5387,
      "det_per_frame": 12.58,
      "false_det_pct": 53.7,
-     "ms_per_frame": 16.7
+     "ms_per_frame": 17.7
     },
     "base/kalman": {
      "missed_pct": 74.4,
@@ -1123,7 +1123,7 @@
      "missed": 5387,
      "det_per_frame": 12.58,
      "false_det_pct": 53.7,
-     "ms_per_frame": 16.7
+     "ms_per_frame": 17.7
     },
     "shadow/greedy": {
      "missed_pct": 74.9,
@@ -1133,7 +1133,7 @@
      "missed": 5417,
      "det_per_frame": 10.18,
      "false_det_pct": 44.9,
-     "ms_per_frame": 17.7
+     "ms_per_frame": 19.0
     },
     "shadow/kalman": {
      "missed_pct": 74.9,
@@ -1143,7 +1143,7 @@
      "missed": 5417,
      "det_per_frame": 10.18,
      "false_det_pct": 44.9,
-     "ms_per_frame": 17.7
+     "ms_per_frame": 19.0
     },
     "stab/greedy": {
      "missed_pct": 77.0,
@@ -1153,7 +1153,7 @@
      "missed": 5573,
      "det_per_frame": 9.25,
      "false_det_pct": 44.3,
-     "ms_per_frame": 29.8
+     "ms_per_frame": 32.3
     },
     "stab/kalman": {
      "missed_pct": 77.0,
@@ -1163,7 +1163,7 @@
      "missed": 5573,
      "det_per_frame": 9.25,
      "false_det_pct": 44.3,
-     "ms_per_frame": 29.8
+     "ms_per_frame": 32.3
     },
     "hog/greedy": {
      "missed_pct": 67.8,
@@ -1173,7 +1173,7 @@
      "missed": 4908,
      "det_per_frame": 4.75,
      "false_det_pct": 6.3,
-     "ms_per_frame": 259.8
+     "ms_per_frame": 281.9
     },
     "hog/kalman": {
      "missed_pct": 67.8,
@@ -1183,7 +1183,7 @@
      "missed": 4908,
      "det_per_frame": 4.75,
      "false_det_pct": 6.3,
-     "ms_per_frame": 259.8
+     "ms_per_frame": 281.9
     },
     "hybrid/greedy": {
      "missed_pct": 57.8,
@@ -1193,17 +1193,17 @@
      "missed": 4180,
      "det_per_frame": 13.36,
      "false_det_pct": 35.5,
-     "ms_per_frame": 277.5
+     "ms_per_frame": 300.9
     },
     "hybrid/kalman": {
      "missed_pct": 57.8,
-     "id_switch": 64,
+     "id_switch": 65,
      "tracking_failure": 74,
      "eligible": 7237,
      "missed": 4180,
      "det_per_frame": 13.36,
      "false_det_pct": 35.5,
-     "ms_per_frame": 277.5
+     "ms_per_frame": 300.9
     }
    }
   },
@@ -1222,7 +1222,7 @@
      "missed": 244,
      "det_per_frame": 51.0,
      "false_det_pct": 83.4,
-     "ms_per_frame": 15.5
+     "ms_per_frame": 15.7
     },
     "base/kalman": {
      "missed_pct": 13.1,
@@ -1232,7 +1232,7 @@
      "missed": 244,
      "det_per_frame": 51.0,
      "false_det_pct": 83.4,
-     "ms_per_frame": 15.5
+     "ms_per_frame": 15.7
     },
     "shadow/greedy": {
      "missed_pct": 20.6,
@@ -1242,7 +1242,7 @@
      "missed": 383,
      "det_per_frame": 32.72,
      "false_det_pct": 80.2,
-     "ms_per_frame": 17.2
+     "ms_per_frame": 18.2
     },
     "shadow/kalman": {
      "missed_pct": 20.6,
@@ -1252,7 +1252,7 @@
      "missed": 383,
      "det_per_frame": 32.72,
      "false_det_pct": 80.2,
-     "ms_per_frame": 17.2
+     "ms_per_frame": 18.2
     },
     "stab/greedy": {
      "missed_pct": 24.3,
@@ -1262,7 +1262,7 @@
      "missed": 451,
      "det_per_frame": 21.48,
      "false_det_pct": 72.4,
-     "ms_per_frame": 23.6
+     "ms_per_frame": 24.2
     },
     "stab/kalman": {
      "missed_pct": 24.3,
@@ -1272,7 +1272,7 @@
      "missed": 451,
      "det_per_frame": 21.48,
      "false_det_pct": 72.4,
-     "ms_per_frame": 23.6
+     "ms_per_frame": 24.2
     },
     "hog/greedy": {
      "missed_pct": 24.3,
@@ -1282,7 +1282,7 @@
      "missed": 451,
      "det_per_frame": 4.73,
      "false_det_pct": 12.7,
-     "ms_per_frame": 147.4
+     "ms_per_frame": 162.9
     },
     "hog/kalman": {
      "missed_pct": 24.3,
@@ -1292,7 +1292,7 @@
      "missed": 451,
      "det_per_frame": 4.73,
      "false_det_pct": 12.7,
-     "ms_per_frame": 147.4
+     "ms_per_frame": 162.9
     },
     "hybrid/greedy": {
      "missed_pct": 24.3,
@@ -1302,7 +1302,7 @@
      "missed": 451,
      "det_per_frame": 4.73,
      "false_det_pct": 12.7,
-     "ms_per_frame": 147.5
+     "ms_per_frame": 163.0
     },
     "hybrid/kalman": {
      "missed_pct": 24.3,
@@ -1312,7 +1312,7 @@
      "missed": 451,
      "det_per_frame": 4.73,
      "false_det_pct": 12.7,
-     "ms_per_frame": 147.5
+     "ms_per_frame": 163.0
     }
    }
   },
@@ -1331,7 +1331,7 @@
      "missed": 135,
      "det_per_frame": 43.18,
      "false_det_pct": 92.7,
-     "ms_per_frame": 10.8
+     "ms_per_frame": 11.0
     },
     "base/kalman": {
      "missed_pct": 17.7,
@@ -1341,7 +1341,7 @@
      "missed": 135,
      "det_per_frame": 43.18,
      "false_det_pct": 92.7,
-     "ms_per_frame": 10.8
+     "ms_per_frame": 11.0
     },
     "shadow/greedy": {
      "missed_pct": 20.3,
@@ -1351,7 +1351,7 @@
      "missed": 155,
      "det_per_frame": 31.85,
      "false_det_pct": 91.0,
-     "ms_per_frame": 12.4
+     "ms_per_frame": 13.2
     },
     "shadow/kalman": {
      "missed_pct": 20.3,
@@ -1361,7 +1361,7 @@
      "missed": 155,
      "det_per_frame": 31.85,
      "false_det_pct": 91.0,
-     "ms_per_frame": 12.4
+     "ms_per_frame": 13.2
     },
     "stab/greedy": {
      "missed_pct": 56.8,
@@ -1371,7 +1371,7 @@
      "missed": 433,
      "det_per_frame": 19.11,
      "false_det_pct": 93.2,
-     "ms_per_frame": 18.9
+     "ms_per_frame": 20.0
     },
     "stab/kalman": {
      "missed_pct": 56.8,
@@ -1381,7 +1381,7 @@
      "missed": 433,
      "det_per_frame": 19.11,
      "false_det_pct": 93.2,
-     "ms_per_frame": 18.9
+     "ms_per_frame": 20.0
     },
     "hog/greedy": {
      "missed_pct": 52.9,
@@ -1391,7 +1391,7 @@
      "missed": 403,
      "det_per_frame": 1.56,
      "false_det_pct": 31.4,
-     "ms_per_frame": 103.5
+     "ms_per_frame": 113.8
     },
     "hog/kalman": {
      "missed_pct": 52.9,
@@ -1401,7 +1401,7 @@
      "missed": 403,
      "det_per_frame": 1.56,
      "false_det_pct": 31.4,
-     "ms_per_frame": 103.5
+     "ms_per_frame": 113.8
     },
     "hybrid/greedy": {
      "missed_pct": 52.9,
@@ -1411,7 +1411,7 @@
      "missed": 403,
      "det_per_frame": 1.56,
      "false_det_pct": 31.4,
-     "ms_per_frame": 103.5
+     "ms_per_frame": 113.8
     },
     "hybrid/kalman": {
      "missed_pct": 52.9,
@@ -1421,7 +1421,7 @@
      "missed": 403,
      "det_per_frame": 1.56,
      "false_det_pct": 31.4,
-     "ms_per_frame": 103.5
+     "ms_per_frame": 113.8
     }
    }
   },
@@ -1440,7 +1440,7 @@
      "missed": 833,
      "det_per_frame": 34.85,
      "false_det_pct": 79.2,
-     "ms_per_frame": 11.8
+     "ms_per_frame": 12.7
     },
     "base/kalman": {
      "missed_pct": 24.5,
@@ -1450,7 +1450,7 @@
      "missed": 832,
      "det_per_frame": 34.85,
      "false_det_pct": 79.2,
-     "ms_per_frame": 11.8
+     "ms_per_frame": 12.7
     },
     "shadow/greedy": {
      "missed_pct": 23.4,
@@ -1460,7 +1460,7 @@
      "missed": 794,
      "det_per_frame": 27.08,
      "false_det_pct": 73.2,
-     "ms_per_frame": 13.1
+     "ms_per_frame": 14.1
     },
     "shadow/kalman": {
      "missed_pct": 23.4,
@@ -1470,7 +1470,7 @@
      "missed": 794,
      "det_per_frame": 27.08,
      "false_det_pct": 73.2,
-     "ms_per_frame": 13.1
+     "ms_per_frame": 14.1
     },
     "stab/greedy": {
      "missed_pct": 25.8,
@@ -1480,7 +1480,7 @@
      "missed": 874,
      "det_per_frame": 19.48,
      "false_det_pct": 69.5,
-     "ms_per_frame": 21.1
+     "ms_per_frame": 22.5
     },
     "stab/kalman": {
      "missed_pct": 25.8,
@@ -1490,7 +1490,7 @@
      "missed": 874,
      "det_per_frame": 19.48,
      "false_det_pct": 69.5,
-     "ms_per_frame": 21.1
+     "ms_per_frame": 22.5
     },
     "hog/greedy": {
      "missed_pct": 33.6,
@@ -1500,7 +1500,7 @@
      "missed": 1140,
      "det_per_frame": 4.7,
      "false_det_pct": 15.5,
-     "ms_per_frame": 132.7
+     "ms_per_frame": 142.6
     },
     "hog/kalman": {
      "missed_pct": 33.6,
@@ -1510,7 +1510,7 @@
      "missed": 1140,
      "det_per_frame": 4.7,
      "false_det_pct": 15.5,
-     "ms_per_frame": 132.7
+     "ms_per_frame": 142.6
     },
     "hybrid/greedy": {
      "missed_pct": 33.6,
@@ -1520,7 +1520,7 @@
      "missed": 1140,
      "det_per_frame": 4.86,
      "false_det_pct": 17.9,
-     "ms_per_frame": 133.0
+     "ms_per_frame": 142.9
     },
     "hybrid/kalman": {
      "missed_pct": 33.6,
@@ -1530,7 +1530,7 @@
      "missed": 1140,
      "det_per_frame": 4.86,
      "false_det_pct": 17.9,
-     "ms_per_frame": 133.0
+     "ms_per_frame": 142.9
     }
    }
   },
@@ -1549,7 +1549,7 @@
      "missed": 629,
      "det_per_frame": 48.19,
      "false_det_pct": 80.8,
-     "ms_per_frame": 13.0
+     "ms_per_frame": 13.7
     },
     "base/kalman": {
      "missed_pct": 25.9,
@@ -1559,7 +1559,7 @@
      "missed": 629,
      "det_per_frame": 48.19,
      "false_det_pct": 80.8,
-     "ms_per_frame": 13.0
+     "ms_per_frame": 13.7
     },
     "shadow/greedy": {
      "missed_pct": 59.7,
@@ -1569,7 +1569,7 @@
      "missed": 1448,
      "det_per_frame": 20.07,
      "false_det_pct": 80.5,
-     "ms_per_frame": 14.5
+     "ms_per_frame": 15.6
     },
     "shadow/kalman": {
      "missed_pct": 59.7,
@@ -1579,7 +1579,7 @@
      "missed": 1448,
      "det_per_frame": 20.07,
      "false_det_pct": 80.5,
-     "ms_per_frame": 14.5
+     "ms_per_frame": 15.6
     },
     "stab/greedy": {
      "missed_pct": 60.0,
@@ -1589,7 +1589,7 @@
      "missed": 1456,
      "det_per_frame": 14.68,
      "false_det_pct": 79.9,
-     "ms_per_frame": 21.6
+     "ms_per_frame": 22.9
     },
     "stab/kalman": {
      "missed_pct": 60.0,
@@ -1599,7 +1599,7 @@
      "missed": 1456,
      "det_per_frame": 14.68,
      "false_det_pct": 79.9,
-     "ms_per_frame": 21.6
+     "ms_per_frame": 22.9
     },
     "hog/greedy": {
      "missed_pct": 58.3,
@@ -1609,7 +1609,7 @@
      "missed": 1414,
      "det_per_frame": 2.92,
      "false_det_pct": 21.3,
-     "ms_per_frame": 136.0
+     "ms_per_frame": 147.3
     },
     "hog/kalman": {
      "missed_pct": 58.3,
@@ -1619,7 +1619,7 @@
      "missed": 1414,
      "det_per_frame": 2.92,
      "false_det_pct": 21.3,
-     "ms_per_frame": 136.0
+     "ms_per_frame": 147.3
     },
     "hybrid/greedy": {
      "missed_pct": 58.3,
@@ -1629,7 +1629,7 @@
      "missed": 1414,
      "det_per_frame": 2.92,
      "false_det_pct": 21.3,
-     "ms_per_frame": 136.0
+     "ms_per_frame": 147.3
     },
     "hybrid/kalman": {
      "missed_pct": 58.3,
@@ -1639,7 +1639,7 @@
      "missed": 1414,
      "det_per_frame": 2.92,
      "false_det_pct": 21.3,
-     "ms_per_frame": 136.0
+     "ms_per_frame": 147.3
     }
    }
   },
@@ -1658,7 +1658,7 @@
      "missed": 1703,
      "det_per_frame": 49.14,
      "false_det_pct": 85.5,
-     "ms_per_frame": 19.3
+     "ms_per_frame": 19.7
     },
     "base/kalman": {
      "missed_pct": 41.6,
@@ -1668,7 +1668,7 @@
      "missed": 1703,
      "det_per_frame": 49.14,
      "false_det_pct": 85.5,
-     "ms_per_frame": 19.3
+     "ms_per_frame": 19.7
     },
     "shadow/greedy": {
      "missed_pct": 38.9,
@@ -1678,7 +1678,7 @@
      "missed": 1594,
      "det_per_frame": 45.71,
      "false_det_pct": 84.5,
-     "ms_per_frame": 21.9
+     "ms_per_frame": 23.1
     },
     "shadow/kalman": {
      "missed_pct": 38.9,
@@ -1688,7 +1688,7 @@
      "missed": 1594,
      "det_per_frame": 45.71,
      "false_det_pct": 84.5,
-     "ms_per_frame": 21.9
+     "ms_per_frame": 23.1
     },
     "stab/greedy": {
      "missed_pct": 49.4,
@@ -1698,7 +1698,7 @@
      "missed": 2023,
      "det_per_frame": 22.23,
      "false_det_pct": 76.1,
-     "ms_per_frame": 29.5
+     "ms_per_frame": 29.6
     },
     "stab/kalman": {
      "missed_pct": 49.4,
@@ -1708,7 +1708,7 @@
      "missed": 2023,
      "det_per_frame": 22.23,
      "false_det_pct": 76.1,
-     "ms_per_frame": 29.5
+     "ms_per_frame": 29.6
     },
     "hog/greedy": {
      "missed_pct": 40.6,
@@ -1718,7 +1718,7 @@
      "missed": 1662,
      "det_per_frame": 5.18,
      "false_det_pct": 19.3,
-     "ms_per_frame": 226.8
+     "ms_per_frame": 252.4
     },
     "hog/kalman": {
      "missed_pct": 40.6,
@@ -1728,7 +1728,7 @@
      "missed": 1662,
      "det_per_frame": 5.18,
      "false_det_pct": 19.3,
-     "ms_per_frame": 226.8
+     "ms_per_frame": 252.4
     },
     "hybrid/greedy": {
      "missed_pct": 40.6,
@@ -1738,7 +1738,7 @@
      "missed": 1662,
      "det_per_frame": 5.18,
      "false_det_pct": 19.3,
-     "ms_per_frame": 226.9
+     "ms_per_frame": 252.5
     },
     "hybrid/kalman": {
      "missed_pct": 40.6,
@@ -1748,7 +1748,7 @@
      "missed": 1662,
      "det_per_frame": 5.18,
      "false_det_pct": 19.3,
-     "ms_per_frame": 226.9
+     "ms_per_frame": 252.5
     }
    }
   },
@@ -1767,7 +1767,7 @@
      "missed": 3362,
      "det_per_frame": 51.83,
      "false_det_pct": 81.5,
-     "ms_per_frame": 18.3
+     "ms_per_frame": 19.5
     },
     "base/kalman": {
      "missed_pct": 47.1,
@@ -1777,7 +1777,7 @@
      "missed": 3362,
      "det_per_frame": 51.83,
      "false_det_pct": 81.5,
-     "ms_per_frame": 18.3
+     "ms_per_frame": 19.5
     },
     "shadow/greedy": {
      "missed_pct": 53.7,
@@ -1787,7 +1787,7 @@
      "missed": 3829,
      "det_per_frame": 37.57,
      "false_det_pct": 79.6,
-     "ms_per_frame": 20.2
+     "ms_per_frame": 21.3
     },
     "shadow/kalman": {
      "missed_pct": 53.7,
@@ -1797,7 +1797,7 @@
      "missed": 3829,
      "det_per_frame": 37.57,
      "false_det_pct": 79.6,
-     "ms_per_frame": 20.2
+     "ms_per_frame": 21.3
     },
     "stab/greedy": {
      "missed_pct": 75.6,
@@ -1807,7 +1807,7 @@
      "missed": 5394,
      "det_per_frame": 13.38,
      "false_det_pct": 73.7,
-     "ms_per_frame": 26.7
+     "ms_per_frame": 27.6
     },
     "stab/kalman": {
      "missed_pct": 75.6,
@@ -1817,47 +1817,47 @@
      "missed": 5394,
      "det_per_frame": 13.38,
      "false_det_pct": 73.7,
-     "ms_per_frame": 26.7
+     "ms_per_frame": 27.6
     },
     "hog/greedy": {
      "missed_pct": 74.0,
      "id_switch": 36,
      "tracking_failure": 126,
      "eligible": 7135,
-     "missed": 5281,
+     "missed": 5282,
      "det_per_frame": 3.94,
      "false_det_pct": 15.8,
-     "ms_per_frame": 209.7
+     "ms_per_frame": 240.6
     },
     "hog/kalman": {
      "missed_pct": 74.0,
      "id_switch": 25,
      "tracking_failure": 126,
      "eligible": 7135,
-     "missed": 5281,
+     "missed": 5282,
      "det_per_frame": 3.94,
      "false_det_pct": 15.8,
-     "ms_per_frame": 209.7
+     "ms_per_frame": 240.6
     },
     "hybrid/greedy": {
      "missed_pct": 74.0,
      "id_switch": 36,
      "tracking_failure": 126,
      "eligible": 7135,
-     "missed": 5281,
+     "missed": 5282,
      "det_per_frame": 3.94,
      "false_det_pct": 15.8,
-     "ms_per_frame": 209.7
+     "ms_per_frame": 240.6
     },
     "hybrid/kalman": {
      "missed_pct": 74.0,
      "id_switch": 25,
      "tracking_failure": 126,
      "eligible": 7135,
-     "missed": 5281,
+     "missed": 5282,
      "det_per_frame": 3.94,
      "false_det_pct": 15.8,
-     "ms_per_frame": 209.7
+     "ms_per_frame": 240.6
     }
    }
   },
@@ -1876,7 +1876,7 @@
      "missed": 4921,
      "det_per_frame": 43.8,
      "false_det_pct": 82.8,
-     "ms_per_frame": 16.8
+     "ms_per_frame": 17.9
     },
     "base/kalman": {
      "missed_pct": 59.0,
@@ -1886,7 +1886,7 @@
      "missed": 4921,
      "det_per_frame": 43.8,
      "false_det_pct": 82.8,
-     "ms_per_frame": 16.8
+     "ms_per_frame": 17.9
     },
     "shadow/greedy": {
      "missed_pct": 42.8,
@@ -1896,7 +1896,7 @@
      "missed": 3569,
      "det_per_frame": 37.68,
      "false_det_pct": 72.3,
-     "ms_per_frame": 19.5
+     "ms_per_frame": 20.9
     },
     "shadow/kalman": {
      "missed_pct": 42.8,
@@ -1906,7 +1906,7 @@
      "missed": 3569,
      "det_per_frame": 37.68,
      "false_det_pct": 72.3,
-     "ms_per_frame": 19.5
+     "ms_per_frame": 20.9
     },
     "stab/greedy": {
      "missed_pct": 68.4,
@@ -1916,7 +1916,7 @@
      "missed": 5713,
      "det_per_frame": 15.74,
      "false_det_pct": 65.0,
-     "ms_per_frame": 26.1
+     "ms_per_frame": 25.4
     },
     "stab/kalman": {
      "missed_pct": 68.4,
@@ -1926,47 +1926,47 @@
      "missed": 5713,
      "det_per_frame": 15.74,
      "false_det_pct": 65.0,
-     "ms_per_frame": 26.1
+     "ms_per_frame": 25.4
     },
     "hog/greedy": {
      "missed_pct": 56.2,
      "id_switch": 48,
      "tracking_failure": 126,
      "eligible": 8347,
-     "missed": 4694,
+     "missed": 4695,
      "det_per_frame": 7.14,
      "false_det_pct": 12.3,
-     "ms_per_frame": 196.6
+     "ms_per_frame": 223.4
     },
     "hog/kalman": {
      "missed_pct": 56.2,
      "id_switch": 41,
      "tracking_failure": 126,
      "eligible": 8347,
-     "missed": 4694,
+     "missed": 4695,
      "det_per_frame": 7.14,
      "false_det_pct": 12.3,
-     "ms_per_frame": 196.6
+     "ms_per_frame": 223.4
     },
     "hybrid/greedy": {
      "missed_pct": 56.2,
      "id_switch": 48,
      "tracking_failure": 126,
      "eligible": 8347,
-     "missed": 4694,
+     "missed": 4695,
      "det_per_frame": 7.14,
      "false_det_pct": 12.3,
-     "ms_per_frame": 196.7
+     "ms_per_frame": 223.5
     },
     "hybrid/kalman": {
      "missed_pct": 56.2,
      "id_switch": 41,
      "tracking_failure": 126,
      "eligible": 8347,
-     "missed": 4694,
+     "missed": 4695,
      "det_per_frame": 7.14,
      "false_det_pct": 12.3,
-     "ms_per_frame": 196.7
+     "ms_per_frame": 223.5
     }
    }
   }

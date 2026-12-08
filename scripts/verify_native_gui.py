@@ -13,8 +13,9 @@ def wait(delay):
  return 0
 cv2.waitKey=wait
 out=r/'data/mot17-11/gui-output.mp4'
-app.run(str(r/'data/mot17-11/real-20s.mp4'),str(out))
+snapdir=r/'data/mot17-11/snapshots';snapdir.mkdir(parents=True,exist_ok=True)
+app.run(str(r/'data/mot17-11/real-20s.mp4'),str(out),snapshot_dir=str(snapdir))
 c=cv2.VideoCapture(str(out));fps=c.get(cv2.CAP_PROP_FPS);n=c.get(cv2.CAP_PROP_FRAME_COUNT);c.release()
-snap=r/'snapshot.jpg'
+snaps=sorted(snapdir.glob('snapshot-*.jpg'));snap=snaps[-1] if snaps else snapdir/'missing.jpg'
 d={'backend':cv2.currentUIFramework(),'actual_native_window':True,'source':'MOT17-11-FRCNN frames1–600, real video file','commands':'p,p,s,q injected after real waitKey event polling; no physical keyboard claim','observations':rows,'output_fps':fps,'output_frames':n,'snapshot_saved':snap.exists(),'snapshot_sha256':hashlib.sha256(snap.read_bytes()).hexdigest() if snap.exists() else None}
 (r/'reports/gui-native-verification.json').write_text(json.dumps(d,indent=2));print(d)

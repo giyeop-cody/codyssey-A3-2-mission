@@ -44,6 +44,10 @@ MATCH_DIST = 50.0
 SW_HOLD = 5      # ID Switch 유지 창(원문)
 FAIL_RUN = 10    # 추적 실패 미검출 창(원문)
 OCCL_EXCL = 0.5  # 가림 제외 임계(원문)
+# 시나리오 측정용 MOG2 파라미터. 요약표(metrics.json)와 사건 로그(measurement-log.csv)가
+# 반드시 같은 값을 쓰도록 한 곳에 둔다(이전에는 로그만 500/16 을 써서 두 산출물이 불일치했다).
+DET_HISTORY = 120
+DET_VAR = 32
 
 
 def _detect_stream(frames, history=500, var=16):
@@ -123,12 +127,19 @@ def _stats(values):
             "min": float(a.min()), "max": float(a.max())}
 
 
-def measure_scenario(mode, trials, match="greedy", history=120, var=32):
+def trial_rows(mode, trials, match="greedy", history=DET_HISTORY, var=DET_VAR):
+    """시도별 측정값 목록 — 요약 통계와 사건 로그가 공유하는 단일 출처."""
     rows = []
     for t in range(trials):
         frames, truth, _masks, _boxes, occl = synth.make_trial(mode, t)
         det = _detect_stream(frames, history, var)
-        rows.append(_measure(frames, truth, occl, det, match))
+        rows.append({**_measure(frames, truth, occl, det, match), "n_obj": len(truth[0]),
+                     "n_frames": len(frames)})
+    return rows
+
+
+def measure_scenario(mode, trials, match="greedy", history=DET_HISTORY, var=DET_VAR, rows=None):
+    rows = rows if rows is not None else trial_rows(mode, trials, match, history, var)
     keys = ("id_switch", "tracking_failure", "trailing", "occlusion_excluded",
             "eligible_object_frames", "missed_object_frames", "failure_rate_pct")
     return {k: _stats([r[k] for r in rows]) for k in keys}
@@ -253,7 +264,7 @@ def morphology_kernel_sweep(trials=3, kernels=(3, 5, 7, 9, 11), noise_blobs=150,
     return out
 
 
-def measurement_log(out="reports"):
+def measurement_log(out="reports", rows_by_mode=None):
     """원문 §4.6 측정 프로토콜 기록 템플릿을 채운 per-event 로그를 CSV 로 출력한다.
 
     템플릿: '영상명 - 조건 - 프레임 범위 - ID Switch 수 - 실패 수 - 관찰 메모'.
@@ -262,23 +273,24 @@ def measurement_log(out="reports"):
     out = pathlib.Path(out)
     out.mkdir(exist_ok=True)
     rows = []
-    NFR = 220
     for mode, n in TRIALS.items():
-        for t in range(n):
-            frames, truth, _masks, _boxes, occl = synth.make_trial(mode, t)
-            det = _detect_stream(frames)
-            m = _measure(frames, truth, occl, det, "greedy")
+        trials = (rows_by_mode or {}).get(mode) or trial_rows(mode, n)
+        for t, m in enumerate(trials):
             rows.append({
                 "video": f"{mode}-{t:02d}",
                 "condition": mode,
-                "frame_range": f"0-{NFR - 1}",
+                "frame_range": f"0-{m['n_frames'] - 1}",
                 "id_switch": m["id_switch"],
                 "tracking_failure": m["tracking_failure"],
+                "trailing": m["trailing"],
                 "occlusion_excluded": m["occlusion_excluded"],
-                "note": f"greedy, single-seq synthetic trial (truth objs={len(truth[0])})",
+                "eligible_object_frames": m["eligible_object_frames"],
+                "missed_object_frames": m["missed_object_frames"],
+                "note": (f"greedy, MOG2 history={DET_HISTORY} var={DET_VAR}, "
+                         f"synthetic trial (truth objs={m['n_obj']})"),
             })
-    cols = ["video", "condition", "frame_range", "id_switch",
-            "tracking_failure", "occlusion_excluded", "note"]
+    cols = ["video", "condition", "frame_range", "id_switch", "tracking_failure", "trailing",
+            "occlusion_excluded", "eligible_object_frames", "missed_object_frames", "note"]
     import csv
     p = out / "measurement-log.csv"
     with p.open("w", newline="", encoding="utf-8") as f:
@@ -291,9 +303,10 @@ def measurement_log(out="reports"):
 def write_reports(out="reports"):
     out = pathlib.Path(out)
     out.mkdir(exist_ok=True)
-    scenarios = {}
+    scenarios, rows_by_mode = {}, {}
     for mode, n in TRIALS.items():
-        scenarios[mode] = {"n_trials": n, **measure_scenario(mode, n)}
+        rows_by_mode[mode] = trial_rows(mode, n)
+        scenarios[mode] = {"n_trials": n, **measure_scenario(mode, n, rows=rows_by_mode[mode])}
     matching = {s: measure_scenario("cross", TRIALS["cross"], match=s)["id_switch"]["mean"]
                 for s in STRATEGIES}
     metrics = {
@@ -321,7 +334,7 @@ def write_reports(out="reports"):
         "source": "src/evaluate.py measured on data/synth deterministic scenarios (10/10/5/5 trials); synthetic — real-video validation outstanding",
     }
     (out / "gates.json").write_text(json.dumps(gates, indent=2, ensure_ascii=False))
-    log_path = measurement_log(out)
+    log_path = measurement_log(out, rows_by_mode)
     return metrics, log_path
 
 

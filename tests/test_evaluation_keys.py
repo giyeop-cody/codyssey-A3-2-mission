@@ -14,5 +14,5 @@ def test_quit_and_snapshot_while_paused(monkeypatch):
     monkeypatch.setattr(cv2,'waitKey',lambda *a:next(keys))
     monkeypatch.setattr(cv2,'destroyAllWindows',lambda:None)
     monkeypatch.setattr(cv2,'imwrite',lambda *a:saved.append(a) or True)
-    app.run('fake.mp4')
+    app.run('fake.mp4', snapshot_dir='.')
     assert cap.reads==1 and cap.released and len(saved)==1

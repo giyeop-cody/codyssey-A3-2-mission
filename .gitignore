@@ -12,3 +12,5 @@ __pycache__/
 
 # GUI key s creates this runtime snapshot.
 snapshot.jpg
+snapshot-*.jpg
+snapshots/

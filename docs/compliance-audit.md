@@ -1,5 +1,7 @@
 # A3-2 요구사항 일치·누락 감사
 
+> **2026-12-08 주석:** 이 문서는 작성 시점 기록이다. 본문의 테스트 개수·수치는 당시 값이며, 현재 값은 README '상태' 절(32 passed)과 `report/analysis.md` 를 따른다.
+
 감사 기준: `codyssey-taskmap/A3-2/a3-2-description.md` 원문 및 현재 제출물. 감사 실행일: 2026-10-06 KST.
 
 ## 완료 및 재검증
@@ -9,7 +11,7 @@
 - MOG2와 직접 EMA, 모폴로지, 윤곽선, 면적 필터: `src/bgsubtract.py`, `src/detector.py`
 - Tracker ID 발급·유지·dropout·소멸: `src/tracker.py`, `tests/test_tracker.py`
 - Greedy/Hungarian/수동 Hungarian/IoU/centroid Kalman: `src/matcher.py`, `src/kalman.py`
-- ORB·BFMatcher·RANSAC 및 Target Found 앱 연결: `src/reid.py`, `src/app.py`
+- ORB·BFMatcher·RANSAC 및 "TARGET DETECTED" 앱 연결·재인식 로그(`--reid-log`): `src/reid.py`, `src/app.py`
 - 합성 평가, 헤드리스 MP4 평가, MOT 포맷 변환: `src/evaluate.py`, `src/batch.py`, `scripts/convert_mot.py`
 - 보고서·학습로그·데이터셋 출처·재현 명령: `report/`, `docs/`, `reports/`
 
@@ -23,7 +25,7 @@ python -m src.batch --input data/validation.mp4 --report reports/video-benchmark
 MISSION_STRICT=1 pytest -q
 ```
 
-현재 결과: **14 passed** (환경별 OpenCV/scipy 버전 차이는 requirements로 고정).
+당시(2026-10-06) 결과: **14 passed** (환경별 OpenCV/scipy 버전 차이는 requirements로 고정).
 
 ## 남은 항목과 정확한 판정
 
@@ -70,8 +72,8 @@ MISSION_STRICT=1 pytest -q
 
 - `python data/synth.py … && python -m src.evaluate && python -m src.batch … && MISSION_STRICT=1 pytest -q`
   전체 시퀀스 클론 직후 실행 가능(영상은 gitignore — 생성 명령 포함).
-- 테스트 **15 passed**(기본 0.4s · strict 4.9s).
+- 당시 테스트 **15 passed**(기본 0.4s · strict 4.9s).
 - 원문 표 형식 준수: 추적 표 테스트 횟수 10/10/5/5 열 · 특징점 표 5조건 3열(+인라이어) ·
-  학습률 ≥3종 관찰 · 보너스 4종 중 Hungarian(직접)·IoU·Kalman 구현, 침입 감지 구역은 미구현(갭 표).
+  학습률 ≥3종 관찰 · 보너스 4종 중 Hungarian(직접)·IoU·Kalman 구현, 침입 감지 구역은 당시 미구현 → 2026-12-08 `--zone` 으로 구현.
 - 남은 갭(은폐 않음): MOT17 실측 미실행 · 실제 가림 제외 규칙 발동 0 · GUI 수동 검증 헤드리스 한계 ·
   OpenCV 버전 간 ORB 수치 드리프트(studylog E7 참조).

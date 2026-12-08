@@ -1,0 +1,6 @@
+frame,event,track_id,id_status,center
+41,found,4,new,"120.1,260.0"
+50,untracked,,,"120.1,260.0"
+71,lost,,,
+101,found,5,new,"380.2,259.9"
+125,untracked,,,"380.2,259.9"

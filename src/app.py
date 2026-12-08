@@ -1,14 +1,72 @@
-import argparse, time, cv2
+import argparse, csv, time, cv2
+from pathlib import Path
 from .bgsubtract import create_mog2
 from .detector import clean_mask, to_bboxes
 from .tracker import Tracker
 from .reid import orb_match
 
 
-def make_state(reference=None):
-    """GUI 와 무관한 파이프라인 상태(배경모델·트래커·참조이미지·FPS 타임스탬프)를 만든다."""
+def make_state(reference=None, zone=None):
+    """GUI 와 무관한 파이프라인 상태(배경모델·트래커·참조이미지·FPS 타임스탬프)를 만든다.
+
+    zone: (x1, y1, x2, y2) 침입 감지 구역(보너스). None 이면 비활성.
+    """
     ref = cv2.imread(reference, cv2.IMREAD_GRAYSCALE) if reference else None
-    return {"sub": create_mog2(), "tr": Tracker(), "ref": ref, "last": [time.perf_counter()]}
+    return {"sub": create_mog2(), "tr": Tracker(), "ref": ref, "last": [time.perf_counter()],
+            "zone": tuple(zone) if zone else None, "frame": 0,
+            # 재인식 로그(태스크 T11): 타겟 등장·소실·연결된 Track ID 변경 시점
+            "reid_events": [], "target_prev": None, "target_ids": [],
+            # 침입 로그(보너스): 구역에 들어온 Track ID 와 첫 진입 프레임
+            "intrusion_events": [], "inside_prev": set()}
+
+
+def _contains(box, pt):
+    x1, y1, x2, y2 = box
+    return x1 <= pt[0] <= x2 and y1 <= pt[1] <= y2
+
+
+def _log_reid(state, found, center, tracks):
+    """타겟이 나타나거나 사라지거나, 연결된 Track ID 가 바뀔 때만 한 줄 기록한다."""
+    tid = None
+    if found and center is not None:
+        hits = [t for t in tracks if t.missed == 0 and _contains(t.bbox, center)]
+        if hits:
+            tid = min(hits, key=lambda t: (t.bbox[2] - t.bbox[0]) * (t.bbox[3] - t.bbox[1])).id
+    cur = (found, tid)
+    prev = state["target_prev"]
+    if cur == prev:
+        return
+    if not found and (prev is None or not prev[0]):
+        state["target_prev"] = cur   # 한 번도 보이지 않은 상태 → 'lost' 아님
+        return
+    if found and (prev is None or not prev[0]):
+        event = "found"
+    elif not found:
+        event = "lost"
+    elif tid is None:
+        event = "untracked"      # 타겟은 보이지만 연결된 Track 이 없음(정지→배경 흡수 등)
+    else:
+        event = "track_changed"
+    reused = tid is not None and tid in state["target_ids"]
+    if tid is not None and not reused:
+        state["target_ids"].append(tid)
+    state["reid_events"].append({
+        "frame": state["frame"], "event": event, "track_id": "" if tid is None else tid,
+        # 같은 타겟에 예전 ID 가 다시 붙었는지(재사용) / 새 ID 가 붙었는지
+        "id_status": "" if tid is None else ("reused" if reused else "new"),
+        "center": "" if center is None else f"{center[0]:.1f},{center[1]:.1f}"})
+    state["target_prev"] = cur
+
+
+def _check_zone(state, tracks):
+    zone = state["zone"]
+    inside = {t.id for t in tracks if t.missed == 0 and _contains(zone, t.center)}
+    for tid in sorted(inside - state["inside_prev"]):
+        state["intrusion_events"].append({"frame": state["frame"], "event": "enter", "track_id": tid})
+    for tid in sorted(state["inside_prev"] - inside):
+        state["intrusion_events"].append({"frame": state["frame"], "event": "exit", "track_id": tid})
+    state["inside_prev"] = inside
+    return inside
 
 
 def process_frame(frame, state):
@@ -18,32 +76,65 @@ def process_frame(frame, state):
       - tracks: 이번 프레임의 Track 목록(bbox·ID·궤적 포함)
       - fps: 현재 프레임 레이트
       - found: 참조 물체(reference) 매칭 성공 여부 → 화면에 'TARGET DETECTED' 표시
+    재인식·침입 이벤트는 state['reid_events']·state['intrusion_events'] 에 누적된다.
     """
     sub, tr, ref, last = state["sub"], state["tr"], state["ref"], state["last"]
+    state["frame"] += 1
     now = time.perf_counter()
     fps = 1.0 / max(now - last[0], 1e-6)
     last[0] = now
     mask = clean_mask(sub.apply(frame))
     tracks = tr.update(to_bboxes(mask))
     out = frame.copy()
+    inside = _check_zone(state, tracks) if state["zone"] else set()
     for t in tracks:
         x1, y1, x2, y2 = t.bbox
-        cv2.rectangle(out, (int(x1), int(y1)), (int(x2), int(y2)), (0, 255, 0), 2)
-        cv2.putText(out, f'ID {t.id}', (int(x1), int(y1) - 5), 0, .6, (0, 255, 0), 2)
+        color = (0, 0, 255) if t.id in inside else (0, 255, 0)
+        cv2.rectangle(out, (int(x1), int(y1)), (int(x2), int(y2)), color, 2)
+        cv2.putText(out, f'ID {t.id}', (int(x1), int(y1) - 5), 0, .6, color, 2)
         for a, b in zip(t.recent, t.recent[1:]):
             cv2.line(out, (int(a[1]), int(a[2])), (int(b[1]), int(b[2])), (255, 0, 0), 2)
+    if state["zone"]:
+        zx1, zy1, zx2, zy2 = (int(v) for v in state["zone"])
+        cv2.rectangle(out, (zx1, zy1), (zx2, zy2), (0, 0, 255), 2)
+        if inside:
+            ids = ','.join(str(i) for i in sorted(inside))
+            cv2.putText(out, f'INTRUSION: ID {ids}', (10, 80), 0, .7, (0, 0, 255), 2)
     found = False
     if ref is not None:
         r = orb_match(ref, cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY))
         found = r["found"]
+        _log_reid(state, found, r.get("center"), tracks)
         cv2.putText(out, 'TARGET DETECTED' if found else 'TARGET --', (10, 55), 0, .8, (0, 255, 255), 2)
     cv2.putText(out, f'FPS: {fps:.1f}', (10, 30), 0, .7, (0, 255, 0), 2)
     return out, tracks, fps, found
 
 
-def run(path, output=None, reference=None):
+def snapshot_path(frame_no, directory='.'):
+    """스냅샷마다 다른 파일명(시각+프레임 번호) — 이전 스냅샷을 덮어쓰지 않는다."""
+    stamp = time.strftime('%Y%m%d-%H%M%S')
+    base = Path(directory) / f'snapshot-{stamp}-f{frame_no:06d}.jpg'
+    p, n = base, 1
+    while p.exists():
+        p = base.with_name(f'{base.stem}-{n}.jpg')
+        n += 1
+    return p
+
+
+def write_event_log(path, rows, fields):
+    p = Path(path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with p.open('w', newline='', encoding='utf-8') as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
+    return p
+
+
+def run(path, output=None, reference=None, zone=None, reid_log=None, zone_log=None,
+        snapshot_dir='.'):
     cap = cv2.VideoCapture(0 if path == '0' else path)
-    state = make_state(reference)
+    state = make_state(reference, zone)
     writer = None
     paused, out = False, None
     try:
@@ -67,8 +158,12 @@ def run(path, output=None, reference=None):
             k = cv2.waitKey(30 if paused else 1) & 255
             if k == ord('q'):
                 break
-            if k == ord('s') and not cv2.imwrite('snapshot.jpg', out):
-                print('스냅샷 저장 실패')
+            if k == ord('s'):
+                sp = snapshot_path(state['frame'], snapshot_dir)
+                if cv2.imwrite(str(sp), out):
+                    print(f'스냅샷 저장: {sp}')
+                else:
+                    print('스냅샷 저장 실패')
             if k == ord('p'):
                 paused = not paused
                 state['last'][0] = time.perf_counter()
@@ -77,6 +172,19 @@ def run(path, output=None, reference=None):
         if writer:
             writer.release()
         cv2.destroyAllWindows()
+        if reid_log and reference:
+            write_event_log(reid_log, state['reid_events'],
+                            ['frame', 'event', 'track_id', 'id_status', 'center'])
+        if zone_log and zone:
+            write_event_log(zone_log, state['intrusion_events'], ['frame', 'event', 'track_id'])
+    return state
+
+
+def _zone_arg(text):
+    v = [int(x) for x in text.split(',')]
+    if len(v) != 4 or v[0] >= v[2] or v[1] >= v[3]:
+        raise argparse.ArgumentTypeError('--zone 은 x1,y1,x2,y2 (x1<x2, y1<y2)')
+    return tuple(v)
 
 
 if __name__ == '__main__':
@@ -84,5 +192,9 @@ if __name__ == '__main__':
     p.add_argument('--input', default='0')
     p.add_argument('--output')
     p.add_argument('--reference')
+    p.add_argument('--zone', type=_zone_arg, help='침입 감지 구역 x1,y1,x2,y2')
+    p.add_argument('--reid-log', help='재인식 이벤트 CSV (예: reports/reid-log.csv)')
+    p.add_argument('--zone-log', help='침입 이벤트 CSV (예: reports/zone-log.csv)')
+    p.add_argument('--snapshot-dir', default='.')
     a = p.parse_args()
-    run(a.input, a.output, a.reference)
+    run(a.input, a.output, a.reference, a.zone, a.reid_log, a.zone_log, a.snapshot_dir)

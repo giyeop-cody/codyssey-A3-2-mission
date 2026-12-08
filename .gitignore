@@ -16,3 +16,4 @@ snapshot-*.jpg
 snapshots/
 
 # videos/ 의 MOT17 영상은 제출 근거로 추적한다(CC BY-NC-SA 3.0, videos/README.md).
+videos/full/

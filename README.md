@@ -99,7 +99,60 @@ for s in 02 04 09 11; do
 done
 ```
 
-정답 대조 측정(6~8절)은 원본 JPEG 프레임을 쓴다. MOT17 은 `python scripts/fetch_mot17.py --sequence 04` 가 프레임·GT 를 받고 SHA-256 을 대조한다. 나머지 MOT15·MOT20 영상 14개는 `scripts/evaluate_benchmark.py` 가 Hugging Face `trackbench/mot15`·`trackbench/mot20` 에서 필요한 프레임만 받는다. 모든 영상의 라이선스는 CC BY-NC-SA 3.0 (비영리) 이고, 출처는 [videos/README.md](videos/README.md) 와 [docs/data-sources.md](docs/data-sources.md) 에 있다.
+### 영상 전체 내려받기 (curl, 18개 시퀀스 전부)
+
+위 4개는 앞 20초만 자른 영상이다. 측정에 쓴 **공개 영상 18개 전체**(시퀀스 처음부터 끝까지, 원본 해상도)는 원본 데이터셋의 고정 리비전에서 curl 로 받는다. 받은 프레임은 `scripts/frames_to_video.py` 로 mp4 영상으로 묶을 수 있다. 모두 CC BY-NC-SA 3.0 (비영리), 출처는 [videos/README.md](videos/README.md) 와 [docs/data-sources.md](docs/data-sources.md).
+
+| 데이터셋 | 시퀀스 (FPS) | 받는 단위 | 크기 |
+|---|---|---|---|
+| MOT15 | TUD-Campus (25), KITTI-17 (10), PETS09-S2L1 (7), TUD-Stadtmitte (25), ETH-Sunnyday (14), KITTI-13 (10), ETH-Bahnhof (14) | 시퀀스별 tar 1개 | 합계 약 0.24GB |
+| MOT20 | MOT20-01, 02, 03, 05 (모두 25) | 시퀀스별 tar 1개 | 합계 약 3.2GB |
+| MOT17 | 02 (30), 04 (30), 05 (14), 09 (30), 10 (30), 11 (30), 13 (25) | 프레임별 JPEG | 합계 약 1.1GB |
+
+**MOT15 · MOT20** (tar 를 받아 풀면 `data/full/<시퀀스>/000001.jpg …`)
+
+```bash
+R15=3ab8a61a4fb09d7632e80d9301aa005dac7f3dd5
+R20=49a247949cb9b9084d7011222b50ea5fd63da94f
+mkdir -p data/full
+for s in TUD-Campus KITTI-17 PETS09-S2L1 TUD-Stadtmitte ETH-Sunnyday KITTI-13 ETH-Bahnhof; do
+  curl -L -o data/full/$s.tar https://huggingface.co/datasets/trackbench/mot15/resolve/$R15/frames/$s.tar
+  tar -xf data/full/$s.tar -C data/full && rm data/full/$s.tar
+done
+for s in MOT20-01 MOT20-02 MOT20-03 MOT20-05; do
+  curl -L -o data/full/$s.tar https://huggingface.co/datasets/trackbench/mot20/resolve/$R20/frames/$s.tar
+  tar -xf data/full/$s.tar -C data/full && rm data/full/$s.tar
+done
+# 정답 박스 (데이터셋별 파일 1개에 모든 시퀀스)
+curl -L -o data/full/mot15_boxes.parquet https://huggingface.co/datasets/trackbench/mot15/resolve/$R15/annotations/boxes.parquet
+curl -L -o data/full/mot20_boxes.parquet https://huggingface.co/datasets/trackbench/mot20/resolve/$R20/annotations/boxes.parquet
+```
+
+**MOT17** (미러에 묶음 파일이 없어 프레임을 병렬로 받는다. 결과는 `data/full/MOT17-XX/img1/000001.jpg …`, `gt/gt.txt`)
+
+```bash
+R17=18fea9c0394dafc611032c5d419ff50b2b28af3f
+for s in 02 04 05 09 10 11 13; do
+  B=https://huggingface.co/datasets/Morrison1025/MOT17/resolve/$R17/train/MOT17-$s-FRCNN
+  D=data/full/MOT17-$s
+  mkdir -p $D/img1 $D/gt
+  curl -sL -o $D/seqinfo.ini $B/seqinfo.ini
+  curl -sL -o $D/gt/gt.txt   $B/gt/gt.txt
+  n=$(grep seqLength $D/seqinfo.ini | cut -d= -f2 | tr -d '\r')
+  for i in $(seq -f %06g 1 $n); do printf 'url = "%s"\noutput = "%s"\n' $B/img1/$i.jpg $D/img1/$i.jpg; done > $D/urls.txt
+  curl -sL --parallel --parallel-max 16 -K $D/urls.txt && rm $D/urls.txt
+done
+```
+
+**프레임 → mp4 영상** (FPS 는 위 표의 값)
+
+```bash
+python scripts/frames_to_video.py data/full/MOT17-04/img1 --fps 30 --out videos/full/MOT17-04.mp4
+python scripts/frames_to_video.py data/full/MOT20-01 --fps 25 --out videos/full/MOT20-01.mp4 --width 960
+python -m src.app --input videos/full/MOT17-04.mp4
+```
+
+측정 스크립트(6~8절)는 이 전체 영상 중 앞 최대 600프레임을 쓴다. `python scripts/fetch_mot17.py --sequence 04` 와 `scripts/evaluate_benchmark.py` 는 그 범위만 받아 SHA-256 을 대조한다. `data/`, `videos/full/` 은 레포에 올리지 않는다.
 
 ### 추적 앱 (GUI)
 

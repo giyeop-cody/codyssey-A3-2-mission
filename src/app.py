@@ -82,10 +82,32 @@ def _check_zone(state, tracks):
     inside = {t.id for t in tracks if t.missed == 0 and _contains(zone, t.center)}
     for tid in sorted(inside - state["inside_prev"]):
         state["intrusion_events"].append({"frame": state["frame"], "event": "enter", "track_id": tid})
+        print(f'[경고] 침입 감지: ID {tid} 가 구역에 들어왔습니다 (frame {state["frame"]})')
     for tid in sorted(state["inside_prev"] - inside):
         state["intrusion_events"].append({"frame": state["frame"], "event": "exit", "track_id": tid})
     state["inside_prev"] = inside
     return inside
+
+
+def zone_mouse_handler(state):
+    """보너스 2: 마우스로 침입 구역 지정. 왼쪽 버튼 드래그 = 사각형 구역, 오른쪽 클릭 = 구역 해제.
+    cv2.setMouseCallback 에 넘기는 콜백을 돌려준다(헤드리스 테스트를 위해 분리)."""
+    def on_mouse(event, x, y, flags, param):
+        if event == cv2.EVENT_LBUTTONDOWN:
+            state["drag"] = (x, y)
+        elif event == cv2.EVENT_LBUTTONUP and state.get("drag"):
+            x0, y0 = state.pop("drag")
+            x1, x2, y1, y2 = min(x0, x), max(x0, x), min(y0, y), max(y0, y)
+            if x2 - x1 >= 5 and y2 - y1 >= 5:
+                state["zone"] = (x1, y1, x2, y2)
+                state["inside_prev"] = set()
+                state["intrusion_events"].append({"frame": state["frame"], "event": "zone_set",
+                                                  "track_id": f"{x1},{y1},{x2},{y2}"})
+                print(f'침입 구역 설정: {x1},{y1},{x2},{y2}')
+        elif event == cv2.EVENT_RBUTTONDOWN:
+            state["zone"] = None
+            state["inside_prev"] = set()
+    return on_mouse
 
 
 def process_frame(frame, state):
@@ -158,7 +180,7 @@ def run(path, output=None, reference=None, zone=None, reid_log=None, zone_log=No
     cap = cv2.VideoCapture(0 if path == '0' else path)
     state = make_state(reference, zone, detector, tracker)
     writer = None
-    paused, out = False, None
+    paused, out, mouse_ready = False, None, False
     try:
         if not cap.isOpened():
             raise ValueError(f"입력을 열 수 없습니다: {path}")
@@ -177,6 +199,9 @@ def run(path, output=None, reference=None, zone=None, reid_log=None, zone_log=No
                 if writer:
                     writer.write(out)
             cv2.imshow('A3-2', out)
+            if not mouse_ready:  # 창이 생긴 뒤 한 번만: 마우스 드래그로 침입 구역 지정(보너스 2)
+                cv2.setMouseCallback('A3-2', zone_mouse_handler(state))
+                mouse_ready = True
             k = cv2.waitKey(30 if paused else 1) & 255
             if k == ord('q'):
                 break
@@ -197,7 +222,7 @@ def run(path, output=None, reference=None, zone=None, reid_log=None, zone_log=No
         if reid_log and reference:
             write_event_log(reid_log, state['reid_events'],
                             ['frame', 'event', 'track_id', 'id_status', 'center'])
-        if zone_log and zone:
+        if zone_log and (zone or state['intrusion_events']):
             write_event_log(zone_log, state['intrusion_events'], ['frame', 'event', 'track_id'])
     return state
 

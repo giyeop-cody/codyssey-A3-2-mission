@@ -3,10 +3,10 @@
   "G2": true,
   "G3": true,
   "measured": true,
-  "measured_at": "2026-10-11T19:34:30+0900",
+  "measured_at": "2026-12-08T12:33:02+0000",
   "environment": {
     "cv2": "4.11.0",
-    "numpy": "1.26.4"
+    "numpy": "2.2.6"
   },
   "source": "src/evaluate.py measured on data/synth deterministic scenarios (10/10/5/5 trials); synthetic — real-video validation outstanding"
 }

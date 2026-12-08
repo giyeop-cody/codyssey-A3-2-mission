@@ -60,9 +60,14 @@ MISSION_STRICT=1 python -m pytest -q
 | 전략 | greedy(기본) | hungarian(scipy) | hungarian(직접) | iou | kalman |
 |---|---:|---:|---:|---:|---:|
 | Switch | 0.6 | 0.4 | 0.4 | 0.6 | **0.2** |
+| 추적 유지율 | 89.2% | 91.9% | 91.9% | 84.2% | **92.1%** |
+
+추적 유지율 = 보이는 프레임 중 그 객체가 '주 ID'(가장 오래 붙은 ID)로 추적된 비율(`metrics.json:matching_retention_pct`). 원문 보너스 3(IoU)·4(칼만)의 비교 지표다.
 
 - 등속 **칼만 예측이 가장 좋고(0.2)**, 전역 할당(Hungarian 두 구현은 동일 결과 0.4)이 그다음, greedy·IoU 가 0.6 으로 같다.
-- 직접 구현 Hungarian 은 scipy 와 같은 값을 낸다(회귀 테스트 `test_manual_hungarian_rectangular_more_old_than_new`).
+- 직접 구현 Hungarian(`matcher._hungarian_square`, NumPy 만, 퍼텐셜 방식 O(n³))은 scipy 와 같은 값을 낸다. 무작위 40×40 행렬에서 scipy 와 총비용이 같고, 60명→45명 직사각 배정도 같다(`tests/test_matcher.py`). 2026-12-08 이전 판은 순열 전수 탐색(n!)이라 Hungarian 이 아니었고 군중에서는 쓸 수 없어 교체했다.
+- IoU 매칭은 Switch 는 greedy 와 같지만 유지율이 가장 낮다(84.2%). 박스가 프레임 사이에 겹치지 않을 만큼 움직이면 같은 물체를 잇지 못하기 때문으로 본다(추정, 프레임별 확인은 안 함).
+- 칼만은 `cv2.KalmanFilter`(등속 모델)로 예측한 위치로 짝을 짓는다. 적용 전(greedy) 대비 Switch 0.6→0.2, 유지율 89.2→92.1%.
 - 하지만 어떤 매칭도 **정지 조건(Switch 3.0)** 은 못 고친다. 원인이 매칭이 아니라 검출(배경 흡수)이기 때문이다.
 
 ## 4. 특징점 매칭 성능 (원문 5조건 + 확장, ORB 기본값)
@@ -244,7 +249,7 @@ MOT17-04 20초 안에서 고른 16프레임 사건 30개를 프레임별로 검�
 ## 11. 검증
 
 ```bash
-MISSION_STRICT=1 python -m pytest -q   # 44 passed (2026-12-08, OpenCV 4.11) · OpenCV 5.1 에서는 43 passed, 1 skipped(HOG 없음)
+MISSION_STRICT=1 python -m pytest -q   # 48 passed (2026-12-08, OpenCV 4.11) · OpenCV 5.1 에서는 47 passed, 1 skipped(HOG 없음)
 ```
 
 합성 수치는 재현 가능한 기준선이며 실운영 성능 보증이 아니다.

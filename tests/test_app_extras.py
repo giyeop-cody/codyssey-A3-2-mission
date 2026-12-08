@@ -97,3 +97,24 @@ def test_run_writes_reid_and_zone_logs(tmp_path, monkeypatch):
     assert reid_rows[0]['event'] == 'found' and reid_rows[0]['frame'] == '11'
     assert any(r['event'] == 'lost' for r in reid_rows)
     assert zone_rows and zone_rows[0]['event'] == 'enter'
+
+
+def test_zone_set_by_mouse_drag_then_intrusion_logged():
+    import cv2
+    import numpy as np
+    from src.app import make_state, process_frame, zone_mouse_handler
+    st = make_state()
+    cb = zone_mouse_handler(st)
+    cb(cv2.EVENT_LBUTTONDOWN, 120, 10, 0, None)
+    cb(cv2.EVENT_LBUTTONUP, 60, 90, 0, None)       # 반대 방향 드래그도 정규화
+    assert st['zone'] == (60, 10, 120, 90)
+    bg = np.zeros((100, 200, 3), np.uint8)
+    for _ in range(5):
+        process_frame(bg.copy(), st)
+    for x in range(0, 100, 10):                     # 사각형이 오른쪽으로 지나가며 구역을 통과
+        f = bg.copy(); f[30:60, x:x + 20] = 255
+        process_frame(f, st)
+    events = [e['event'] for e in st['intrusion_events']]
+    assert events[0] == 'zone_set' and 'enter' in events
+    cb(cv2.EVENT_RBUTTONDOWN, 0, 0, 0, None)
+    assert st['zone'] is None

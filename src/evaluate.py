@@ -81,6 +81,7 @@ def score_tracks(truth, occl, cur_seq, record=None):
     miss_run = {k: 0 for k in range(n_obj)}
     switches = fails = trailing = excluded = 0
     eligible = missed = 0
+    id_counts = {k: {} for k in range(n_obj)}  # 정답별로 붙은 Track ID 프레임 수(ID 유지율용)
     for f, (cur, tp) in enumerate(zip(cur_seq, truth)):
         # One detected track must not explain two different ground-truth objects.
         assignments, used = {}, set()
@@ -110,6 +111,7 @@ def score_tracks(truth, occl, cur_seq, record=None):
                 continue
             j = assignments[k]
             miss_run[k] = 0
+            id_counts[k][j] = id_counts[k].get(j, 0) + 1
             if last[k] is None:
                 last[k] = j
                 continue
@@ -128,7 +130,10 @@ def score_tracks(truth, occl, cur_seq, record=None):
     return dict(id_switch=switches, tracking_failure=fails, trailing=trailing,
                 occlusion_excluded=excluded, eligible_object_frames=eligible,
                 missed_object_frames=missed,
-                failure_rate_pct=100 * missed / eligible if eligible else 0.0)
+                failure_rate_pct=100 * missed / eligible if eligible else 0.0,
+                # 추적 유지율: 보이는 프레임 중 그 객체가 '주 ID'(가장 오래 붙은 ID)로 추적된 비율
+                id_retention_pct=100 * sum(max(c.values()) for c in id_counts.values() if c) / eligible
+                if eligible else 0.0)
 
 
 def _stats(values):
@@ -151,7 +156,7 @@ def trial_rows(mode, trials, match="greedy", history=DET_HISTORY, var=DET_VAR):
 def measure_scenario(mode, trials, match="greedy", history=DET_HISTORY, var=DET_VAR, rows=None):
     rows = rows if rows is not None else trial_rows(mode, trials, match, history, var)
     keys = ("id_switch", "tracking_failure", "trailing", "occlusion_excluded",
-            "eligible_object_frames", "missed_object_frames", "failure_rate_pct")
+            "eligible_object_frames", "missed_object_frames", "failure_rate_pct", "id_retention_pct")
     return {k: _stats([r[k] for r in rows]) for k in keys}
 
 
@@ -317,8 +322,10 @@ def write_reports(out="reports"):
     for mode, n in TRIALS.items():
         rows_by_mode[mode] = trial_rows(mode, n)
         scenarios[mode] = {"n_trials": n, **measure_scenario(mode, n, rows=rows_by_mode[mode])}
-    matching = {s: measure_scenario("cross", TRIALS["cross"], match=s)["id_switch"]["mean"]
-                for s in STRATEGIES}
+    match_runs = {s: measure_scenario("cross", TRIALS["cross"], match=s) for s in STRATEGIES}
+    matching = {s: m["id_switch"]["mean"] for s, m in match_runs.items()}
+    # 보너스 3(IoU)·4(칼만) 비교용: 같은 cross 시행의 추적 유지율(주 ID 로 추적된 프레임 비율)
+    matching_retention = {s: round(m["id_retention_pct"]["mean"], 2) for s, m in match_runs.items()}
     metrics = {
         "definition": {
             "id_switch": "same truth object maps to a different track ID for >=5 consecutive frames",
@@ -327,6 +334,7 @@ def write_reports(out="reports"):
         },
         "scenarios": scenarios,
         "matching": matching,
+        "matching_retention_pct": matching_retention,
         "reid": reid_table(),
         "background_learning_rate": background_learning_rate_sweep(),
         "morphology_kernel": morphology_kernel_sweep(),

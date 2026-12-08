@@ -21,6 +21,7 @@ sys.path.insert(0, str(ROOT))
 from src.evaluate import _measure  # noqa: E402
 from src.bgsubtract import create_mog2  # noqa: E402
 from src.detector import clean_mask, to_bboxes  # noqa: E402
+from src.people import HogPeople, HybridDetector, ShadowFreeMog2, person_like  # noqa: E402
 
 spec = importlib.util.spec_from_file_location('eb', ROOT / 'scripts/evaluate_benchmark.py')
 eb = importlib.util.module_from_spec(spec); spec.loader.exec_module(eb)
@@ -29,31 +30,6 @@ VIDEOS = [('mot15', 'TUD-Campus'), ('mot15', 'KITTI-17'), ('mot15', 'PETS09-S2L1
           ('mot17', '09'), ('mot20', 'MOT20-01'), ('mot20', 'MOT20-02'), ('mot20', 'MOT20-03'), ('mot17', '04'),
           ('mot20', 'MOT20-05'), ('mot17', '02'), ('mot15', 'ETH-Sunnyday'), ('mot15', 'KITTI-13'),
           ('mot15', 'ETH-Bahnhof'), ('mot17', '05'), ('mot17', '11'), ('mot17', '13'), ('mot17', '10')]
-
-
-MOVE_PX = 1.0
-
-
-def global_shift(prev, gray):
-    """특징점 LK 추적 + RANSAC 으로 배경의 전역 이동량(px)을 잰다. 위상상관과 달리 밀집 군중의 움직임에 덜 속는다."""
-    pts = cv2.goodFeaturesToTrack(prev, 400, 0.01, 8)
-    if pts is None or len(pts) < 10:
-        return 0.0
-    nxt, st, _ = cv2.calcOpticalFlowPyrLK(prev, gray, pts, None)
-    ok = st.ravel() == 1
-    if ok.sum() < 10:
-        return 0.0
-    M, _ = cv2.estimateAffinePartial2D(pts[ok], nxt[ok], method=cv2.RANSAC, ransacReprojThreshold=1.0)
-    return 0.0 if M is None else float(np.hypot(M[0, 2], M[1, 2]))
-
-
-def person_like(boxes, min_ratio=0.6):
-    return [b for b in boxes if (b[3] - b[1]) >= min_ratio * (b[2] - b[0])]
-
-
-def iou_near(a, b, d=30):
-    ca = ((a[0] + a[2]) / 2, (a[1] + a[3]) / 2); cb = ((b[0] + b[2]) / 2, (b[1] + b[3]) / 2)
-    return abs(ca[0] - cb[0]) < d and abs(ca[1] - cb[1]) < d
 
 
 class Stabilized:
@@ -96,56 +72,34 @@ def run(job):
     for f, i, x, y, w, h, v in gt:
         f, k = int(f) - 1, col[int(i)]
         truth[f, k] = [(x + w / 2) * s, (y + h / 2) * s]; occl[f, k] = 1 - v; present[f, k] = True
-    hog = cv2.HOGDescriptor(); hog.setSVMDetector(cv2.HOGDescriptor_getDefaultPeopleDetector())
-    mog_a, mog_b = create_mog2(detect_shadows=False), create_mog2(detect_shadows=True)
+    hogp, shadow_det, hyb = HogPeople(), ShadowFreeMog2(), HybridDetector()
+    mog_a = create_mog2(detect_shadows=False)
     stab = Stabilized()
-    dets = {v: [] for v in variants}; shifts = []; prev = None; times = {v: 0.0 for v in variants}
-    up = 1.0
-    for fi, p in enumerate(paths):
+    dets = {v: [] for v in variants}; times = {v: 0.0 for v in variants}
+    need_hog = any(v in ('hog', 'hybrid') for v in variants)
+    for p in paths:
         im = cv2.imread(str(p)); im = cv2.resize(im, size) if s < 1 else im
         gray = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
-        if prev is not None and fi <= 60:
-            shifts.append(global_shift(prev, gray))
-        prev = gray
-        moving = len(shifts) > 0 and float(np.median(shifts)) > MOVE_PX
+        hyb.observe(im)  # 카메라 판정(앞 60프레임) — src/people.py 와 같은 코드
         t = time.perf_counter()
         base = [tuple(b[:4]) for b in to_bboxes(clean_mask(mog_a.apply(im)))]
         times['base'] = times.get('base', 0) + time.perf_counter() - t
-        t = time.perf_counter()
-        m = mog_b.apply(im); m[m == 127] = 0
-        shadow = person_like([tuple(b[:4]) for b in to_bboxes(clean_mask(m))])
-        t_sh = time.perf_counter() - t
+        t = time.perf_counter(); shadow = shadow_det(im); t_sh = time.perf_counter() - t
         t = time.perf_counter()
         st = person_like([tuple(b[:4]) for b in to_bboxes(clean_mask(stab.apply(gray)), min_area_frac=0.0004)])
         t_st = time.perf_counter() - t
-        need_hog = any(v in ('hog', 'hybrid') for v in variants)
-        hb = []
+        hb, t_hog = [], 0.0
         if need_hog:
-            t = time.perf_counter()
-            # 사람이 작은 영상도 잡도록 1.5배 확대해 검출(HOG 창 64x128)
-            up = 1.5
-            big = cv2.resize(im, None, fx=up, fy=up)
-            rects, w_ = hog.detectMultiScale(big, winStride=(8, 8), padding=(8, 8), scale=1.06)
-            hb = [(x / up, y / up, (x + w) / up, (y + h) / up) for (x, y, w, h), sc in zip(rects, np.ravel(w_)) if sc > 0.3]
-            # 겹친 창 정리
-            if hb:
-                keep = cv2.dnn.NMSBoxes([[b[0], b[1], b[2] - b[0], b[3] - b[1]] for b in hb], [1.0] * len(hb), 0.0, 0.4)
-                hb = [hb[i] for i in np.ravel(keep)]
-            t_hog = time.perf_counter() - t
+            t = time.perf_counter(); hb = hogp(im); t_hog = time.perf_counter() - t
         for v in variants:
             if v == 'base': dets[v].append(base)
             elif v == 'shadow': dets[v].append(shadow); times[v] += t_sh
             elif v == 'stab': dets[v].append(st); times[v] += t_st
             elif v == 'hog': dets[v].append(hb); times[v] += t_hog
             elif v == 'hybrid':
-                if not moving:
-                    extra = [b for b in shadow if not any(iou_near(b, h) for h in hb)]
-                    dets[v].append(hb + extra); times[v] += t_sh + t_hog
-                else:
-                    # 이동 카메라: 배경 차분은 화면 전체가 움직여 믿을 수 없으므로 HOG 만 쓴다
-                    dets[v].append(hb); times[v] += t_hog
-    out = {'sequence': name, 'camera': 'moving' if float(np.median(shifts)) > MOVE_PX else 'static',
-           'camera_shift_median_px_first60': round(float(np.median(shifts)), 2),
+                dets[v].append(hyb.combine(hb, shadow)); times[v] += t_hog + (0 if hyb.moving else t_sh)
+    out = {'sequence': name, 'camera': 'moving' if hyb.moving else 'static',
+           'camera_shift_median_px_first60': round(float(np.median(hyb.shifts)), 2),
            'mean_people_per_frame': round(float(present.sum(1).mean()), 1), 'frames': n, 'results': {}}
     for v in variants:
         nd = fd = 0

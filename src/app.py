@@ -6,13 +6,21 @@ from .tracker import Tracker
 from .reid import orb_match
 
 
-def make_state(reference=None, zone=None):
+def make_state(reference=None, zone=None, detector="mog2"):
     """GUI 와 무관한 파이프라인 상태(배경모델·트래커·참조이미지·FPS 타임스탬프)를 만든다.
+
+    detector: "mog2"(기본, 과제 원형) 또는 "hybrid"(HOG 보행자 검출 + 배경 차분, src/people.py).
 
     zone: (x1, y1, x2, y2) 침입 감지 구역(보너스). None 이면 비활성.
     """
     ref = cv2.imread(reference, cv2.IMREAD_GRAYSCALE) if reference else None
-    return {"sub": create_mog2(), "tr": Tracker(), "ref": ref, "last": [time.perf_counter()],
+    if detector not in ("mog2", "hybrid"):
+        raise ValueError(f"알 수 없는 검출기: {detector}")
+    hybrid = None
+    if detector == "hybrid":
+        from .people import HybridDetector
+        hybrid = HybridDetector()
+    return {"sub": create_mog2(), "hybrid": hybrid, "tr": Tracker(), "ref": ref, "last": [time.perf_counter()],
             "zone": tuple(zone) if zone else None, "frame": 0,
             # 재인식 로그(태스크 T11): 타겟 등장·소실·연결된 Track ID 변경 시점
             "reid_events": [], "target_prev": None, "target_ids": [],
@@ -83,8 +91,10 @@ def process_frame(frame, state):
     now = time.perf_counter()
     fps = 1.0 / max(now - last[0], 1e-6)
     last[0] = now
-    mask = clean_mask(sub.apply(frame))
-    tracks = tr.update(to_bboxes(mask))
+    if state.get("hybrid") is not None:
+        tracks = tr.update([(*b, 1.0) for b in state["hybrid"](frame)])
+    else:
+        tracks = tr.update(to_bboxes(clean_mask(sub.apply(frame))))
     out = frame.copy()
     inside = _check_zone(state, tracks) if state["zone"] else set()
     for t in tracks:
@@ -132,9 +142,9 @@ def write_event_log(path, rows, fields):
 
 
 def run(path, output=None, reference=None, zone=None, reid_log=None, zone_log=None,
-        snapshot_dir='.'):
+        snapshot_dir='.', detector='mog2'):
     cap = cv2.VideoCapture(0 if path == '0' else path)
-    state = make_state(reference, zone)
+    state = make_state(reference, zone, detector)
     writer = None
     paused, out = False, None
     try:
@@ -196,5 +206,7 @@ if __name__ == '__main__':
     p.add_argument('--reid-log', help='재인식 이벤트 CSV (예: reports/reid-log.csv)')
     p.add_argument('--zone-log', help='침입 이벤트 CSV (예: reports/zone-log.csv)')
     p.add_argument('--snapshot-dir', default='.')
+    p.add_argument('--detector', choices=['mog2', 'hybrid'], default='mog2',
+                   help='hybrid = HOG 보행자 검출 + 배경 차분(정확도↑, 속도 약 1/10, OpenCV 4.x 필요)')
     a = p.parse_args()
-    run(a.input, a.output, a.reference, a.zone, a.reid_log, a.zone_log, a.snapshot_dir)
+    run(a.input, a.output, a.reference, a.zone, a.reid_log, a.zone_log, a.snapshot_dir, a.detector)

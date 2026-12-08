@@ -69,6 +69,38 @@ python -m pip install -r requirements.txt
 
 HOG 보행자 검출(7·8절)은 OpenCV 4.x 에만 있다. OpenCV 5.x 에서는 `--detector hybrid` 를 쓸 수 없고, 관련 테스트 1개가 skip 된다. 기본 파이프라인은 4.x·5.x 모두에서 동작한다.
 
+### 영상 내려받기 (curl)
+
+실험에 쓴 MOT17 영상 4개(960×540, 30FPS, 총 약 58MB)는 레포의 [`videos/`](videos/) 에 들어 있다. 레포를 클론하지 않고 영상만 받으려면 다음을 실행한다.
+
+```bash
+mkdir -p videos
+BASE=https://raw.githubusercontent.com/giyeop-cody/codyssey-A3-2-mission/main/videos
+curl -L -o videos/MOT17-02-FRCNN_960x540_20s.mp4   $BASE/MOT17-02-FRCNN_960x540_20s.mp4    # 광장, 고정 카메라 (15MB)
+curl -L -o videos/MOT17-04-FRCNN_960x540_20s.mp4   $BASE/MOT17-04-FRCNN_960x540_20s.mp4    # 야간 거리 군중, 고정 (8.6MB)
+curl -L -o videos/MOT17-09-FRCNN_960x540_17.5s.mp4 $BASE/MOT17-09-FRCNN_960x540_17.5s.mp4  # 상점가, 고정 (15MB)
+curl -L -o videos/MOT17-11-FRCNN_960x540_20s.mp4   $BASE/MOT17-11-FRCNN_960x540_20s.mp4    # 쇼핑몰, 이동 카메라 (20MB)
+```
+
+받은 영상은 바로 앱에 넣을 수 있다.
+
+```bash
+python -m src.app --input videos/MOT17-04-FRCNN_960x540_20s.mp4
+```
+
+정답(GT) 박스 파일은 원본 데이터셋의 고정 리비전에서 받는다. 원본 해상도(1920×1080) 기준 좌표다.
+
+```bash
+REV=18fea9c0394dafc611032c5d419ff50b2b28af3f
+for s in 02 04 09 11; do
+  mkdir -p data/mot17-$s/gt
+  curl -L -o data/mot17-$s/gt/gt.txt \
+    https://huggingface.co/datasets/Morrison1025/MOT17/resolve/$REV/train/MOT17-$s-FRCNN/gt/gt.txt
+done
+```
+
+정답 대조 측정(6~8절)은 원본 JPEG 프레임을 쓴다. MOT17 은 `python scripts/fetch_mot17.py --sequence 04` 가 프레임·GT 를 받고 SHA-256 을 대조한다. 나머지 MOT15·MOT20 영상 14개는 `scripts/evaluate_benchmark.py` 가 Hugging Face `trackbench/mot15`·`trackbench/mot20` 에서 필요한 프레임만 받는다. 모든 영상의 라이선스는 CC BY-NC-SA 3.0 (비영리) 이고, 출처는 [videos/README.md](videos/README.md) 와 [docs/data-sources.md](docs/data-sources.md) 에 있다.
+
 ### 추적 앱 (GUI)
 
 ```bash

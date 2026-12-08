@@ -3614,6 +3614,3618 @@
    "bytes": 107
   },
   {
+   "path": "data/mot17-05/gt/gt.txt",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/gt/gt.txt",
+   "sha256": "6da4933977d50fdba00811e33501a491d12c192ee577e800059e29779744b462",
+   "bytes": 257847
+  },
+  {
+   "path": "data/mot17-05/img1/000001.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000001.jpg",
+   "sha256": "9f4f112b29e93846501db27d2bcc2c99795715aa6376d5b5662d75f2e2f196d7",
+   "bytes": 34986
+  },
+  {
+   "path": "data/mot17-05/img1/000002.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000002.jpg",
+   "sha256": "1494429af24fbbf38c3d6d7376fa1abd6bcae706edaf07a743bdbd1f9c2dbc4b",
+   "bytes": 35353
+  },
+  {
+   "path": "data/mot17-05/img1/000003.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000003.jpg",
+   "sha256": "cc651fa8e1ac9e0a00e0719e1b7965201783f5c9a46fc3d80c3b332d20dcbb39",
+   "bytes": 35778
+  },
+  {
+   "path": "data/mot17-05/img1/000004.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000004.jpg",
+   "sha256": "2ae8d52dc9c355580d448501d4859cc0aa6ab42e60b44c872b6b06ee924eee80",
+   "bytes": 35980
+  },
+  {
+   "path": "data/mot17-05/img1/000005.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000005.jpg",
+   "sha256": "b4ce167c58e4bfc71e7153129d4a65d8af1fc8526e09e0bc73e8e7ac677cf060",
+   "bytes": 36133
+  },
+  {
+   "path": "data/mot17-05/img1/000006.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000006.jpg",
+   "sha256": "bd8b2ddbbcb19f84847ee0fcd3f78f938b25832a494c12e2130e6c679bbbb71f",
+   "bytes": 36445
+  },
+  {
+   "path": "data/mot17-05/img1/000007.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000007.jpg",
+   "sha256": "4260e30ec6c190bedb5aa38dafa117aa9ce6cd062902cf1da75543fa05e5d786",
+   "bytes": 36802
+  },
+  {
+   "path": "data/mot17-05/img1/000008.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000008.jpg",
+   "sha256": "353bf54138eb07826ede8cc82142c4c5adf80fc4d6ceae4af95a81c38299c41a",
+   "bytes": 37359
+  },
+  {
+   "path": "data/mot17-05/img1/000009.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000009.jpg",
+   "sha256": "385c2cc5fdb792d672c66855cf6b9780fbf680044afbea46f122a727fd6633ee",
+   "bytes": 37586
+  },
+  {
+   "path": "data/mot17-05/img1/000010.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000010.jpg",
+   "sha256": "fbb29fe6df59b32614b249e6c99854d1c06fdc851dd4a5868d7716cec2e02564",
+   "bytes": 37977
+  },
+  {
+   "path": "data/mot17-05/img1/000011.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000011.jpg",
+   "sha256": "3ac1b6ad5a9e24bb182da4d355306e17814c44280cde9fa94166691ad6e7a0fc",
+   "bytes": 37865
+  },
+  {
+   "path": "data/mot17-05/img1/000012.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000012.jpg",
+   "sha256": "adc14657a314703da3e47bc2631cf0eb9586a4b55b835039375bcb2de235b0d0",
+   "bytes": 38327
+  },
+  {
+   "path": "data/mot17-05/img1/000013.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000013.jpg",
+   "sha256": "fd80d0400016f438bbfb758a7eb88dc61fa51bfb701ace0105502e93c4e743e2",
+   "bytes": 38617
+  },
+  {
+   "path": "data/mot17-05/img1/000014.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000014.jpg",
+   "sha256": "007d545002f6e18db73e5ac86c16438c9897cb995dd2a050e43c10ae1b6ddf5d",
+   "bytes": 39101
+  },
+  {
+   "path": "data/mot17-05/img1/000015.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000015.jpg",
+   "sha256": "bee973c7597e12a0883e03d75ac4887f29d605ae4b4e98583d76d3fcf7afb6c0",
+   "bytes": 39613
+  },
+  {
+   "path": "data/mot17-05/img1/000016.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000016.jpg",
+   "sha256": "c95f90394ba2441c21be216922acd0280ce1c2531396019fcf7e9802a6095253",
+   "bytes": 39530
+  },
+  {
+   "path": "data/mot17-05/img1/000017.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000017.jpg",
+   "sha256": "9bc13fd0bc93465afb320487039f81cc6dd8433bcc632c924f0d9d460125c56d",
+   "bytes": 39503
+  },
+  {
+   "path": "data/mot17-05/img1/000018.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000018.jpg",
+   "sha256": "571400114449d080c9ce3be6037bd537442b125303bffee20cc64e422db6303e",
+   "bytes": 39526
+  },
+  {
+   "path": "data/mot17-05/img1/000019.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000019.jpg",
+   "sha256": "045c4ea57a46fd8c30ac0a3a5e535532dcaf1df6d9d2cdc82eb81702736a56cf",
+   "bytes": 39006
+  },
+  {
+   "path": "data/mot17-05/img1/000020.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000020.jpg",
+   "sha256": "fbea87ffa77863a4026826dd593659ab7f579b4c15c8ea4da76358624c825aed",
+   "bytes": 38599
+  },
+  {
+   "path": "data/mot17-05/img1/000021.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000021.jpg",
+   "sha256": "3db10378c94499fe9f16378125da952cb6dee4f91d23dcf4a3a56cb2d09cb0ec",
+   "bytes": 38255
+  },
+  {
+   "path": "data/mot17-05/img1/000022.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000022.jpg",
+   "sha256": "1b08ee4bb27f669b086b7204713d293cdfcb1b467ce6d1f8c49ea1797846950b",
+   "bytes": 37950
+  },
+  {
+   "path": "data/mot17-05/img1/000023.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000023.jpg",
+   "sha256": "e95bc79a459199dea3783491d0eddeaf5a45267ca922366359d9c4824baa3812",
+   "bytes": 38012
+  },
+  {
+   "path": "data/mot17-05/img1/000024.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000024.jpg",
+   "sha256": "70ca7447889303689b69540d13a809e52700c27154f2d0481bdac37d025c8c16",
+   "bytes": 37783
+  },
+  {
+   "path": "data/mot17-05/img1/000025.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000025.jpg",
+   "sha256": "7eba44f42c79176aaf09f34319f800b8d6ba5f97f52b00a73e83ddd0b96be76c",
+   "bytes": 37533
+  },
+  {
+   "path": "data/mot17-05/img1/000026.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000026.jpg",
+   "sha256": "f449400180032660807715fa9330fa2e81c284927a5f8c74eaf8d6a79f5003c2",
+   "bytes": 37892
+  },
+  {
+   "path": "data/mot17-05/img1/000027.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000027.jpg",
+   "sha256": "f637fceabbab18a71728785c9cadaa33027e393692239562ff209cac85d154fa",
+   "bytes": 37653
+  },
+  {
+   "path": "data/mot17-05/img1/000028.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000028.jpg",
+   "sha256": "c970d3864f7e7a6af011f59ccdc3c1858bc68a068768a579ad60cf5cdb7a3375",
+   "bytes": 37820
+  },
+  {
+   "path": "data/mot17-05/img1/000029.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000029.jpg",
+   "sha256": "170096939885c1d6b729e2461305b9a47d83052b9665541ee3d84c2bfc53e0b4",
+   "bytes": 37935
+  },
+  {
+   "path": "data/mot17-05/img1/000030.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000030.jpg",
+   "sha256": "493f79580b88803270375da6a602b0a25659a8fd64f7ed7ec50326d0ad1ae984",
+   "bytes": 37566
+  },
+  {
+   "path": "data/mot17-05/img1/000031.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000031.jpg",
+   "sha256": "03dca292bd7d59b3f882843f412a1e3ef42b005c2bb786b69cf7337aff77865f",
+   "bytes": 37651
+  },
+  {
+   "path": "data/mot17-05/img1/000032.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000032.jpg",
+   "sha256": "468152693b58ec950c5210580b99bb315f4901e3eb19c0c914ba81d1057e110a",
+   "bytes": 38513
+  },
+  {
+   "path": "data/mot17-05/img1/000033.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000033.jpg",
+   "sha256": "cad3a09c8099641a6b6fcef2c3827509e289ab8e7f81bf52accd54bb1677d7dc",
+   "bytes": 38799
+  },
+  {
+   "path": "data/mot17-05/img1/000034.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000034.jpg",
+   "sha256": "b78ba8a62bf51720a3997f45ebb87e47bd2171005efec57b6c20ef7a0c809cb3",
+   "bytes": 38585
+  },
+  {
+   "path": "data/mot17-05/img1/000035.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000035.jpg",
+   "sha256": "ce8c1ade0e7a1197937d235a54cff59593b36737179ca956dcf2f8dfe14e5ab4",
+   "bytes": 39219
+  },
+  {
+   "path": "data/mot17-05/img1/000036.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000036.jpg",
+   "sha256": "152ada0fb3cff022c567409586dc28eb4265267e73cf1ecf93abdc652474c7be",
+   "bytes": 39857
+  },
+  {
+   "path": "data/mot17-05/img1/000037.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000037.jpg",
+   "sha256": "289e1a7b0339feac5468ee8a4506c63e1a4f7207623969a9e6469017c9f952cd",
+   "bytes": 40044
+  },
+  {
+   "path": "data/mot17-05/img1/000038.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000038.jpg",
+   "sha256": "8330e22c2dad9bb734565f2a1b283c7f78b5b38399d295c1bef68c37efc6a743",
+   "bytes": 40120
+  },
+  {
+   "path": "data/mot17-05/img1/000039.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000039.jpg",
+   "sha256": "7fcc58b438f5096a043f33777bdcf2216f90107f3d05a7b3afa5c7f93e2e2a28",
+   "bytes": 40374
+  },
+  {
+   "path": "data/mot17-05/img1/000040.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000040.jpg",
+   "sha256": "047516f97a40992e3376ece5749be18c9510dda8f7096367953756da07056969",
+   "bytes": 40364
+  },
+  {
+   "path": "data/mot17-05/img1/000041.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000041.jpg",
+   "sha256": "99c3cfafb5a498f90f1f1fd09e06a9d6f62d284c97a5ffabc883dca9cbc4aa4f",
+   "bytes": 40257
+  },
+  {
+   "path": "data/mot17-05/img1/000042.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000042.jpg",
+   "sha256": "f1e25fccf8140427c87b9af536e1b13e4a0fddf7990bad7be535e6f53f0f7d07",
+   "bytes": 39767
+  },
+  {
+   "path": "data/mot17-05/img1/000043.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000043.jpg",
+   "sha256": "0b94f0af9c7717891281f14741e16f09caada46eed4f8b9018554cded05fffa4",
+   "bytes": 39281
+  },
+  {
+   "path": "data/mot17-05/img1/000044.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000044.jpg",
+   "sha256": "ba65ea3cf3f61b689e4d43ea06547163999dc729d87432a16cc414bc7e2051bb",
+   "bytes": 38998
+  },
+  {
+   "path": "data/mot17-05/img1/000045.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000045.jpg",
+   "sha256": "41a8076c52750f4cb3222463356ea6cd533d1d614b54d41102e19f60fbc2baa4",
+   "bytes": 38960
+  },
+  {
+   "path": "data/mot17-05/img1/000046.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000046.jpg",
+   "sha256": "9e8d4aa8447837a75db963a1a67731cd6009a4e13a0468858645dfde3128c489",
+   "bytes": 38766
+  },
+  {
+   "path": "data/mot17-05/img1/000047.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000047.jpg",
+   "sha256": "0e0f4e0a2bcc79c671e2204628d061ccbdd5a2a0fada2a858656ff14ce7ec102",
+   "bytes": 38800
+  },
+  {
+   "path": "data/mot17-05/img1/000048.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000048.jpg",
+   "sha256": "0ffb83ae03e90fa1e67126477f26a4180bd6cc75b6fe0b1f0c489485aa0fa77c",
+   "bytes": 38649
+  },
+  {
+   "path": "data/mot17-05/img1/000049.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000049.jpg",
+   "sha256": "4c8fbdd5b69a335b1fa448a5a6d0e64f546f7eea6d49fb21a6ae8a2425cc2af4",
+   "bytes": 38699
+  },
+  {
+   "path": "data/mot17-05/img1/000050.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000050.jpg",
+   "sha256": "1efc1e2098db0d3500db7e31ca6c8f9afdfd17883112efb704d9df094f724a7a",
+   "bytes": 39058
+  },
+  {
+   "path": "data/mot17-05/img1/000051.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000051.jpg",
+   "sha256": "125f4a80dbd6b1236827cec142f0efed4ba75e4f77a38f61cb0df2d9d4c75281",
+   "bytes": 38947
+  },
+  {
+   "path": "data/mot17-05/img1/000052.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000052.jpg",
+   "sha256": "d6d916a8be06ac0ae6728544301bdd175ae3f693d2e326923ff7a07060a457df",
+   "bytes": 38374
+  },
+  {
+   "path": "data/mot17-05/img1/000053.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000053.jpg",
+   "sha256": "f9ae991ec015b5035981399ad0fcc82be579ed94527156f8335fe57a44022427",
+   "bytes": 37625
+  },
+  {
+   "path": "data/mot17-05/img1/000054.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000054.jpg",
+   "sha256": "b24969064d138745fa5dd634e3011f05080dec759c39c0ba8b9a643f79f72f01",
+   "bytes": 36883
+  },
+  {
+   "path": "data/mot17-05/img1/000055.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000055.jpg",
+   "sha256": "ad6fbe5d3906e4f93737d6c2be37c950d723175ce27c7ccca56333a428c9efa5",
+   "bytes": 36368
+  },
+  {
+   "path": "data/mot17-05/img1/000056.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000056.jpg",
+   "sha256": "b005aec555e1b5313885259c168acf478c2a84dceac0ac82cf392d0900d8ec0f",
+   "bytes": 36197
+  },
+  {
+   "path": "data/mot17-05/img1/000057.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000057.jpg",
+   "sha256": "1b886d95cb613c1b2a9aa7af4471bd09264ee597b4229752dc3736258738e3d1",
+   "bytes": 35276
+  },
+  {
+   "path": "data/mot17-05/img1/000058.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000058.jpg",
+   "sha256": "1e6d7f4735c018ab4965185b35ff8ef05c6400a291cbf12f409da3c1c758accb",
+   "bytes": 34972
+  },
+  {
+   "path": "data/mot17-05/img1/000059.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000059.jpg",
+   "sha256": "03d891c06f79e9b3b363d8a73409454962bff5d6ca42ea291c7264da8da2b0ef",
+   "bytes": 34883
+  },
+  {
+   "path": "data/mot17-05/img1/000060.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000060.jpg",
+   "sha256": "d27d4124f9fc5ce9c62489e8cc497ae22f7ee02614104ba6aedd46fa45fbd86c",
+   "bytes": 35314
+  },
+  {
+   "path": "data/mot17-05/img1/000061.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000061.jpg",
+   "sha256": "5b080c0548e6e65fb58881f0bdb4ea09c3973e147fc14e64a38a18112036dc55",
+   "bytes": 34837
+  },
+  {
+   "path": "data/mot17-05/img1/000062.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000062.jpg",
+   "sha256": "19223d87d5e486100fef53cd9e3a91e2d50eedf4dde1b473535a519cecb5f77c",
+   "bytes": 34959
+  },
+  {
+   "path": "data/mot17-05/img1/000063.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000063.jpg",
+   "sha256": "618ffb8651fe98335ed1a7b06334befab6b4576a4b756094e7ae6e1fca63e82d",
+   "bytes": 34941
+  },
+  {
+   "path": "data/mot17-05/img1/000064.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000064.jpg",
+   "sha256": "aeb9e1b0d85534f74eb8df06700c7bb9a1ab25726d94582782e49868311b22a7",
+   "bytes": 35294
+  },
+  {
+   "path": "data/mot17-05/img1/000065.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000065.jpg",
+   "sha256": "4b091b930041fd8799622bdc3611ef48974e543906c020e4ca7064efc04a7ac0",
+   "bytes": 35324
+  },
+  {
+   "path": "data/mot17-05/img1/000066.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000066.jpg",
+   "sha256": "3229a3a45a65beb7a6ed633d8bc81572dc2feae6d011139f71bfc34947e35ecb",
+   "bytes": 35930
+  },
+  {
+   "path": "data/mot17-05/img1/000067.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000067.jpg",
+   "sha256": "75ee14a58e3ba452c4c9bcda97b48ecc243f0ec56c39e9c21c56782ccdb49ec7",
+   "bytes": 36332
+  },
+  {
+   "path": "data/mot17-05/img1/000068.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000068.jpg",
+   "sha256": "4c2b0023a17d104685c5cfc6abd43b78914c81c20e8863644f869a97762afd46",
+   "bytes": 36596
+  },
+  {
+   "path": "data/mot17-05/img1/000069.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000069.jpg",
+   "sha256": "1eec403105c9a95fdace57752e92f6e6276ada68f1bc160d092547a0aabded42",
+   "bytes": 36719
+  },
+  {
+   "path": "data/mot17-05/img1/000070.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000070.jpg",
+   "sha256": "6770d9f0a2061753fc4689f91ad311a091af29c11952a2bfa730464921c0438d",
+   "bytes": 36868
+  },
+  {
+   "path": "data/mot17-05/img1/000071.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000071.jpg",
+   "sha256": "65b90d7b669a55f21a80f4a3840ff2e16b43b2ddc23d122eceac31a0f0f3e096",
+   "bytes": 36816
+  },
+  {
+   "path": "data/mot17-05/img1/000072.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000072.jpg",
+   "sha256": "234ec21cc16ec3a0f6a5aeb140383bd9fa635bf832a34e15934557c354fff3b3",
+   "bytes": 36817
+  },
+  {
+   "path": "data/mot17-05/img1/000073.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000073.jpg",
+   "sha256": "177bb11ea2bb3ba0ff4744d1d5fbb16f20ecc2ecd5b4fdd9ead5f7beae508d16",
+   "bytes": 36983
+  },
+  {
+   "path": "data/mot17-05/img1/000074.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000074.jpg",
+   "sha256": "5f5c87d6859fe9cae549a8a166e8c27299ecdf23971e1f3fbd72f0d0956d72db",
+   "bytes": 37642
+  },
+  {
+   "path": "data/mot17-05/img1/000075.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000075.jpg",
+   "sha256": "976277dd532cb095816917b4dd8b494ceb2a3f417b21bb4c168a007804147a52",
+   "bytes": 37265
+  },
+  {
+   "path": "data/mot17-05/img1/000076.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000076.jpg",
+   "sha256": "643b46fce2cb7cfa52353b78b8c7e9f43c6f90aeafd4190f8a1faa6fd289ef96",
+   "bytes": 37003
+  },
+  {
+   "path": "data/mot17-05/img1/000077.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000077.jpg",
+   "sha256": "1836d51d95595b09b538915050610f50dfdfce6362eff96c3f3e2433c7ca9924",
+   "bytes": 36566
+  },
+  {
+   "path": "data/mot17-05/img1/000078.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000078.jpg",
+   "sha256": "9c0d8d1fcee6c0507628db9b2262263a094b4497aebff4fec01eb95bb63995b4",
+   "bytes": 36732
+  },
+  {
+   "path": "data/mot17-05/img1/000079.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000079.jpg",
+   "sha256": "d6122a36d0fdb609162f9c26880639655da583fdc0dd3d2a85e029cabeb17ddf",
+   "bytes": 36610
+  },
+  {
+   "path": "data/mot17-05/img1/000080.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000080.jpg",
+   "sha256": "0366cd7205facde2062e282d23b1eeddb1a5016db242993c438a0497984b858b",
+   "bytes": 36440
+  },
+  {
+   "path": "data/mot17-05/img1/000081.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000081.jpg",
+   "sha256": "69495f37f1e5097598635279840d9bac025093e305fcfc12eb714bc59407e79a",
+   "bytes": 36022
+  },
+  {
+   "path": "data/mot17-05/img1/000082.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000082.jpg",
+   "sha256": "71b7fd1811be2f7cb759b21a71df20e264554c7ef7dfb968d940d2e3436f5023",
+   "bytes": 36306
+  },
+  {
+   "path": "data/mot17-05/img1/000083.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000083.jpg",
+   "sha256": "7ab210ca351b8a1ee39332067c67fab70f94ca65ab5fbbb4f6c198b56eb3f184",
+   "bytes": 36594
+  },
+  {
+   "path": "data/mot17-05/img1/000084.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000084.jpg",
+   "sha256": "663ff7e2c47b63c0b44866079f8a690581dc7cbce9c10b7669cfb709955b833f",
+   "bytes": 36005
+  },
+  {
+   "path": "data/mot17-05/img1/000085.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000085.jpg",
+   "sha256": "1542e2ea16ac80cebf5eff7fc2d3fde9669a34ec564c8723603c70255f14843e",
+   "bytes": 36143
+  },
+  {
+   "path": "data/mot17-05/img1/000086.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000086.jpg",
+   "sha256": "8533a6adf79dcb3ea09d67c0a1632219440972ee19d073948dd13f8765974305",
+   "bytes": 36483
+  },
+  {
+   "path": "data/mot17-05/img1/000087.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000087.jpg",
+   "sha256": "778c9e53271deac8c55233238e772e6e2c5b1f2c96750f75481ae07aaecda196",
+   "bytes": 36726
+  },
+  {
+   "path": "data/mot17-05/img1/000088.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000088.jpg",
+   "sha256": "1a073670e47704dbe8dbccc18f0e458dab544a774caaca1a8d3b3effe052bec9",
+   "bytes": 36742
+  },
+  {
+   "path": "data/mot17-05/img1/000089.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000089.jpg",
+   "sha256": "dfbc435ed1676dcf780d7a8a7acc548ff2bce6b8ee2a37d18afbcfe287a28a17",
+   "bytes": 36662
+  },
+  {
+   "path": "data/mot17-05/img1/000090.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000090.jpg",
+   "sha256": "7870b901c96df1878ba3fd72e0936171113d2cd16d244a6b12bef840b66ac8c3",
+   "bytes": 37393
+  },
+  {
+   "path": "data/mot17-05/img1/000091.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000091.jpg",
+   "sha256": "ee07006f3d2104fe96ea0de7789d377b772493345de8d1d1c6027332a0f8c18d",
+   "bytes": 37574
+  },
+  {
+   "path": "data/mot17-05/img1/000092.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000092.jpg",
+   "sha256": "23f4fc325d397f90c4cca264a4d2cdd0b5b92a990da0875f87ea129e61a4ed33",
+   "bytes": 37930
+  },
+  {
+   "path": "data/mot17-05/img1/000093.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000093.jpg",
+   "sha256": "363dfb8d046193d19b67da6e3d157fbff48ef6a0b78cecc77b3e5bfd594e92bb",
+   "bytes": 38020
+  },
+  {
+   "path": "data/mot17-05/img1/000094.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000094.jpg",
+   "sha256": "a48eac0e49a108d3e21d9db34291da74ca13d699334e9666ffa720f6fe3e2c33",
+   "bytes": 37784
+  },
+  {
+   "path": "data/mot17-05/img1/000095.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000095.jpg",
+   "sha256": "c00bd7812f5412e9a2938554b0bacf33644b791fdf7792b8b52485b3149fcb73",
+   "bytes": 37486
+  },
+  {
+   "path": "data/mot17-05/img1/000096.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000096.jpg",
+   "sha256": "79bc457e98f6c181901301ac7bbb312eb95e91744b7e9e2da3d6fde0be10d18a",
+   "bytes": 37356
+  },
+  {
+   "path": "data/mot17-05/img1/000097.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000097.jpg",
+   "sha256": "2a430909e73cb6c2f4425f91af530f45e43d4a505ded7547810bafb1f54df828",
+   "bytes": 37080
+  },
+  {
+   "path": "data/mot17-05/img1/000098.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000098.jpg",
+   "sha256": "a229c898a7b47ab108b5a8a4e6bfe92d50668b9d303faf7a9fe2f4db70db6d2b",
+   "bytes": 37063
+  },
+  {
+   "path": "data/mot17-05/img1/000099.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000099.jpg",
+   "sha256": "9bcb8906b0fcad649a879a95af19ab71fd9d511c66d1eb9dbcaf337ab22da137",
+   "bytes": 36892
+  },
+  {
+   "path": "data/mot17-05/img1/000100.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000100.jpg",
+   "sha256": "b30c34989ba8d3a17d3a345f525fa5dbb3d65172ef813013de1fd5515e93d6d1",
+   "bytes": 36909
+  },
+  {
+   "path": "data/mot17-05/img1/000101.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000101.jpg",
+   "sha256": "ee073d4a3e617f0d1efa08f348601c485bb62fd8b5950078746e521347385768",
+   "bytes": 36837
+  },
+  {
+   "path": "data/mot17-05/img1/000102.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000102.jpg",
+   "sha256": "125b9f86531a015f7fb2db544a02735f14218ebf6a0b0dca694ba23171654722",
+   "bytes": 36925
+  },
+  {
+   "path": "data/mot17-05/img1/000103.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000103.jpg",
+   "sha256": "3064c16bcb4b3e37cb0fd575a912714b287c5078f77567d10baa0e4a887f1491",
+   "bytes": 36854
+  },
+  {
+   "path": "data/mot17-05/img1/000104.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000104.jpg",
+   "sha256": "1881b4999a731e8e7101aa65e9976c4d0561f6410ce2662a4f9e1021b455ec55",
+   "bytes": 36799
+  },
+  {
+   "path": "data/mot17-05/img1/000105.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000105.jpg",
+   "sha256": "42302f1cf7bdaed488d238208169735cc87b330dfc89a2e581a2b7feec86feb7",
+   "bytes": 36676
+  },
+  {
+   "path": "data/mot17-05/img1/000106.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000106.jpg",
+   "sha256": "4f748261f3d0f16b87d4a76a0763eac15922e30c2d4738391a1c8921f2340a3c",
+   "bytes": 36682
+  },
+  {
+   "path": "data/mot17-05/img1/000107.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000107.jpg",
+   "sha256": "1a0923c073b231b76ca5978f42dec1c22b2544532cae61afd027636d415b8fe1",
+   "bytes": 36954
+  },
+  {
+   "path": "data/mot17-05/img1/000108.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000108.jpg",
+   "sha256": "6a844c08e61f5d6eb80c20a701d5dd5e26865821fefc550957614d6daa513627",
+   "bytes": 37460
+  },
+  {
+   "path": "data/mot17-05/img1/000109.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000109.jpg",
+   "sha256": "20c45f728dfe014bd307cf119460f09ad236db7e24c7747955796bd73375d35c",
+   "bytes": 37298
+  },
+  {
+   "path": "data/mot17-05/img1/000110.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000110.jpg",
+   "sha256": "e14404c49466cd8ca425d90af930aefacde6427cfe4c910edf519e2232ceb5d9",
+   "bytes": 36495
+  },
+  {
+   "path": "data/mot17-05/img1/000111.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000111.jpg",
+   "sha256": "ed5b16640a44d32e463559bd7cc7c04b6d8ba96edbe41cb07507fa3471d44094",
+   "bytes": 35667
+  },
+  {
+   "path": "data/mot17-05/img1/000112.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000112.jpg",
+   "sha256": "204a0cafcfab2b50e3d985848d4939e84e73da387e5549d6fba6e4c5b993c167",
+   "bytes": 35665
+  },
+  {
+   "path": "data/mot17-05/img1/000113.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000113.jpg",
+   "sha256": "c290ded782171c7c2ed44f3e8a8ee5e85c52c8a81c64dd9490539c00f4ae0344",
+   "bytes": 35223
+  },
+  {
+   "path": "data/mot17-05/img1/000114.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000114.jpg",
+   "sha256": "6bc4bead22a8a8f1b4e39850295d3b948541d2380ffce87fc9565761853d9ce4",
+   "bytes": 34359
+  },
+  {
+   "path": "data/mot17-05/img1/000115.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000115.jpg",
+   "sha256": "5414a796300e3b99c197b41de7c47f90ed5438ddaffb8180fc98bdb2a6079a61",
+   "bytes": 34576
+  },
+  {
+   "path": "data/mot17-05/img1/000116.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000116.jpg",
+   "sha256": "b4583a406657e6e30fb819070821c957ea85f9dacac696374ca9eacc220cc8a4",
+   "bytes": 35078
+  },
+  {
+   "path": "data/mot17-05/img1/000117.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000117.jpg",
+   "sha256": "8c0eac29a1240608886b7cdb498af593b1f7fc0b39dbe5bbc8709425f715b559",
+   "bytes": 34671
+  },
+  {
+   "path": "data/mot17-05/img1/000118.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000118.jpg",
+   "sha256": "0f56b2f96797c5dae637823fd6166e324b7e6d02f3009ef99208697fad811613",
+   "bytes": 35188
+  },
+  {
+   "path": "data/mot17-05/img1/000119.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000119.jpg",
+   "sha256": "3bc7e59b63cac65033b9c15ef2312b883882fac6b74c546317c28ae74ffdef91",
+   "bytes": 35930
+  },
+  {
+   "path": "data/mot17-05/img1/000120.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000120.jpg",
+   "sha256": "fce543709f957212e63519b77481438df0f8021b38d42df61be25fd5d99b53e1",
+   "bytes": 35984
+  },
+  {
+   "path": "data/mot17-05/img1/000121.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000121.jpg",
+   "sha256": "859f16b8aad50612a702d48af0a1bd528a200141a0cb12b211508541b2b17360",
+   "bytes": 36353
+  },
+  {
+   "path": "data/mot17-05/img1/000122.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000122.jpg",
+   "sha256": "1aadf2ed7e3c7e925fb2d8a2ac10f6e7f8add37e186087b1461250568b9fbb6d",
+   "bytes": 36851
+  },
+  {
+   "path": "data/mot17-05/img1/000123.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000123.jpg",
+   "sha256": "57230340823d016c7e13cef57b9564261daa2054bac46a7d8bbf50ffb80f85ec",
+   "bytes": 37094
+  },
+  {
+   "path": "data/mot17-05/img1/000124.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000124.jpg",
+   "sha256": "8abdc5e960aeb05bc2e01c73d0cd198ae878c7116b68f505cc235be84f12d4cb",
+   "bytes": 37481
+  },
+  {
+   "path": "data/mot17-05/img1/000125.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000125.jpg",
+   "sha256": "ebdf9c4f4e02164b7fb0683c1f14bf8d42068e0f59959f476a5121634f5fa054",
+   "bytes": 37658
+  },
+  {
+   "path": "data/mot17-05/img1/000126.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000126.jpg",
+   "sha256": "71c58b85fe174f7839e5941f931d5cd2f6dfd207007cf5b3cddfbf507dc0c329",
+   "bytes": 37781
+  },
+  {
+   "path": "data/mot17-05/img1/000127.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000127.jpg",
+   "sha256": "53155a5988684b95f336ae48109aa5b23764184a23c3531b1e3cfe21bc34891f",
+   "bytes": 37838
+  },
+  {
+   "path": "data/mot17-05/img1/000128.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000128.jpg",
+   "sha256": "444b3c192489e3072b539ec05e06ca80fd48b389378878a54c20d801dae42b75",
+   "bytes": 37777
+  },
+  {
+   "path": "data/mot17-05/img1/000129.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000129.jpg",
+   "sha256": "e11ce577f7c2ea310d84ad5601ad9cad2f4ebca66a609196be7d264abba181d5",
+   "bytes": 37834
+  },
+  {
+   "path": "data/mot17-05/img1/000130.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000130.jpg",
+   "sha256": "38b0e3711784f774b83fc568b64990259682161a65eaa1456e2e4736d2643e10",
+   "bytes": 37818
+  },
+  {
+   "path": "data/mot17-05/img1/000131.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000131.jpg",
+   "sha256": "c03f86155e4ece647a86c9c78cb05469e037c7211fd690a2138d51066ebfb0b7",
+   "bytes": 37786
+  },
+  {
+   "path": "data/mot17-05/img1/000132.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000132.jpg",
+   "sha256": "3896dc0f6fc93e0ed12459001ee348f88f2a10c6143765891c7f30dc391d26c4",
+   "bytes": 37667
+  },
+  {
+   "path": "data/mot17-05/img1/000133.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000133.jpg",
+   "sha256": "60d18c025854a1d2e76461cbcab3726024c0907207247776cb25f9edc1af9e5e",
+   "bytes": 37658
+  },
+  {
+   "path": "data/mot17-05/img1/000134.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000134.jpg",
+   "sha256": "bd05e822227cb02863454a7bb76f826b21c8061e837903ba1d9d06b2bed5bbd5",
+   "bytes": 37565
+  },
+  {
+   "path": "data/mot17-05/img1/000135.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000135.jpg",
+   "sha256": "df2517fcb065b5d5c1536410239f8ca318a0644cce2b938a8b6ee6a02cf72a63",
+   "bytes": 37451
+  },
+  {
+   "path": "data/mot17-05/img1/000136.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000136.jpg",
+   "sha256": "80a2a733e9c88b997bdebfd14b77474376fa8c41b9acc8bab102cfde993848a0",
+   "bytes": 37307
+  },
+  {
+   "path": "data/mot17-05/img1/000137.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000137.jpg",
+   "sha256": "56001e4164ca781cc11380d6e5655fb233e4448fde99cc14a1ac18f7188a088a",
+   "bytes": 37255
+  },
+  {
+   "path": "data/mot17-05/img1/000138.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000138.jpg",
+   "sha256": "04c0c58d65effe2ee14e757c98144fb3d58b8fa8856a1ca15562857e1ef0de4e",
+   "bytes": 37241
+  },
+  {
+   "path": "data/mot17-05/img1/000139.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000139.jpg",
+   "sha256": "ce4e79a635ef6b058e270753de7bb0375b36a8a9836a4bf4490445ae3d4b3408",
+   "bytes": 37240
+  },
+  {
+   "path": "data/mot17-05/img1/000140.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000140.jpg",
+   "sha256": "41e29916fc5d991f214eba8cf32f29a6478a3fc79f09fd3d3cbbde4a330e8121",
+   "bytes": 37134
+  },
+  {
+   "path": "data/mot17-05/img1/000141.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000141.jpg",
+   "sha256": "286ec96042edd01c946bf4969cba2217f0731a69ad33f8a2f103353ee527e3a9",
+   "bytes": 37081
+  },
+  {
+   "path": "data/mot17-05/img1/000142.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000142.jpg",
+   "sha256": "8ac7c4fe728f1125fb45cce3f61628eeab1309e01463af2cd6292a04d33c31da",
+   "bytes": 37031
+  },
+  {
+   "path": "data/mot17-05/img1/000143.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000143.jpg",
+   "sha256": "db7f0e19c405f759efcd81bc8263099196dab442f742a9185bc953156148456a",
+   "bytes": 36853
+  },
+  {
+   "path": "data/mot17-05/img1/000144.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000144.jpg",
+   "sha256": "5c42753e6714ee8f1013e19a8ecbfbabeb524525cc67163f146b2d308d273d00",
+   "bytes": 36966
+  },
+  {
+   "path": "data/mot17-05/img1/000145.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000145.jpg",
+   "sha256": "961109d340e9bad7fcffec1a32a5feabd311779dc189f39e694dd256abe6a0b9",
+   "bytes": 37134
+  },
+  {
+   "path": "data/mot17-05/img1/000146.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000146.jpg",
+   "sha256": "c64ccbc9e88c78ee77747acf666af49ca49dae9f3c32da0887231ba30a4c0d7f",
+   "bytes": 36577
+  },
+  {
+   "path": "data/mot17-05/img1/000147.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000147.jpg",
+   "sha256": "35cc4118b3fd85cfc1f94665e3f1efdb59f1f700a4d6df88be380572e9c7b2cb",
+   "bytes": 36098
+  },
+  {
+   "path": "data/mot17-05/img1/000148.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000148.jpg",
+   "sha256": "22525dd1dd4118678c62de32804194d3505674afd93d07f92548173a3ea9ba2f",
+   "bytes": 35723
+  },
+  {
+   "path": "data/mot17-05/img1/000149.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000149.jpg",
+   "sha256": "4f44a47081bfaa6f5954a1962db48d324abd32809c5818e6663b1609e0dbc431",
+   "bytes": 35757
+  },
+  {
+   "path": "data/mot17-05/img1/000150.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000150.jpg",
+   "sha256": "72bb6b079abc1ccc340df85dc4d5bb9690f1ca0efc5af403263cf7cc62a5c18d",
+   "bytes": 35669
+  },
+  {
+   "path": "data/mot17-05/img1/000151.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000151.jpg",
+   "sha256": "164f07b6a486819bd9cbb343426dce98e38f81fbf70ae34a24d421aa8c82c2a6",
+   "bytes": 36099
+  },
+  {
+   "path": "data/mot17-05/img1/000152.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000152.jpg",
+   "sha256": "88d1c989f0240a30df25c1d4022d9d3bc156b26b5ad2a9c94b512e9dc44244bb",
+   "bytes": 35953
+  },
+  {
+   "path": "data/mot17-05/img1/000153.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000153.jpg",
+   "sha256": "a66e849df2f0dcd9eefb864c4a577f5386c3ca1aece0a274a99ccdedd166e9ff",
+   "bytes": 35847
+  },
+  {
+   "path": "data/mot17-05/img1/000154.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000154.jpg",
+   "sha256": "9c5cc88a619666e376c32b7b6e4e946fa9d389c9c4b298dbd081bfd21742b627",
+   "bytes": 36044
+  },
+  {
+   "path": "data/mot17-05/img1/000155.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000155.jpg",
+   "sha256": "032e68d18b4d067e2b90742fd61cc6854ca61762f8bbdeca7757c9163efd40de",
+   "bytes": 36239
+  },
+  {
+   "path": "data/mot17-05/img1/000156.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000156.jpg",
+   "sha256": "df3148fe9b70df4fc16d386acdd89a62de74692053e8bd03e641a9818b8da57e",
+   "bytes": 36379
+  },
+  {
+   "path": "data/mot17-05/img1/000157.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000157.jpg",
+   "sha256": "00edcbe5c967114043f9ef3c69dc0bee0984c1f8ebc72c4b54318ee9b7ca12b2",
+   "bytes": 36133
+  },
+  {
+   "path": "data/mot17-05/img1/000158.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000158.jpg",
+   "sha256": "a75ee28d3a43234b3a2a4ef8ff5dd7c32cfd478ca546db72126e76e90dfe347c",
+   "bytes": 36517
+  },
+  {
+   "path": "data/mot17-05/img1/000159.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000159.jpg",
+   "sha256": "f396726caffe69d89a6657ff6aba44e7aaba635d8047f247a1df0aa50a9fca92",
+   "bytes": 36579
+  },
+  {
+   "path": "data/mot17-05/img1/000160.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000160.jpg",
+   "sha256": "07ae131785a74a99fe2a55a317222b45de9b1d00cabc4d0afb739fc28b6a873a",
+   "bytes": 36628
+  },
+  {
+   "path": "data/mot17-05/img1/000161.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000161.jpg",
+   "sha256": "6406989a65d406bdce1e62ec3c32f2bc3f8026b9f4f8e7f77bcf1407e13aaaf9",
+   "bytes": 36535
+  },
+  {
+   "path": "data/mot17-05/img1/000162.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000162.jpg",
+   "sha256": "700d20d754b5203a24bb9436a6bbb262c4522b5aee5714761bbb9e93d462cf10",
+   "bytes": 36219
+  },
+  {
+   "path": "data/mot17-05/img1/000163.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000163.jpg",
+   "sha256": "adcc45d48446b6391c8b7f476196479f2f7c50f2c8418f541991d68ea3048628",
+   "bytes": 36282
+  },
+  {
+   "path": "data/mot17-05/img1/000164.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000164.jpg",
+   "sha256": "6d3aa28ac42f8e79b0110359bf3592778e24f3f49d69abf566682f5300c46bb9",
+   "bytes": 36076
+  },
+  {
+   "path": "data/mot17-05/img1/000165.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000165.jpg",
+   "sha256": "79ac3e1faba145a350ac007e85bc301b6f477371d728b732396064bfcd31fb40",
+   "bytes": 35920
+  },
+  {
+   "path": "data/mot17-05/img1/000166.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000166.jpg",
+   "sha256": "d07b2ab6a59389487304968791ef1e7f18081aaa83b60eebad623fe3cc7c79b1",
+   "bytes": 35808
+  },
+  {
+   "path": "data/mot17-05/img1/000167.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000167.jpg",
+   "sha256": "8b968592f6a024ae913d21f91f41b21309d635e3407d28b791e3e98fcfb850fc",
+   "bytes": 35687
+  },
+  {
+   "path": "data/mot17-05/img1/000168.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000168.jpg",
+   "sha256": "da6120f781afe5d698fe0b12495b52adb54f56f07171100e7b2da8fa0269ac5a",
+   "bytes": 35579
+  },
+  {
+   "path": "data/mot17-05/img1/000169.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000169.jpg",
+   "sha256": "10e3760f519f2cc72ac28b372eed86b1f744d30e4990201ad40bbd5f5f2dd579",
+   "bytes": 35664
+  },
+  {
+   "path": "data/mot17-05/img1/000170.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000170.jpg",
+   "sha256": "b82508d2d5406b9cb4b7267b1d0e7e41faaa856251708735056766816fc7ccf8",
+   "bytes": 35892
+  },
+  {
+   "path": "data/mot17-05/img1/000171.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000171.jpg",
+   "sha256": "c967ce65ab754458ed022984703ba604176309c7ac7e5d2f65e4ae88962a75cd",
+   "bytes": 35390
+  },
+  {
+   "path": "data/mot17-05/img1/000172.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000172.jpg",
+   "sha256": "4adc176c62d709f69063be00235aa4644f5d71b18147ae6237d29ab05d355a12",
+   "bytes": 35065
+  },
+  {
+   "path": "data/mot17-05/img1/000173.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000173.jpg",
+   "sha256": "7aee00d3e24c998fa648bc4fffd19e93fc5efc68f3c056a92cadf66025980c89",
+   "bytes": 33719
+  },
+  {
+   "path": "data/mot17-05/img1/000174.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000174.jpg",
+   "sha256": "24bf3fa03c2374c77cc839ee339cda6ba0c0f1f95d7f7e54f35b545fcd8a40cd",
+   "bytes": 32863
+  },
+  {
+   "path": "data/mot17-05/img1/000175.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000175.jpg",
+   "sha256": "eaf53c1c342819ce70a28f02e93b8ba221b33a9cc8ceff92f227206ce7387fd6",
+   "bytes": 33264
+  },
+  {
+   "path": "data/mot17-05/img1/000176.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000176.jpg",
+   "sha256": "889d9bd78b759b44e331a9ba20a53ecea80068ee1caa44d1731add15f7f0d669",
+   "bytes": 33243
+  },
+  {
+   "path": "data/mot17-05/img1/000177.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000177.jpg",
+   "sha256": "5f984206efbda6d6708e8d0bc2338b8cf5598442830c0fa51eaecc37fe366341",
+   "bytes": 33594
+  },
+  {
+   "path": "data/mot17-05/img1/000178.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000178.jpg",
+   "sha256": "5e82437a361107d2aadd87c8357070ef1e18a7793192306894ab0921ee2cbb87",
+   "bytes": 34525
+  },
+  {
+   "path": "data/mot17-05/img1/000179.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000179.jpg",
+   "sha256": "dc7970ce647e525373dd0c225ca5a106281dd5e9cd598c40b53654b94aa147e8",
+   "bytes": 34830
+  },
+  {
+   "path": "data/mot17-05/img1/000180.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000180.jpg",
+   "sha256": "56754c1e9be7f621a613e343c043ced7521c1ade267385dc62eea42955345334",
+   "bytes": 34827
+  },
+  {
+   "path": "data/mot17-05/img1/000181.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000181.jpg",
+   "sha256": "8bf446123886e99292d3b1e5867c60149f82c5d0e9bae5504d47a7b5db8a3c85",
+   "bytes": 35191
+  },
+  {
+   "path": "data/mot17-05/img1/000182.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000182.jpg",
+   "sha256": "0f6fb15167a43902484857ceb31e90303f139d1cc8f019efa876b244e9607652",
+   "bytes": 35400
+  },
+  {
+   "path": "data/mot17-05/img1/000183.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000183.jpg",
+   "sha256": "12da805c49ccb3ce721b75caab82144777188996b94a9983805718ee91dea16a",
+   "bytes": 35371
+  },
+  {
+   "path": "data/mot17-05/img1/000184.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000184.jpg",
+   "sha256": "af0e67a0a8a810953eead980a7693c253a71c70eeb8d72a2dade9d62488b50e5",
+   "bytes": 35370
+  },
+  {
+   "path": "data/mot17-05/img1/000185.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000185.jpg",
+   "sha256": "d657d900157bda6d95b0638f83a88ce9537923c6839c650222dbd98f7b851b86",
+   "bytes": 35450
+  },
+  {
+   "path": "data/mot17-05/img1/000186.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000186.jpg",
+   "sha256": "ef44a7ece1b75cead352dcdaa3b028ed53a9f5ba5ea74a2a5479a0d1a580b36a",
+   "bytes": 35429
+  },
+  {
+   "path": "data/mot17-05/img1/000187.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000187.jpg",
+   "sha256": "42f599a4e09929f08b9e6737ece7e278ec0581405a276ea0c3d47d162e6a3726",
+   "bytes": 35355
+  },
+  {
+   "path": "data/mot17-05/img1/000188.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000188.jpg",
+   "sha256": "5a7040d3a5f42de5ab05a81930b60e1239f8c69922e764003137f9b8dba629ad",
+   "bytes": 35369
+  },
+  {
+   "path": "data/mot17-05/img1/000189.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000189.jpg",
+   "sha256": "73ed3b8232441d390b042eedca67a13174144ba113e787fa8460269b1b34e8e6",
+   "bytes": 35347
+  },
+  {
+   "path": "data/mot17-05/img1/000190.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000190.jpg",
+   "sha256": "c159f09c784d5c4bf1732e8a94d415855692fbbbe8402ac861f90371024e4049",
+   "bytes": 35466
+  },
+  {
+   "path": "data/mot17-05/img1/000191.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000191.jpg",
+   "sha256": "1a931babff8b9cc123d4c9b84f05a2a42198c04712d1efa403f961ceca527ac1",
+   "bytes": 35364
+  },
+  {
+   "path": "data/mot17-05/img1/000192.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000192.jpg",
+   "sha256": "87d50cf5a19ab2a17df86bb131b2e85919cf7678643652c2d63ce63865a26345",
+   "bytes": 35295
+  },
+  {
+   "path": "data/mot17-05/img1/000193.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000193.jpg",
+   "sha256": "fd76b8df5685c022cf3cb11b9a34a5e823e5c8bde1845ab6e3a3bcbcd5380d86",
+   "bytes": 35300
+  },
+  {
+   "path": "data/mot17-05/img1/000194.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000194.jpg",
+   "sha256": "4fec50976f9b76709c423aa077176b403082070ee0984948f707a6a5a5f3ee1c",
+   "bytes": 35387
+  },
+  {
+   "path": "data/mot17-05/img1/000195.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000195.jpg",
+   "sha256": "f306763ea260c3519d8111d4d29e80840a41856d9676c93b4f266c9bee3b1c7e",
+   "bytes": 35281
+  },
+  {
+   "path": "data/mot17-05/img1/000196.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000196.jpg",
+   "sha256": "50a75baf594956600256293c004bb23457c42343e5b9edfa795098ff78d5d305",
+   "bytes": 35274
+  },
+  {
+   "path": "data/mot17-05/img1/000197.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000197.jpg",
+   "sha256": "4c054caf1c87bbb655ce6dc738e4307b5dd624baafdbb868209ad8481b62c20b",
+   "bytes": 35204
+  },
+  {
+   "path": "data/mot17-05/img1/000198.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000198.jpg",
+   "sha256": "e3ac519232cc9a03500009cbe4d69e9e2655c5206e52cefacbf68459fbae0ca9",
+   "bytes": 35408
+  },
+  {
+   "path": "data/mot17-05/img1/000199.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000199.jpg",
+   "sha256": "e6fe3ddaa5954574ed04bcf4e61205e4d199496c41f874d6bd8fa7616227a756",
+   "bytes": 35482
+  },
+  {
+   "path": "data/mot17-05/img1/000200.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000200.jpg",
+   "sha256": "5c0096c7486ed24875da6dabd6e68767c2bef01d4df7f53e6416a999c0e45a2e",
+   "bytes": 35553
+  },
+  {
+   "path": "data/mot17-05/img1/000201.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000201.jpg",
+   "sha256": "a37eb52e7db6aad4ea6cbb33115dca6ae7b77ace75220c7e2d211cf978b37a15",
+   "bytes": 35625
+  },
+  {
+   "path": "data/mot17-05/img1/000202.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000202.jpg",
+   "sha256": "38118dc1aa62b6daa641208f57d809d0118ba043c68a527b61fc0738a7b63c25",
+   "bytes": 35797
+  },
+  {
+   "path": "data/mot17-05/img1/000203.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000203.jpg",
+   "sha256": "268a1d4dc2b79530b69a64e4bbf3115451a44f42e24f1742df0f00ceb5b37cc1",
+   "bytes": 35895
+  },
+  {
+   "path": "data/mot17-05/img1/000204.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000204.jpg",
+   "sha256": "778a6cecf2e4598945c703683e7473358ca2bddc7be1a9c2bb9a6ecfa5fa41bd",
+   "bytes": 35931
+  },
+  {
+   "path": "data/mot17-05/img1/000205.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000205.jpg",
+   "sha256": "95e961bb54e80471d3485ef41a67b48a9a641169a3dc7ced6892e0541f4cb136",
+   "bytes": 35965
+  },
+  {
+   "path": "data/mot17-05/img1/000206.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000206.jpg",
+   "sha256": "ffb35f6a8b03efd1c200c353104e50162752db69bbff44708a9a734977779659",
+   "bytes": 35894
+  },
+  {
+   "path": "data/mot17-05/img1/000207.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000207.jpg",
+   "sha256": "47597ad9ffc038e8b08cd4f8bed74087f23dea4291c6522a83f791df0c0a925b",
+   "bytes": 35851
+  },
+  {
+   "path": "data/mot17-05/img1/000208.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000208.jpg",
+   "sha256": "85a493420a5dc3278630ba9e371040037c85e8efe85df54061c2426fdff30edd",
+   "bytes": 35630
+  },
+  {
+   "path": "data/mot17-05/img1/000209.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000209.jpg",
+   "sha256": "a06268ca990de77a4ba1d8a28fa87cbb569e1bd66239d88d5fbc14bf4ac5aa87",
+   "bytes": 35619
+  },
+  {
+   "path": "data/mot17-05/img1/000210.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000210.jpg",
+   "sha256": "79dcb70a1ef27196bb231cf22b3bbe0bf1865701209fe03c1eef8e54c7345df7",
+   "bytes": 35517
+  },
+  {
+   "path": "data/mot17-05/img1/000211.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000211.jpg",
+   "sha256": "77526f40923c1acdb995afac3bf90816730d989feb07eaf3e60f7b2fc90508cc",
+   "bytes": 35353
+  },
+  {
+   "path": "data/mot17-05/img1/000212.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000212.jpg",
+   "sha256": "f73f9da58288e4293c49dc2aacf2aafa69deb3c074a42484ba9dfa63e70b6147",
+   "bytes": 35243
+  },
+  {
+   "path": "data/mot17-05/img1/000213.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000213.jpg",
+   "sha256": "40c6fcac65ba5131d7edc3721997a08abe60508689db08ff6f4aa570244a29cf",
+   "bytes": 35150
+  },
+  {
+   "path": "data/mot17-05/img1/000214.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000214.jpg",
+   "sha256": "fb1df845bdf3435601303c891a36c1e2902b16cf0061c62cfba87228ff11737a",
+   "bytes": 34922
+  },
+  {
+   "path": "data/mot17-05/img1/000215.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000215.jpg",
+   "sha256": "5cbf8a7ed67af8b4a2faf0f6287e09d9d9d1d79d3550dd3535570c43cdfc82d1",
+   "bytes": 35107
+  },
+  {
+   "path": "data/mot17-05/img1/000216.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000216.jpg",
+   "sha256": "e6bd812490fc0e8229c84ae76f9754f5112c1e56c954f82808a4df273a792561",
+   "bytes": 35082
+  },
+  {
+   "path": "data/mot17-05/img1/000217.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000217.jpg",
+   "sha256": "957861bf9ad80bf2626047ae907e84ab3e57073d938973cb54019df1a5cea1d5",
+   "bytes": 35356
+  },
+  {
+   "path": "data/mot17-05/img1/000218.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000218.jpg",
+   "sha256": "879b73a45a8d1b58eabdfec8eea7d065ec1daa652181087e8d3a7d4c7afb72d3",
+   "bytes": 36012
+  },
+  {
+   "path": "data/mot17-05/img1/000219.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000219.jpg",
+   "sha256": "7979d5c0c25b1ff0fe989b7417a59ca7aec00c2220f9c40c5aa80cfa9eb70ecc",
+   "bytes": 36153
+  },
+  {
+   "path": "data/mot17-05/img1/000220.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000220.jpg",
+   "sha256": "b25a089e25bc40e8afcc28cf6f20fbcf368280b4481ddbac5f71d41416850a63",
+   "bytes": 36738
+  },
+  {
+   "path": "data/mot17-05/img1/000221.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000221.jpg",
+   "sha256": "ba278cc8e4346d151bb32204803a84e33588eb34e7d35014a38a4bbd9ed3dd06",
+   "bytes": 36799
+  },
+  {
+   "path": "data/mot17-05/img1/000222.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000222.jpg",
+   "sha256": "c2612aeee8e7a4e5e8dc520c712e5ab4084bf42fed1d74bc09543d59a633fa27",
+   "bytes": 36976
+  },
+  {
+   "path": "data/mot17-05/img1/000223.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000223.jpg",
+   "sha256": "d0e7744e0a4b7ab88b0cfcb7a2300741972f2783b81fcfaa795e8ca08d28ebc6",
+   "bytes": 36818
+  },
+  {
+   "path": "data/mot17-05/img1/000224.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000224.jpg",
+   "sha256": "23d980b9d0eb5b03c7aec5f5292527f2ef531457a0dbfb2c437f7baae990dad7",
+   "bytes": 37101
+  },
+  {
+   "path": "data/mot17-05/img1/000225.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000225.jpg",
+   "sha256": "91b74be887819aa982d71e975b362578c690f8d4c10d0c70057fe8be467c96d8",
+   "bytes": 37115
+  },
+  {
+   "path": "data/mot17-05/img1/000226.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000226.jpg",
+   "sha256": "2cbd73c44e8488f607511dcf21b63b9f8df83c16fd7ec8416bd549fd3fba54b5",
+   "bytes": 37878
+  },
+  {
+   "path": "data/mot17-05/img1/000227.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000227.jpg",
+   "sha256": "b42c10b979ddad9f3a4be87522c742775a78a702146aced2644a63ef1c8ebfe2",
+   "bytes": 38450
+  },
+  {
+   "path": "data/mot17-05/img1/000228.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000228.jpg",
+   "sha256": "a812f10b112f5df33c0d12e84f941c4f5ad04edef2f4ed3e2c383e4db0c8b4b2",
+   "bytes": 38766
+  },
+  {
+   "path": "data/mot17-05/img1/000229.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000229.jpg",
+   "sha256": "7dade20582133553cf275b0a8cc10f9e7e35ee1450e56e18b0e0524027f5b5d6",
+   "bytes": 39059
+  },
+  {
+   "path": "data/mot17-05/img1/000230.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000230.jpg",
+   "sha256": "7b2a9ad7efc2fece49bdb64a48afd60bfefe990846f58862664fa0a9b2348c67",
+   "bytes": 39254
+  },
+  {
+   "path": "data/mot17-05/img1/000231.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000231.jpg",
+   "sha256": "3aadfe0529f67c5457f26f654efac843fa70809d7bd8f41c727cf85cacbd2263",
+   "bytes": 39420
+  },
+  {
+   "path": "data/mot17-05/img1/000232.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000232.jpg",
+   "sha256": "a1843adc8f3711195ac1a951dae2d5e58542cae9361b6dcc16c6c59ea2ca5a0d",
+   "bytes": 39805
+  },
+  {
+   "path": "data/mot17-05/img1/000233.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000233.jpg",
+   "sha256": "a01fdbaea36ef454a4c2eb5aaece43638dab57941db97f36053b0dab842e232e",
+   "bytes": 40272
+  },
+  {
+   "path": "data/mot17-05/img1/000234.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000234.jpg",
+   "sha256": "d80c6c5329c7799e132a5edc4b2463ef09b3bfef2b4068d85e00bec8e9c4c3fa",
+   "bytes": 40297
+  },
+  {
+   "path": "data/mot17-05/img1/000235.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000235.jpg",
+   "sha256": "3c4ebd935d15bcb5ed9e05f445b57ef83be0d531876359d65f3fe836721bc4bf",
+   "bytes": 40109
+  },
+  {
+   "path": "data/mot17-05/img1/000236.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000236.jpg",
+   "sha256": "dba742ab2934be41347dc31915bce6197b362ef0d68021754e6692df93b3f8f6",
+   "bytes": 40272
+  },
+  {
+   "path": "data/mot17-05/img1/000237.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000237.jpg",
+   "sha256": "ac1e6403d5122bd9c1aa66fadedff91fba284f5d4f0e49108f5a8cd17e7cd691",
+   "bytes": 40652
+  },
+  {
+   "path": "data/mot17-05/img1/000238.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000238.jpg",
+   "sha256": "f91e9404a5ca8c8ac55b1a536dfa8f6be72c046c0cab148d548f662caf2469ac",
+   "bytes": 40679
+  },
+  {
+   "path": "data/mot17-05/img1/000239.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000239.jpg",
+   "sha256": "19df333c1900ad33733e44871763183d5d8d462a659c2e2654f72ab9be2a0331",
+   "bytes": 40849
+  },
+  {
+   "path": "data/mot17-05/img1/000240.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000240.jpg",
+   "sha256": "5a793c6a25b1268556ef53ac054d7e86bd8742cc67738601de5588bc5d337af5",
+   "bytes": 41110
+  },
+  {
+   "path": "data/mot17-05/img1/000241.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000241.jpg",
+   "sha256": "b04f8785e537f45da9b89e936946d1cee321c4bd3a466881d9a65ca34f04e586",
+   "bytes": 40843
+  },
+  {
+   "path": "data/mot17-05/img1/000242.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000242.jpg",
+   "sha256": "a7a4ada5d4cea5598c248bd8b95cd4aeafb37b74b22713ce813d63d780e44a6c",
+   "bytes": 40742
+  },
+  {
+   "path": "data/mot17-05/img1/000243.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000243.jpg",
+   "sha256": "2417825755f93d2ae0b8b4b950d2e62d992d4a8aa735f98923bd8e77dd470885",
+   "bytes": 40561
+  },
+  {
+   "path": "data/mot17-05/img1/000244.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000244.jpg",
+   "sha256": "9021e693f3b708779854fdb33bdaf82e3c6c22dcdf3649b29f1b8c36a3c92605",
+   "bytes": 40087
+  },
+  {
+   "path": "data/mot17-05/img1/000245.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000245.jpg",
+   "sha256": "31dc82319448005f5d62efc555cf2d735fb9e5be82529a32a6514e85d842b5ca",
+   "bytes": 40040
+  },
+  {
+   "path": "data/mot17-05/img1/000246.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000246.jpg",
+   "sha256": "20be7d9045ee1cbc59d82a6920bf6f92c851e06f4e9909b88784ea209aac00a7",
+   "bytes": 39981
+  },
+  {
+   "path": "data/mot17-05/img1/000247.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000247.jpg",
+   "sha256": "63e111a88b46508d20e55d884d9c2b8e4a6371ee6debe7e2539a11bbc960951b",
+   "bytes": 40008
+  },
+  {
+   "path": "data/mot17-05/img1/000248.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000248.jpg",
+   "sha256": "1971637637f07998667b3b44ed45a5e6413292f128c3dc690fb65f5f5096a374",
+   "bytes": 40367
+  },
+  {
+   "path": "data/mot17-05/img1/000249.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000249.jpg",
+   "sha256": "a7df4ed2367d8873b7283294784ad55d695971a4f22807474a3e2b45c1a75e06",
+   "bytes": 40230
+  },
+  {
+   "path": "data/mot17-05/img1/000250.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000250.jpg",
+   "sha256": "81cf7eb055dd4078bd49feb0b1fe2c611d81a43702efa0719efa3e165507510d",
+   "bytes": 40190
+  },
+  {
+   "path": "data/mot17-05/img1/000251.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000251.jpg",
+   "sha256": "f605ced64d256faa851fff5d2b7953818d6e83cc47898810582e57b40819dcdc",
+   "bytes": 40072
+  },
+  {
+   "path": "data/mot17-05/img1/000252.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000252.jpg",
+   "sha256": "160b4785cddd8e74ed40721cca52382b822c5daff59de839a082ed8d3952415e",
+   "bytes": 40109
+  },
+  {
+   "path": "data/mot17-05/img1/000253.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000253.jpg",
+   "sha256": "63b98959c75ccc588d51516e632674080e9afd5175401923354d2659973682dc",
+   "bytes": 40530
+  },
+  {
+   "path": "data/mot17-05/img1/000254.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000254.jpg",
+   "sha256": "ce595d52b1410f21410e1bf47e721665b133654ef3a022afdc432b06703b394d",
+   "bytes": 40988
+  },
+  {
+   "path": "data/mot17-05/img1/000255.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000255.jpg",
+   "sha256": "d5bc052ffc9193c6be72c9f3ad15cc9de6ba00e9c86390c9aeb792c8fdcd4227",
+   "bytes": 40936
+  },
+  {
+   "path": "data/mot17-05/img1/000256.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000256.jpg",
+   "sha256": "0a3dde09bf1c0f4c29946efaf38046aca83a099c5893e3abc9cbc57841b6c022",
+   "bytes": 40517
+  },
+  {
+   "path": "data/mot17-05/img1/000257.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000257.jpg",
+   "sha256": "cd95ba7f288b1f41cf8f7b84b7959759cc0525c4de0acb2a3a256cc91276a7c3",
+   "bytes": 40468
+  },
+  {
+   "path": "data/mot17-05/img1/000258.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000258.jpg",
+   "sha256": "200aa8cc57733ce00e32c0f3b0e2b5d539bc7985c0c800ea936600d8f216f0a9",
+   "bytes": 40090
+  },
+  {
+   "path": "data/mot17-05/img1/000259.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000259.jpg",
+   "sha256": "64f6dc8fd85a2c0085491a2131dd2173b8658fe76443b183a6c8adc79dbf91d3",
+   "bytes": 39766
+  },
+  {
+   "path": "data/mot17-05/img1/000260.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000260.jpg",
+   "sha256": "8829c112a11fdb667aa53975bb8e75ab877317d4f6e91eecf058effcb80f3f73",
+   "bytes": 38926
+  },
+  {
+   "path": "data/mot17-05/img1/000261.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000261.jpg",
+   "sha256": "ee930635e1e855db28fcae7d5345f3e0965893adac5fa939bcf13f8666af5837",
+   "bytes": 38543
+  },
+  {
+   "path": "data/mot17-05/img1/000262.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000262.jpg",
+   "sha256": "fe0bfa7291d9de496252ff696f600e09f5015ac0937ad7a0630f0571a91ba928",
+   "bytes": 38290
+  },
+  {
+   "path": "data/mot17-05/img1/000263.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000263.jpg",
+   "sha256": "2157a558b928485df16828b1ed4469c62d7ecdca2be88b7cbf0836b0e00c7098",
+   "bytes": 38070
+  },
+  {
+   "path": "data/mot17-05/img1/000264.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000264.jpg",
+   "sha256": "cbb71e72423fb27a560722e054a99decf504e2a347001eb444e1ab40d4825412",
+   "bytes": 37772
+  },
+  {
+   "path": "data/mot17-05/img1/000265.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000265.jpg",
+   "sha256": "2ab2776f87f8b2e3bc4f368c83e6103eab170486197dab918617fc415f82b4b6",
+   "bytes": 37391
+  },
+  {
+   "path": "data/mot17-05/img1/000266.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000266.jpg",
+   "sha256": "ec8826d24b95be93e821d2471aa432c3e9b32063336454ab64200a3883e2a8e6",
+   "bytes": 37774
+  },
+  {
+   "path": "data/mot17-05/img1/000267.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000267.jpg",
+   "sha256": "c1121a80e1f902d9747fb3bf71066540297d02bc5187cbbda791abcedd342a60",
+   "bytes": 37538
+  },
+  {
+   "path": "data/mot17-05/img1/000268.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000268.jpg",
+   "sha256": "3f73fc6cf3234e238e1cd7d66e91b53c47f44d9db885cc49a8066f8be8581d7a",
+   "bytes": 37886
+  },
+  {
+   "path": "data/mot17-05/img1/000269.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000269.jpg",
+   "sha256": "898aea0bcc21594e7e3994250e392d81f14f30eb9b664255e9ed6974f84b8efd",
+   "bytes": 38220
+  },
+  {
+   "path": "data/mot17-05/img1/000270.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000270.jpg",
+   "sha256": "ed73d2b37d044923e67f11ff17ab776916348287a12603485ec8dc0c4f4e91a9",
+   "bytes": 37678
+  },
+  {
+   "path": "data/mot17-05/img1/000271.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000271.jpg",
+   "sha256": "da308c582ee2a5cac1e2dad1d7e75d163b096206d020f341ca33eed63eaddc80",
+   "bytes": 37361
+  },
+  {
+   "path": "data/mot17-05/img1/000272.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000272.jpg",
+   "sha256": "e315d92c0837b90be2881774a1fb40e359ff46a882ee5a7fd99c70b32895bb72",
+   "bytes": 37321
+  },
+  {
+   "path": "data/mot17-05/img1/000273.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000273.jpg",
+   "sha256": "e9e627c56e96f060d27ec7c5fe6ac3227f15372d60968ff8154b535603a0515a",
+   "bytes": 37543
+  },
+  {
+   "path": "data/mot17-05/img1/000274.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000274.jpg",
+   "sha256": "6018eff79c3583a6dc8ee332141a6fe409ddd8b8bc166185f9dd8f71b9037d7c",
+   "bytes": 38033
+  },
+  {
+   "path": "data/mot17-05/img1/000275.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000275.jpg",
+   "sha256": "123af8d7d75187e67af171dee2a81e13741607ae76e9414c5d20b78b00e7ead7",
+   "bytes": 38254
+  },
+  {
+   "path": "data/mot17-05/img1/000276.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000276.jpg",
+   "sha256": "37ee35969ed65815e138b3633d29075404341b6c6c2bc933b071f95b16949cf2",
+   "bytes": 38670
+  },
+  {
+   "path": "data/mot17-05/img1/000277.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000277.jpg",
+   "sha256": "ec5c41c52f1d60c02c597d38a96f1c374313d02000f10831c1f86c109017984e",
+   "bytes": 38669
+  },
+  {
+   "path": "data/mot17-05/img1/000278.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000278.jpg",
+   "sha256": "c963029d84662d16e3d2e6345cf61fd2f2cb698d0cd304a1c8d66ed354338b9d",
+   "bytes": 38995
+  },
+  {
+   "path": "data/mot17-05/img1/000279.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000279.jpg",
+   "sha256": "8ac88bfbc54a6044c513dde32d74be92c50178384a958d85a49a359813d33b01",
+   "bytes": 39118
+  },
+  {
+   "path": "data/mot17-05/img1/000280.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000280.jpg",
+   "sha256": "9b60c555017498734bf0e3d9f8098e0cccd155d658b288c2ab484f255b4d426b",
+   "bytes": 38863
+  },
+  {
+   "path": "data/mot17-05/img1/000281.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000281.jpg",
+   "sha256": "2b397131a7a7d54c904b51cacc92f2bfe20638e2a93dd631522182a4be2348fe",
+   "bytes": 38809
+  },
+  {
+   "path": "data/mot17-05/img1/000282.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000282.jpg",
+   "sha256": "0954064b93d9cb5805eb31ea00db71eb2135ae9b0c50da4abfb068cfd23dd6f9",
+   "bytes": 39077
+  },
+  {
+   "path": "data/mot17-05/img1/000283.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000283.jpg",
+   "sha256": "c8db7ed16bb89f85d7fc785ac121d1a1a6dbddcb94cadc6f0a16c50223d1054c",
+   "bytes": 38822
+  },
+  {
+   "path": "data/mot17-05/img1/000284.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000284.jpg",
+   "sha256": "7744365d2c46949434042f576f5a3d8813cc0af75db5da1b4df6184a144ee507",
+   "bytes": 38219
+  },
+  {
+   "path": "data/mot17-05/img1/000285.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000285.jpg",
+   "sha256": "c62e8d7b3149449fe0f801c9626285aa0f078126e2945a898ebc073a238fc8bf",
+   "bytes": 37954
+  },
+  {
+   "path": "data/mot17-05/img1/000286.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000286.jpg",
+   "sha256": "f24a34ff11dce443b8167d32ba519191374cb1ce3e803339a394b09f22d6520e",
+   "bytes": 37546
+  },
+  {
+   "path": "data/mot17-05/img1/000287.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000287.jpg",
+   "sha256": "03c493805cea934e10e5d007e613bdfba4d036629cffbe202f952f1710f6fa29",
+   "bytes": 38412
+  },
+  {
+   "path": "data/mot17-05/img1/000288.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000288.jpg",
+   "sha256": "eed9e7483823c07243868690857c07a06756c68eb3c0a53cb77ebb705893b8cc",
+   "bytes": 39589
+  },
+  {
+   "path": "data/mot17-05/img1/000289.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000289.jpg",
+   "sha256": "091ec1fd5bab3d02121c89d3c344548bd98073c34ada593032a8c7c2f8ec583b",
+   "bytes": 40666
+  },
+  {
+   "path": "data/mot17-05/img1/000290.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000290.jpg",
+   "sha256": "975250922044e3ffb1a611b54537197761048bc9ab219b807e346d6726e2521d",
+   "bytes": 41528
+  },
+  {
+   "path": "data/mot17-05/img1/000291.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000291.jpg",
+   "sha256": "0f9db44d1cb07742ca8901e1fc03ef175ebcc86bb4224868946176c2f3b80306",
+   "bytes": 41425
+  },
+  {
+   "path": "data/mot17-05/img1/000292.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000292.jpg",
+   "sha256": "fc95af79a40e2cf43b4312f7b1f3d2b37f0b7eb77d24c2b3e1f25116fe33ec36",
+   "bytes": 41283
+  },
+  {
+   "path": "data/mot17-05/img1/000293.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000293.jpg",
+   "sha256": "7411a9981679e35698f0707bf301bbfc18dd6879e160c55590b5c42e7696a1ea",
+   "bytes": 41278
+  },
+  {
+   "path": "data/mot17-05/img1/000294.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000294.jpg",
+   "sha256": "dbb9773ee44861887db1a1355fb9aa6a89331daa1356e367dfc613a3f65e8f92",
+   "bytes": 41299
+  },
+  {
+   "path": "data/mot17-05/img1/000295.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000295.jpg",
+   "sha256": "a2a8e158e81690d9b074959030f3fab7f1242c5b7c61fadc3eb3090b0babab8a",
+   "bytes": 41738
+  },
+  {
+   "path": "data/mot17-05/img1/000296.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000296.jpg",
+   "sha256": "a6eaf81d3f87863f4e2a1ae80fa8d6ce1eda5d929305ac94f5d75ec381c16922",
+   "bytes": 41665
+  },
+  {
+   "path": "data/mot17-05/img1/000297.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000297.jpg",
+   "sha256": "304229eb5d3e9a0934b9aca8fc49373c39f0c1d2919fc1b3851ca9b48f2952ed",
+   "bytes": 41551
+  },
+  {
+   "path": "data/mot17-05/img1/000298.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000298.jpg",
+   "sha256": "7a26f312f1afec22ae2b00d8774ce94540bec27a1bda88d04b145ab4621f124a",
+   "bytes": 41588
+  },
+  {
+   "path": "data/mot17-05/img1/000299.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000299.jpg",
+   "sha256": "16694be44d83873dd4cde6dfdc46c369d0ee429c504941b081710c93497d2d3f",
+   "bytes": 41553
+  },
+  {
+   "path": "data/mot17-05/img1/000300.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000300.jpg",
+   "sha256": "dd1a563b1c058f3aa85acd3269faa2a77a15f66c49571ca130298bce5f2e6947",
+   "bytes": 41277
+  },
+  {
+   "path": "data/mot17-05/img1/000301.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000301.jpg",
+   "sha256": "53f4a5a50b0fc19cfdfad943690a9467958e9e986e29c2d2dab8ca7485935541",
+   "bytes": 41496
+  },
+  {
+   "path": "data/mot17-05/img1/000302.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000302.jpg",
+   "sha256": "caf07863c746210601a6d87b40568d03df746c7558dab18a1f4ac9c9dc03ce3e",
+   "bytes": 42359
+  },
+  {
+   "path": "data/mot17-05/img1/000303.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000303.jpg",
+   "sha256": "1bf6a2a32c3b257aeffbd47cbb712a2889f4beb21103c604384e215a67857156",
+   "bytes": 42926
+  },
+  {
+   "path": "data/mot17-05/img1/000304.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000304.jpg",
+   "sha256": "8600c33f22fabab2d022ee3e8c839125361c5edfa0c23e7654b1ec7372086b22",
+   "bytes": 42804
+  },
+  {
+   "path": "data/mot17-05/img1/000305.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000305.jpg",
+   "sha256": "928223b209291fc3205e0832e3d52bf399b3ea767c1c40c4cdca070c4b3a1990",
+   "bytes": 42836
+  },
+  {
+   "path": "data/mot17-05/img1/000306.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000306.jpg",
+   "sha256": "2684dee8dd3188fe68fe007bf632dc14342d1c70b25745d188abd412c9ff2288",
+   "bytes": 42243
+  },
+  {
+   "path": "data/mot17-05/img1/000307.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000307.jpg",
+   "sha256": "81f09f6d19ee6b3478256069d4a8fe38df343cb2a29daf3b311b6055dd401fbf",
+   "bytes": 42304
+  },
+  {
+   "path": "data/mot17-05/img1/000308.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000308.jpg",
+   "sha256": "6cb48cf712623f5321b80e2b0d3bbc32e1f4352108cea01859045ccc2ad122aa",
+   "bytes": 42134
+  },
+  {
+   "path": "data/mot17-05/img1/000309.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000309.jpg",
+   "sha256": "a864a7b7f88d92bdbb557f11fab343947699873fd8475042d57c111250f5cb47",
+   "bytes": 41895
+  },
+  {
+   "path": "data/mot17-05/img1/000310.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000310.jpg",
+   "sha256": "76e43b9809bab4e9bdce980c8a081b36988393e68472c9a23cdf71e570a15e88",
+   "bytes": 41216
+  },
+  {
+   "path": "data/mot17-05/img1/000311.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000311.jpg",
+   "sha256": "ac28e50fdb8da59d99cbc115a50203f0af8ddc2fdbed000196abbd539ff5720c",
+   "bytes": 41558
+  },
+  {
+   "path": "data/mot17-05/img1/000312.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000312.jpg",
+   "sha256": "08d7dd69bb3d330f948721094617f605e94edae159589d1c24e0d3573b299b75",
+   "bytes": 40823
+  },
+  {
+   "path": "data/mot17-05/img1/000313.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000313.jpg",
+   "sha256": "6279e6602460fd3505bb4864398aba319251000b756c3b7b41cb3b22ad31ba63",
+   "bytes": 40615
+  },
+  {
+   "path": "data/mot17-05/img1/000314.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000314.jpg",
+   "sha256": "071543cca6bae6bc3b99c921fcc8864075887a5faa0131288b71b7d977828897",
+   "bytes": 40478
+  },
+  {
+   "path": "data/mot17-05/img1/000315.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000315.jpg",
+   "sha256": "2bc1f1f1975b51225f162976600e0193160e8cdb9d71964350f12c804dc9b530",
+   "bytes": 40020
+  },
+  {
+   "path": "data/mot17-05/img1/000316.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000316.jpg",
+   "sha256": "0d6e84647d9a142f09f3e158d1bd2f6a7c450a32d68a99f29419bb2d526eaa6c",
+   "bytes": 39583
+  },
+  {
+   "path": "data/mot17-05/img1/000317.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000317.jpg",
+   "sha256": "a66378d11bc515ddace260729301f872baddda60354a1d13587e03a46a439d53",
+   "bytes": 38999
+  },
+  {
+   "path": "data/mot17-05/img1/000318.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000318.jpg",
+   "sha256": "637e5b3c0ace1a9d4cc377b4a4207c356148d3f70dfb16ed7e5186aba023ca35",
+   "bytes": 38934
+  },
+  {
+   "path": "data/mot17-05/img1/000319.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000319.jpg",
+   "sha256": "feec686c82d6ad0d1365290fbdf82c82ec21b380242055ac7d6f90ac5ad024c0",
+   "bytes": 39184
+  },
+  {
+   "path": "data/mot17-05/img1/000320.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000320.jpg",
+   "sha256": "f3fac64ab9d52d65cecfefce3f04b977a77046583c52c462212be69c69da33c6",
+   "bytes": 39363
+  },
+  {
+   "path": "data/mot17-05/img1/000321.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000321.jpg",
+   "sha256": "44816888e7313ec81b127be94c12627463451d7b4cf70d87b50f8e375007ca1a",
+   "bytes": 39614
+  },
+  {
+   "path": "data/mot17-05/img1/000322.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000322.jpg",
+   "sha256": "e331e9c521d67dff4b91f71a090e38fb9249463e68f777cd614a7e84f26c2d80",
+   "bytes": 40081
+  },
+  {
+   "path": "data/mot17-05/img1/000323.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000323.jpg",
+   "sha256": "13d953d004d42315334179f69fe16d0703d6b0cc4cde2c381a12ebbad58a61f9",
+   "bytes": 39719
+  },
+  {
+   "path": "data/mot17-05/img1/000324.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000324.jpg",
+   "sha256": "d42a8bdd397becf225ee3c2e240e6d0d1657def641de75867982ebc16cada650",
+   "bytes": 39538
+  },
+  {
+   "path": "data/mot17-05/img1/000325.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000325.jpg",
+   "sha256": "0b8e95f7e56050fa1d3cdc3e55030977c0e3cb3a2679cf883a140fac2fbed1cb",
+   "bytes": 39677
+  },
+  {
+   "path": "data/mot17-05/img1/000326.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000326.jpg",
+   "sha256": "973f6114059769fe2ba670136cabaf8bcadca89be36e2acd8282de761c682e81",
+   "bytes": 40097
+  },
+  {
+   "path": "data/mot17-05/img1/000327.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000327.jpg",
+   "sha256": "c40ff5ca3da6d55a5ff78696cf1faaf19e0fd14ed8bef5466c59dbc14b6851a9",
+   "bytes": 40213
+  },
+  {
+   "path": "data/mot17-05/img1/000328.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000328.jpg",
+   "sha256": "7ac6aa5dcb68d787b109d65af0e99302f177d36d4738924ae6724da72b063de4",
+   "bytes": 40326
+  },
+  {
+   "path": "data/mot17-05/img1/000329.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000329.jpg",
+   "sha256": "45d3d99ac6e244ca49057c3e5070e2eb5383d81a5ebd22482f20dd71edd34e03",
+   "bytes": 40032
+  },
+  {
+   "path": "data/mot17-05/img1/000330.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000330.jpg",
+   "sha256": "54297c51d65b6814b6bd8f981972b58bbddecd0560b2deb284e3cf0f5cb8ba3e",
+   "bytes": 39220
+  },
+  {
+   "path": "data/mot17-05/img1/000331.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000331.jpg",
+   "sha256": "c0e05413b83f991b3a6384b24c7413877df345cfa64d9ff75b8b9976949d4fb0",
+   "bytes": 38848
+  },
+  {
+   "path": "data/mot17-05/img1/000332.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000332.jpg",
+   "sha256": "f7cc8f1ce8d732413ab0449c3ea01810160d8cf785cbace6008ab067cca92027",
+   "bytes": 38613
+  },
+  {
+   "path": "data/mot17-05/img1/000333.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000333.jpg",
+   "sha256": "c886d6094443fb222f716e7dbfeb32473a7452eb4820aab9ff85128cb4a891d6",
+   "bytes": 38351
+  },
+  {
+   "path": "data/mot17-05/img1/000334.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000334.jpg",
+   "sha256": "c3caa4a2f68ba847d4c1df8c27ed132762ea93b0a47986a685f006a4e8f02ddd",
+   "bytes": 38358
+  },
+  {
+   "path": "data/mot17-05/img1/000335.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000335.jpg",
+   "sha256": "f5afbb788d7193938452ede9710cba73599e75658d0e26c9f614631b8a8ab1f7",
+   "bytes": 38331
+  },
+  {
+   "path": "data/mot17-05/img1/000336.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000336.jpg",
+   "sha256": "c542419dcdb9078162c07a014a675c57624ea707b029c4279e5f6fc9cb5e9667",
+   "bytes": 38130
+  },
+  {
+   "path": "data/mot17-05/img1/000337.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000337.jpg",
+   "sha256": "69b68317a4eabb6dfe78480c789667445d78a43806dd28259a134d775c0aa815",
+   "bytes": 37879
+  },
+  {
+   "path": "data/mot17-05/img1/000338.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000338.jpg",
+   "sha256": "cb5b168e62d6bc8577cebedabe07a8599b9663760783b72cad3f3c1747e3a31e",
+   "bytes": 37547
+  },
+  {
+   "path": "data/mot17-05/img1/000339.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000339.jpg",
+   "sha256": "ac29fe0f14c70950d6590ffcefcc0444bb5e1bdb7aaff80f9bd2920f0d5597fe",
+   "bytes": 37240
+  },
+  {
+   "path": "data/mot17-05/img1/000340.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000340.jpg",
+   "sha256": "ba8fe47591f7dfb9695d2a25a53f0c055e2b2e0844ada40fca4934b04cef7191",
+   "bytes": 37263
+  },
+  {
+   "path": "data/mot17-05/img1/000341.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000341.jpg",
+   "sha256": "998c0fbaaab13427c462fe07be6215fe4087f952dc344a8f55c632e481e138bb",
+   "bytes": 37440
+  },
+  {
+   "path": "data/mot17-05/img1/000342.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000342.jpg",
+   "sha256": "c2452086d0f9e2ec4bf2b3993941b67dc892d6f3170a240fe6e878f16d4824e2",
+   "bytes": 37443
+  },
+  {
+   "path": "data/mot17-05/img1/000343.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000343.jpg",
+   "sha256": "c35035f60ff941b56dd75974cfc107ea604993df7eab4f8c74d25c8084043794",
+   "bytes": 38026
+  },
+  {
+   "path": "data/mot17-05/img1/000344.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000344.jpg",
+   "sha256": "e780e27eec84ab453480d3f5efe52fe6e6f40f938926d3ee4b9331b622e824a7",
+   "bytes": 38426
+  },
+  {
+   "path": "data/mot17-05/img1/000345.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000345.jpg",
+   "sha256": "fb2b27082be56c3f5bff72d50ec5d8bfabfc74e05c29ce13e63b4382fc87e1fd",
+   "bytes": 38810
+  },
+  {
+   "path": "data/mot17-05/img1/000346.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000346.jpg",
+   "sha256": "14a5a9039cf3bdc27b56d85fcffdd7f222e1fe981d90358495e277144bda5ae8",
+   "bytes": 38550
+  },
+  {
+   "path": "data/mot17-05/img1/000347.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000347.jpg",
+   "sha256": "aaae5d484935d126d89c2f08ea9cd2a277dec29fa1b2d45bd86376d1d81ade8c",
+   "bytes": 38308
+  },
+  {
+   "path": "data/mot17-05/img1/000348.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000348.jpg",
+   "sha256": "29ab28cff5682b4ce471921971730ebf4651fc81ad0f5e53f7268bcccb9c7fe9",
+   "bytes": 38150
+  },
+  {
+   "path": "data/mot17-05/img1/000349.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000349.jpg",
+   "sha256": "8dfca91ec6f14dcf9b05b2f1e94e817bfa73f5fe5326f62507d165b337c836b9",
+   "bytes": 38250
+  },
+  {
+   "path": "data/mot17-05/img1/000350.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000350.jpg",
+   "sha256": "457d31da317d0dda920454865a6e36958c4df9ab11f21497955f70c1325f152c",
+   "bytes": 38307
+  },
+  {
+   "path": "data/mot17-05/img1/000351.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000351.jpg",
+   "sha256": "f6018279e3015314bb27feef75578c8b4691c11a81454ebec4f0cec612157661",
+   "bytes": 38462
+  },
+  {
+   "path": "data/mot17-05/img1/000352.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000352.jpg",
+   "sha256": "26b4db9633fadd7fe204ad4dc5205ee311b4ced0df916c94fb90aa3d4a9b5efc",
+   "bytes": 38632
+  },
+  {
+   "path": "data/mot17-05/img1/000353.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000353.jpg",
+   "sha256": "c76db45d80dcb29bcb99f417176106f2c1eb174b94df34fb67d7b99bc73462e6",
+   "bytes": 38947
+  },
+  {
+   "path": "data/mot17-05/img1/000354.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000354.jpg",
+   "sha256": "b9cf4e1ccbf01281a3b5039bf0e93bce3fd93ebbc360c5fd57e8bdc2bee8a752",
+   "bytes": 38713
+  },
+  {
+   "path": "data/mot17-05/img1/000355.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000355.jpg",
+   "sha256": "178f46d9a05908d51deb6c9cd9cd5a77a92a356e23dba9d2b5263f7eddee976c",
+   "bytes": 38883
+  },
+  {
+   "path": "data/mot17-05/img1/000356.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000356.jpg",
+   "sha256": "f7f045d87ee7b7d70d8ca625c99fdaa15d7fbaaeddbd044c12fe741700499fc5",
+   "bytes": 38835
+  },
+  {
+   "path": "data/mot17-05/img1/000357.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000357.jpg",
+   "sha256": "42428c1d9c72bb2e8363236e47a805976ce5d1b04f9c1368711cb58221d5fa6b",
+   "bytes": 38240
+  },
+  {
+   "path": "data/mot17-05/img1/000358.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000358.jpg",
+   "sha256": "30695370da0f4470c78888d9a33f6559bee149a9ad22440f68911e892c090037",
+   "bytes": 38028
+  },
+  {
+   "path": "data/mot17-05/img1/000359.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000359.jpg",
+   "sha256": "c68b43ad82cc8d374396786350b2345bbad8d28c0f43f88e423f765e9caf4061",
+   "bytes": 38057
+  },
+  {
+   "path": "data/mot17-05/img1/000360.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000360.jpg",
+   "sha256": "bf5991214da235a2e8bf1b29b2bdda049ce3b747ca73249f20573acd185302e0",
+   "bytes": 38091
+  },
+  {
+   "path": "data/mot17-05/img1/000361.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000361.jpg",
+   "sha256": "9f36fcd2650eeaf9a7830280f3be0c3e72b13f3d5b7d26fd55183977e86e09f2",
+   "bytes": 37610
+  },
+  {
+   "path": "data/mot17-05/img1/000362.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000362.jpg",
+   "sha256": "87ac9caf5005cb71db92017519a119418621d9d05dddb4eed3d875f73ef3aaa5",
+   "bytes": 37290
+  },
+  {
+   "path": "data/mot17-05/img1/000363.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000363.jpg",
+   "sha256": "74ef979f0f04e1e336227abdd2f7eb3e2081f631350c1939f1c179cedb3269bb",
+   "bytes": 37122
+  },
+  {
+   "path": "data/mot17-05/img1/000364.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000364.jpg",
+   "sha256": "3c01d7f9ef3901c8cca23cffe9c0d03c999afde3f192270843fb554550bc35c8",
+   "bytes": 37120
+  },
+  {
+   "path": "data/mot17-05/img1/000365.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000365.jpg",
+   "sha256": "e0456f608a84784367b3222e8ddbd2f1d59862a87063e6ae310687c7540a402d",
+   "bytes": 37026
+  },
+  {
+   "path": "data/mot17-05/img1/000366.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000366.jpg",
+   "sha256": "101408cff0fe227f99d2f27fbd3ee90c851b8b104f12ea74419027ed63e1dffa",
+   "bytes": 37235
+  },
+  {
+   "path": "data/mot17-05/img1/000367.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000367.jpg",
+   "sha256": "12bdf812d6b449927814dd6d7bc19a2634fee0f738c7cc51fda014e5ce388a2a",
+   "bytes": 37453
+  },
+  {
+   "path": "data/mot17-05/img1/000368.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000368.jpg",
+   "sha256": "c693d4c84e95f40220b348ba71a45a8d7dafaa133c6a6ea5d7bc2653c0df102d",
+   "bytes": 37181
+  },
+  {
+   "path": "data/mot17-05/img1/000369.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000369.jpg",
+   "sha256": "1f5b281431e28251e85c8d0380b4eaba40075b757bad546397ff039b7ec6f50b",
+   "bytes": 37196
+  },
+  {
+   "path": "data/mot17-05/img1/000370.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000370.jpg",
+   "sha256": "7f76b398e7575f455b3a4b3601ea3d6b4fe24b7ee3c9afd779360862904a6616",
+   "bytes": 37343
+  },
+  {
+   "path": "data/mot17-05/img1/000371.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000371.jpg",
+   "sha256": "1c49141831ad9867a1d3581fa7e6b121c90a936728cd774d913163755e65131a",
+   "bytes": 37361
+  },
+  {
+   "path": "data/mot17-05/img1/000372.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000372.jpg",
+   "sha256": "aa16f6697bbe5cd9f25e35fed0fd007d8e0869bbedb9d983cac99466149a3ed4",
+   "bytes": 37433
+  },
+  {
+   "path": "data/mot17-05/img1/000373.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000373.jpg",
+   "sha256": "171a4c344882da9f0a9ce89316cad5e896bbddffe17d9cebfc7648d8ada78db6",
+   "bytes": 37344
+  },
+  {
+   "path": "data/mot17-05/img1/000374.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000374.jpg",
+   "sha256": "dd97e35125c3f9d26787c845e1c15f5eb8c03c2afa4f42d9b5f99c68cba4c41c",
+   "bytes": 37128
+  },
+  {
+   "path": "data/mot17-05/img1/000375.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000375.jpg",
+   "sha256": "1a5c536cb08e4bc3636b96684ba4e0fa97a22bbbece97e9c42961d754e9ba154",
+   "bytes": 36762
+  },
+  {
+   "path": "data/mot17-05/img1/000376.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000376.jpg",
+   "sha256": "33012c218ce2a6fd243c1dd611ce72e9ae35b15239951845eaef7dcea05a3ca2",
+   "bytes": 37007
+  },
+  {
+   "path": "data/mot17-05/img1/000377.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000377.jpg",
+   "sha256": "8d05d3cdc6e3b67f7072930fbbbaf6a67fe093f7d4f9af227dd030e569c3b4e7",
+   "bytes": 37234
+  },
+  {
+   "path": "data/mot17-05/img1/000378.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000378.jpg",
+   "sha256": "d393a32392a724d19fe1ce51a60ed6b93ef2f4867144b46ece712f178995c19a",
+   "bytes": 37761
+  },
+  {
+   "path": "data/mot17-05/img1/000379.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000379.jpg",
+   "sha256": "e4e7bc18164f42ed0152cf774cef094de25c9c00e4530bcabf8e5a903d1f6b1b",
+   "bytes": 38233
+  },
+  {
+   "path": "data/mot17-05/img1/000380.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000380.jpg",
+   "sha256": "c93a81b592be3f3d7d9ee8930172cb3a0eb8b435bb3a2e9038487daf4aa16bc9",
+   "bytes": 38093
+  },
+  {
+   "path": "data/mot17-05/img1/000381.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000381.jpg",
+   "sha256": "22e44a820d2e16f93066412756c08b001addea0ed55226e3fb3073c5b24727c0",
+   "bytes": 38502
+  },
+  {
+   "path": "data/mot17-05/img1/000382.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000382.jpg",
+   "sha256": "4db162d6b6637365b7f30a12a795fff4b82e21071baed2956863170b10da4ab4",
+   "bytes": 38412
+  },
+  {
+   "path": "data/mot17-05/img1/000383.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000383.jpg",
+   "sha256": "278d0964d8d327a305821f5e2adde56dfb1d96cc4ea4b727bb85716c4c36b47b",
+   "bytes": 38452
+  },
+  {
+   "path": "data/mot17-05/img1/000384.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000384.jpg",
+   "sha256": "073943c382630183a8dee0424fb4cf915eb07e59b00433f84333775f2385c9e3",
+   "bytes": 37730
+  },
+  {
+   "path": "data/mot17-05/img1/000385.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000385.jpg",
+   "sha256": "38f83392d0620c47d074815a8c72c07677768e65dc50605bce861fd9048be02a",
+   "bytes": 37395
+  },
+  {
+   "path": "data/mot17-05/img1/000386.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000386.jpg",
+   "sha256": "b0129b587492cd3890ea90e5898f38085795f4069f878b97ec9b0e2a02a70b8a",
+   "bytes": 37588
+  },
+  {
+   "path": "data/mot17-05/img1/000387.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000387.jpg",
+   "sha256": "22a786f9bf37482e2c01c07fc0a47035f1a558040c518357528b27bed835aa4e",
+   "bytes": 37721
+  },
+  {
+   "path": "data/mot17-05/img1/000388.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000388.jpg",
+   "sha256": "d9b10a3b2e627dcbc858527577ff62bd809deebd1b4a0ea8433a30e070a32d3f",
+   "bytes": 37764
+  },
+  {
+   "path": "data/mot17-05/img1/000389.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000389.jpg",
+   "sha256": "f5fb5476295eef644370d42791383448b7583a0ac02ed749c62202ce694e93d6",
+   "bytes": 38138
+  },
+  {
+   "path": "data/mot17-05/img1/000390.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000390.jpg",
+   "sha256": "c497018f47da9f01d94f7a843a581dbc6e5fa3107508dd56577877ce4f8f7325",
+   "bytes": 38117
+  },
+  {
+   "path": "data/mot17-05/img1/000391.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000391.jpg",
+   "sha256": "56859ef1db4b8fbeaba805892c412913bea84a4e88078ed9b7e0bcc2a2a376d6",
+   "bytes": 38123
+  },
+  {
+   "path": "data/mot17-05/img1/000392.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000392.jpg",
+   "sha256": "32020fd2694beb072df1ba7bf47676cb598d4602ab202e09cfa9a688f0bb28d7",
+   "bytes": 38110
+  },
+  {
+   "path": "data/mot17-05/img1/000393.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000393.jpg",
+   "sha256": "5169107ab24782f99709e129c412677477ab4cb56598511bfed9626d13af8329",
+   "bytes": 38546
+  },
+  {
+   "path": "data/mot17-05/img1/000394.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000394.jpg",
+   "sha256": "30d7f021321a8ed6249f8041d49989b1d2abb39e31a12d12b70e588502d0fcc3",
+   "bytes": 38696
+  },
+  {
+   "path": "data/mot17-05/img1/000395.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000395.jpg",
+   "sha256": "c0253d1c45c1ce248fe186e4fe897b6e7d572dca2a3d8214d83c8d35cc51ce57",
+   "bytes": 38815
+  },
+  {
+   "path": "data/mot17-05/img1/000396.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000396.jpg",
+   "sha256": "22219ed9bab4688416b298130f9355f7b33ad4412e30d79ee9c2e0c255f29980",
+   "bytes": 38812
+  },
+  {
+   "path": "data/mot17-05/img1/000397.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000397.jpg",
+   "sha256": "2a160c84904c49684d7d2210bb120c531a47985f6355a28691aeee972ca1e5a9",
+   "bytes": 39058
+  },
+  {
+   "path": "data/mot17-05/img1/000398.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000398.jpg",
+   "sha256": "6b44901f308c3f91999e15b7e1a3ab1f46ab6e054a4a6f32d6c94472f07e58af",
+   "bytes": 38936
+  },
+  {
+   "path": "data/mot17-05/img1/000399.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000399.jpg",
+   "sha256": "cc11eb860ebe6728cf5bc5c7b735aa1e7d6d68e4016501cedfdf95a13174e3e2",
+   "bytes": 38860
+  },
+  {
+   "path": "data/mot17-05/img1/000400.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000400.jpg",
+   "sha256": "d1cebc863729deb3ec42e1e53c402cb01fdaa40135b11af13f297af83ebc74e2",
+   "bytes": 38447
+  },
+  {
+   "path": "data/mot17-05/img1/000401.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000401.jpg",
+   "sha256": "4fc39ecebface02848a95c4882d4e06da187158c2f2ba80dd5b6a4630ef4f202",
+   "bytes": 38525
+  },
+  {
+   "path": "data/mot17-05/img1/000402.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000402.jpg",
+   "sha256": "62161bb6cd5364638859ea13fccf5c5280f37dc8f2ff980d474489e44075e518",
+   "bytes": 38248
+  },
+  {
+   "path": "data/mot17-05/img1/000403.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000403.jpg",
+   "sha256": "8a21f02b1ef573816e0d6ce19b5e51146171e4a0201091167b7aee0fe211029f",
+   "bytes": 38119
+  },
+  {
+   "path": "data/mot17-05/img1/000404.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000404.jpg",
+   "sha256": "b752d9dd4f9cb2c8af2fd77c1b6a364633360bc8fb7ea7b7a347531383a3bef5",
+   "bytes": 37437
+  },
+  {
+   "path": "data/mot17-05/img1/000405.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000405.jpg",
+   "sha256": "c602d5feff9e3ffb617db35f48fdacbc3fefd86443526e062820e1acfe1f7108",
+   "bytes": 37432
+  },
+  {
+   "path": "data/mot17-05/img1/000406.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000406.jpg",
+   "sha256": "41aa0bcc227641d42f97ef395b183dd73b888e0079cdbd7953c36a6b4c644375",
+   "bytes": 37279
+  },
+  {
+   "path": "data/mot17-05/img1/000407.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000407.jpg",
+   "sha256": "a67c11943d49b9601521e6a3b4204356f4b28687cfa7e917df929f42401fc2e3",
+   "bytes": 37164
+  },
+  {
+   "path": "data/mot17-05/img1/000408.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000408.jpg",
+   "sha256": "749489a90b269227c9a45b0853b4ed80f5f2098ee74aa9cbc1934b1ddfc83b62",
+   "bytes": 37058
+  },
+  {
+   "path": "data/mot17-05/img1/000409.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000409.jpg",
+   "sha256": "5bcaadf8f1d64c493a09d67c64964120e0db35a64f2685a9a86543fedf6e8cf5",
+   "bytes": 37183
+  },
+  {
+   "path": "data/mot17-05/img1/000410.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000410.jpg",
+   "sha256": "e61185e3db90f2be570202bf3c64377ae57883d308d02b75d15618b33e5e9989",
+   "bytes": 37058
+  },
+  {
+   "path": "data/mot17-05/img1/000411.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000411.jpg",
+   "sha256": "f7cb4d806d0df790101bc1ac6fac0c39f90b8225b3b9cfc3e0b54555bd4b45af",
+   "bytes": 36961
+  },
+  {
+   "path": "data/mot17-05/img1/000412.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000412.jpg",
+   "sha256": "19a6a6ad466ad1a7e0ca198f4e5443b73d6b185ef06e4bf634e1f33cacfe3db8",
+   "bytes": 36844
+  },
+  {
+   "path": "data/mot17-05/img1/000413.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000413.jpg",
+   "sha256": "0f10c716b1140d4d65ff812545b780d76f08bb387034af6eb05711cdb3153a90",
+   "bytes": 36769
+  },
+  {
+   "path": "data/mot17-05/img1/000414.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000414.jpg",
+   "sha256": "84a19915aba81c3eeafa60526fd886d6b80361fca7e881330f5675775e9212bb",
+   "bytes": 37106
+  },
+  {
+   "path": "data/mot17-05/img1/000415.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000415.jpg",
+   "sha256": "ee0bdf1a6ae57e7b83fdcb6c93cba4aead6ed10280ac9a9dbaf8c4953d4fa301",
+   "bytes": 37178
+  },
+  {
+   "path": "data/mot17-05/img1/000416.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000416.jpg",
+   "sha256": "4bdd8c60eaf467bb39b6615662c52dc5fc10bded8b3aabf8e2553884d7a021a9",
+   "bytes": 37291
+  },
+  {
+   "path": "data/mot17-05/img1/000417.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000417.jpg",
+   "sha256": "bf0933489aa4594c3c12ea05398e8d6c0b35167b78cb5fc68e23c8f878ee9b66",
+   "bytes": 37725
+  },
+  {
+   "path": "data/mot17-05/img1/000418.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000418.jpg",
+   "sha256": "30f19a1eaac0aea514386388849e7953af6134366e116d4de9fcb8e5333248ad",
+   "bytes": 37392
+  },
+  {
+   "path": "data/mot17-05/img1/000419.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000419.jpg",
+   "sha256": "6d7ec3be5d8c2a1ee328b449d9fcc85d713c61c95ff63d235d3b5229ecd26c95",
+   "bytes": 37626
+  },
+  {
+   "path": "data/mot17-05/img1/000420.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000420.jpg",
+   "sha256": "f7780916475232d934c6f454b09995e989b419d84b7b027f730afb9ed76d44cd",
+   "bytes": 37722
+  },
+  {
+   "path": "data/mot17-05/img1/000421.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000421.jpg",
+   "sha256": "2b4f1b664c618dbbc0b1ae6eca024b7689eecbfb4cf7d0dc8f313f060a557d90",
+   "bytes": 37751
+  },
+  {
+   "path": "data/mot17-05/img1/000422.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000422.jpg",
+   "sha256": "008f72acfc60222d000934af21598d75a76a2fe0f47a7ce440e81cf5acda0c85",
+   "bytes": 37709
+  },
+  {
+   "path": "data/mot17-05/img1/000423.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000423.jpg",
+   "sha256": "d35d46c281edaff10a6253151810b3363640310a5a4dd502407b38ea23ca439a",
+   "bytes": 38018
+  },
+  {
+   "path": "data/mot17-05/img1/000424.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000424.jpg",
+   "sha256": "55c7c78ba446eb205362a52203536e243b193c5d222d1608345ac878016e953b",
+   "bytes": 38238
+  },
+  {
+   "path": "data/mot17-05/img1/000425.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000425.jpg",
+   "sha256": "1a6dbcae1344df8f3ab1849ef2a9605ba9202a99003212291592172d090d5a7b",
+   "bytes": 37995
+  },
+  {
+   "path": "data/mot17-05/img1/000426.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000426.jpg",
+   "sha256": "d051ce49c03bba270904d574393002e02c4d61291916f760fcddc9a374435161",
+   "bytes": 37924
+  },
+  {
+   "path": "data/mot17-05/img1/000427.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000427.jpg",
+   "sha256": "e52f39653a69b9bd6e1dd8673e51766e1fff439ef5fd5ce1e73b4222de94dbc6",
+   "bytes": 37998
+  },
+  {
+   "path": "data/mot17-05/img1/000428.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000428.jpg",
+   "sha256": "34bc4008807f8c66a30301624909010b5ca782c0e505f380e8f0ecfe859e824b",
+   "bytes": 38191
+  },
+  {
+   "path": "data/mot17-05/img1/000429.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000429.jpg",
+   "sha256": "7101556824cd89be14cedf8be87dc3baaf19383385c0d5532b77f1d9ad16fe72",
+   "bytes": 38136
+  },
+  {
+   "path": "data/mot17-05/img1/000430.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000430.jpg",
+   "sha256": "6415ca90b9fd30e1ed86cbb2dc0f998831c42ba2f99b06982f79e88d15be5119",
+   "bytes": 37680
+  },
+  {
+   "path": "data/mot17-05/img1/000431.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000431.jpg",
+   "sha256": "2e1b423582ea39eb83ee24a03f7b976f439ef87e6b30abd7706ce7632e4bc740",
+   "bytes": 37087
+  },
+  {
+   "path": "data/mot17-05/img1/000432.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000432.jpg",
+   "sha256": "51a796b34c10267c0b3bcabd422d69651c40058e285d25939dc8a94db5a61a19",
+   "bytes": 36118
+  },
+  {
+   "path": "data/mot17-05/img1/000433.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000433.jpg",
+   "sha256": "39a7d1e68522db0070aebb54a430b2133cbcf551522fd1ff66cf0fd7e499dc13",
+   "bytes": 35283
+  },
+  {
+   "path": "data/mot17-05/img1/000434.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000434.jpg",
+   "sha256": "bae0fa40b412ffd82cc852a2f5103050762020f2964e40391eccb2959a9d8c9a",
+   "bytes": 34323
+  },
+  {
+   "path": "data/mot17-05/img1/000435.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000435.jpg",
+   "sha256": "c3b02668e364fbe312b147c4da2dbe299749cff3f1ebe1efeb7dca75ca289c24",
+   "bytes": 33833
+  },
+  {
+   "path": "data/mot17-05/img1/000436.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000436.jpg",
+   "sha256": "a7d7879d62fbcf99642c27b7312cc8b45e5ff5b5f1b89d74c16fcdd265c91c9b",
+   "bytes": 32824
+  },
+  {
+   "path": "data/mot17-05/img1/000437.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000437.jpg",
+   "sha256": "e7c16da672a2b9a5dee50f163529245af9843279b0eb97323ae40b8ac911ea08",
+   "bytes": 32337
+  },
+  {
+   "path": "data/mot17-05/img1/000438.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000438.jpg",
+   "sha256": "12d7f5e81f17ce9d9f48617cb5f87de7ddbf9451655eecfc47613d36c253b46b",
+   "bytes": 32237
+  },
+  {
+   "path": "data/mot17-05/img1/000439.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000439.jpg",
+   "sha256": "1999bec89370ae0720b6296788ecea4f2ffcb4a94fcce3c0ca600b5116647750",
+   "bytes": 31732
+  },
+  {
+   "path": "data/mot17-05/img1/000440.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000440.jpg",
+   "sha256": "6b415444c9599e1cefbb61a34aaa46fe5ff0f74386f0aefe86fff40eca69a24b",
+   "bytes": 30717
+  },
+  {
+   "path": "data/mot17-05/img1/000441.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000441.jpg",
+   "sha256": "8c0a6e8a2ad0689190c2ba6fd9020bf2c83c05dde381df17c614aa3cf055d61c",
+   "bytes": 28947
+  },
+  {
+   "path": "data/mot17-05/img1/000442.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000442.jpg",
+   "sha256": "18a1244c2fcd571c4610bfe1c47f10df7beeaa6cc9a00eb26a004e747fb6abc0",
+   "bytes": 27778
+  },
+  {
+   "path": "data/mot17-05/img1/000443.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000443.jpg",
+   "sha256": "cca4d610fa3770cdc222f9bad7897184476bdc5db6592c29a152515c6ae7d45c",
+   "bytes": 28825
+  },
+  {
+   "path": "data/mot17-05/img1/000444.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000444.jpg",
+   "sha256": "aba42ea9a448be2353ee71ba862a775e9ae44f16f3c1a8733070a689b0808e06",
+   "bytes": 31517
+  },
+  {
+   "path": "data/mot17-05/img1/000445.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000445.jpg",
+   "sha256": "ecf49b61ce4c4bf4df2c6a42383375a49c4fc1b39ba8dbf36e97f03fd320db8d",
+   "bytes": 33591
+  },
+  {
+   "path": "data/mot17-05/img1/000446.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000446.jpg",
+   "sha256": "576178f7a78334b7f434e873d375b59f71c8a2135bdfb1751716799e9a1d07e3",
+   "bytes": 36033
+  },
+  {
+   "path": "data/mot17-05/img1/000447.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000447.jpg",
+   "sha256": "e77e6d7775d4c5938c51781a29220905609898fd6853342fcc01f3563974934e",
+   "bytes": 36861
+  },
+  {
+   "path": "data/mot17-05/img1/000448.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000448.jpg",
+   "sha256": "abb2970dabfc2916372c665009148e342a87b5537f97dc3820efb07a749b376e",
+   "bytes": 37109
+  },
+  {
+   "path": "data/mot17-05/img1/000449.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000449.jpg",
+   "sha256": "29ff395bd66f191dd108e8fae7e68e496ca02c0a0142382e1abea4ad7fd8b9d0",
+   "bytes": 37372
+  },
+  {
+   "path": "data/mot17-05/img1/000450.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000450.jpg",
+   "sha256": "813d7e406e2cda57065c1530f6f82fb43324a42e14dc3af8ad0b350eee27a1b7",
+   "bytes": 37612
+  },
+  {
+   "path": "data/mot17-05/img1/000451.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000451.jpg",
+   "sha256": "4b2f4b9d4e8d72119118c0338071ca1d3cf56373ac7edb961825f14a1ff03692",
+   "bytes": 37866
+  },
+  {
+   "path": "data/mot17-05/img1/000452.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000452.jpg",
+   "sha256": "7c933478ac3b85bba547913fbf653268f10441a4bf37ec6ea4d5c3270d0919f4",
+   "bytes": 38250
+  },
+  {
+   "path": "data/mot17-05/img1/000453.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000453.jpg",
+   "sha256": "64f8bc4264b2129e7ba2466a11662c7f5a8713bec24ade25773f0520a1d0f44b",
+   "bytes": 37982
+  },
+  {
+   "path": "data/mot17-05/img1/000454.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000454.jpg",
+   "sha256": "57045fc798ba414cacf50ff46c327e6437e41d0ff177e876f5c38ec400369ee7",
+   "bytes": 38091
+  },
+  {
+   "path": "data/mot17-05/img1/000455.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000455.jpg",
+   "sha256": "9c57203d7ce70f56040bbc821867cbcd52f0f044dacd0e0410e4541aa2edcb1b",
+   "bytes": 38123
+  },
+  {
+   "path": "data/mot17-05/img1/000456.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000456.jpg",
+   "sha256": "17202596a1936426bc0a7e03dee06be084bd5ca1ce8c1a7f41976784f5d687d2",
+   "bytes": 38415
+  },
+  {
+   "path": "data/mot17-05/img1/000457.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000457.jpg",
+   "sha256": "4c261d23bd2f0bf395a2df33eff9cb874139eaa5587fc05b07e9745c430c67e0",
+   "bytes": 38919
+  },
+  {
+   "path": "data/mot17-05/img1/000458.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000458.jpg",
+   "sha256": "53bc6b99067a0974e5d41a256ad56051bde2fb9c04c1dfce4c28cc62bfce3417",
+   "bytes": 39277
+  },
+  {
+   "path": "data/mot17-05/img1/000459.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000459.jpg",
+   "sha256": "878f7c8f8f232101f8769d2bf3c7dbca7a6f349955940a5de27543ccf81c4633",
+   "bytes": 39907
+  },
+  {
+   "path": "data/mot17-05/img1/000460.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000460.jpg",
+   "sha256": "a254e7bc15da007b997138e9191bf02f26ebeed68c35c6e4c8cf017b17af6f3c",
+   "bytes": 40020
+  },
+  {
+   "path": "data/mot17-05/img1/000461.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000461.jpg",
+   "sha256": "f8e58d6b7dc18961a22b3f355e5365ed77defb2e155cdb923924e9cfea00c19c",
+   "bytes": 40006
+  },
+  {
+   "path": "data/mot17-05/img1/000462.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000462.jpg",
+   "sha256": "a1a3f968a1e2564ec6e5803cc43071496d35a5a4b4d391d1cab2946097d45de7",
+   "bytes": 39969
+  },
+  {
+   "path": "data/mot17-05/img1/000463.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000463.jpg",
+   "sha256": "519a15dd41027cd7d67a386ccc354bb8572c60cd3839f2ff8cdb115705486825",
+   "bytes": 40758
+  },
+  {
+   "path": "data/mot17-05/img1/000464.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000464.jpg",
+   "sha256": "106a24e499864d335ff5b2ad9ca7410aa9e37a9e5dcfb967c5387a369c461b28",
+   "bytes": 40526
+  },
+  {
+   "path": "data/mot17-05/img1/000465.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000465.jpg",
+   "sha256": "a72c00b30c244408cbbff6c1d90d0bf1d33b60d68e72d09cdacfa8ff03d51c7c",
+   "bytes": 40217
+  },
+  {
+   "path": "data/mot17-05/img1/000466.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000466.jpg",
+   "sha256": "4ed84f295234b43ab70922e1633b595c745efa4aebd781ca6c03a88a4c898a0c",
+   "bytes": 40247
+  },
+  {
+   "path": "data/mot17-05/img1/000467.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000467.jpg",
+   "sha256": "93be7a34c35c8516583ccaa9535332dc4c647718969d401863f338d279e92d34",
+   "bytes": 40275
+  },
+  {
+   "path": "data/mot17-05/img1/000468.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000468.jpg",
+   "sha256": "3488708f99e4317def1c8062af0f6ec89882b392c3f24e16d443038fb99595d9",
+   "bytes": 39898
+  },
+  {
+   "path": "data/mot17-05/img1/000469.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000469.jpg",
+   "sha256": "fd6d2d6fd2f5dd71ab568227ccaea69e4251c27a26c2a3a0eb8cfe3d557c770b",
+   "bytes": 39494
+  },
+  {
+   "path": "data/mot17-05/img1/000470.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000470.jpg",
+   "sha256": "ef895c50213f7859b302e171b63ba264e1d48c29eeed823183439932abb47739",
+   "bytes": 39509
+  },
+  {
+   "path": "data/mot17-05/img1/000471.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000471.jpg",
+   "sha256": "83ff73d48453be57d3e3765b52b8128a88d1f573353c4b3fbe59eac593c3334e",
+   "bytes": 39294
+  },
+  {
+   "path": "data/mot17-05/img1/000472.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000472.jpg",
+   "sha256": "ebb8f0339415f70d47c8afdebb6fb78e52f9dab6b80fddd5dc8dd414703f589e",
+   "bytes": 39307
+  },
+  {
+   "path": "data/mot17-05/img1/000473.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000473.jpg",
+   "sha256": "5e0022e5715f9e9392f5c70a8a0fa65c892d5091ee679a34a7223051bb310ca1",
+   "bytes": 38970
+  },
+  {
+   "path": "data/mot17-05/img1/000474.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000474.jpg",
+   "sha256": "fe46b482e6d30886cfa2f316ca9452a7e727f7067106aa7a53cb683a13d3afe0",
+   "bytes": 39253
+  },
+  {
+   "path": "data/mot17-05/img1/000475.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000475.jpg",
+   "sha256": "59596d98649689cf54416975a2d990cb5b5ba971a34c5185f8035e0c3de5771a",
+   "bytes": 39353
+  },
+  {
+   "path": "data/mot17-05/img1/000476.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000476.jpg",
+   "sha256": "60bb7d8df06f6e7e12e76e7879c5812897635796b8d88d1dcf2f3f7573ed20ac",
+   "bytes": 39660
+  },
+  {
+   "path": "data/mot17-05/img1/000477.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000477.jpg",
+   "sha256": "e78e589e19adf49617fda8591bbc18db82d9443d3f23e1d4b6e64904e6f5e7ae",
+   "bytes": 39920
+  },
+  {
+   "path": "data/mot17-05/img1/000478.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000478.jpg",
+   "sha256": "bfc6cfed4bb713b8855bf92dc17f71c711b6f96a600d25fc3c3e4d8f5a925204",
+   "bytes": 39781
+  },
+  {
+   "path": "data/mot17-05/img1/000479.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000479.jpg",
+   "sha256": "8829f884cc1df3c0904ba13dd21966d6b087b55c2d0a3c48025ea6d9f8521815",
+   "bytes": 39883
+  },
+  {
+   "path": "data/mot17-05/img1/000480.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000480.jpg",
+   "sha256": "0468f246d18f37f65fd68c906eab5e3f92ba4cf107f52e29891aa4b97e0a4b09",
+   "bytes": 40001
+  },
+  {
+   "path": "data/mot17-05/img1/000481.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000481.jpg",
+   "sha256": "5781c9a11aa23a0387ff6f02316210f5dfbc1c6210c37be723110e9beceea9dc",
+   "bytes": 39737
+  },
+  {
+   "path": "data/mot17-05/img1/000482.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000482.jpg",
+   "sha256": "3cae4cf471daee35aba6f5b2e643b3094ab4cd19c828370430c4b137501dc241",
+   "bytes": 39483
+  },
+  {
+   "path": "data/mot17-05/img1/000483.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000483.jpg",
+   "sha256": "fe45abb0641e58a7224e7101bdf117fe0f31c412341f945fa650705aa03ac299",
+   "bytes": 39629
+  },
+  {
+   "path": "data/mot17-05/img1/000484.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000484.jpg",
+   "sha256": "9a38e20a92766e184a0f2d74907e723b6e1e4ffa84ddb317c1d818b69f05e134",
+   "bytes": 39749
+  },
+  {
+   "path": "data/mot17-05/img1/000485.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000485.jpg",
+   "sha256": "f2fd7f5fcbe60ac8c92c354632a2415a7d9c0e52f86ab2c3f2a61e5d1e1dd0a6",
+   "bytes": 39757
+  },
+  {
+   "path": "data/mot17-05/img1/000486.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000486.jpg",
+   "sha256": "6be0269d80f228ffe2344fd4b8c3133c182e7986ba42d5a4b3e3fa3895af201b",
+   "bytes": 39365
+  },
+  {
+   "path": "data/mot17-05/img1/000487.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000487.jpg",
+   "sha256": "f306caa3dc3c8fae469dfabb3bbd577284974b8745918996dcde03a03bedaafa",
+   "bytes": 39210
+  },
+  {
+   "path": "data/mot17-05/img1/000488.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000488.jpg",
+   "sha256": "25856f99f348cf6d6bf0b2b952804db4f6a5ec9e43392411cb3a7792914e9631",
+   "bytes": 39247
+  },
+  {
+   "path": "data/mot17-05/img1/000489.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000489.jpg",
+   "sha256": "21edd9149c0fe946b9dc35f8b1f2cd4d78d7d7d99e17fb4db46f58b5fe74752b",
+   "bytes": 39275
+  },
+  {
+   "path": "data/mot17-05/img1/000490.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000490.jpg",
+   "sha256": "5cc0029490766a692254b5452974145e4deeee98270549af462298ac53819658",
+   "bytes": 38830
+  },
+  {
+   "path": "data/mot17-05/img1/000491.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000491.jpg",
+   "sha256": "40f98f09791b8b65adb93d7b3fc1a6c1d94a31a547baf8601adf8289ad9d21eb",
+   "bytes": 38800
+  },
+  {
+   "path": "data/mot17-05/img1/000492.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000492.jpg",
+   "sha256": "89f6a580937eec3dff211d058988fbc53d0408bc2a0d5f3c39aeb01ffb6aae6d",
+   "bytes": 38303
+  },
+  {
+   "path": "data/mot17-05/img1/000493.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000493.jpg",
+   "sha256": "25816808113cc00d7a03f5a4d4f0ff29157f6682a2b1b854905eaabdbbce4641",
+   "bytes": 38186
+  },
+  {
+   "path": "data/mot17-05/img1/000494.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000494.jpg",
+   "sha256": "f411fc36ea10c56287647029198926465a06222742220537b86f508b50ce426a",
+   "bytes": 38423
+  },
+  {
+   "path": "data/mot17-05/img1/000495.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000495.jpg",
+   "sha256": "0059d9cd569456609f649d753c6724d12820ba46722ed5f214c0d5f66804f3ff",
+   "bytes": 37941
+  },
+  {
+   "path": "data/mot17-05/img1/000496.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000496.jpg",
+   "sha256": "cd02cba5534505afc958661288445bf2505f265709b1db7cb400399655995652",
+   "bytes": 38044
+  },
+  {
+   "path": "data/mot17-05/img1/000497.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000497.jpg",
+   "sha256": "bacded4c654a20e906064a5d80fd56a145401c6f293d357ae433e01e1be385d9",
+   "bytes": 37670
+  },
+  {
+   "path": "data/mot17-05/img1/000498.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000498.jpg",
+   "sha256": "f7fe1ed0e7c0730a29a53237ab35c9f8bc867b63817f4074698d60274f51fdb2",
+   "bytes": 37549
+  },
+  {
+   "path": "data/mot17-05/img1/000499.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000499.jpg",
+   "sha256": "adcf6d456e0c60b83cfe8fadf62bf2e6c102e89f7c1e0ec23e6f18782666946e",
+   "bytes": 36996
+  },
+  {
+   "path": "data/mot17-05/img1/000500.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000500.jpg",
+   "sha256": "2a1efe9a84234ff8be6776f16d8d672202fe2774e47a4e2f074187a2137a4d28",
+   "bytes": 37481
+  },
+  {
+   "path": "data/mot17-05/img1/000501.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000501.jpg",
+   "sha256": "53f39d37cf180643d5c7bb59814820175607830dd1fe2e505eed640d8f5ddfd1",
+   "bytes": 37985
+  },
+  {
+   "path": "data/mot17-05/img1/000502.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000502.jpg",
+   "sha256": "5dfe53bcfbdd486d7c463a4a482b1755b5df52f97c2fbfa0b083b4eeb456f4bf",
+   "bytes": 38562
+  },
+  {
+   "path": "data/mot17-05/img1/000503.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000503.jpg",
+   "sha256": "2e543c123c4932213a77baa3dbd414e8c676b17c65840770775d9dbfdc2a0f40",
+   "bytes": 38753
+  },
+  {
+   "path": "data/mot17-05/img1/000504.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000504.jpg",
+   "sha256": "cb6b4b10b460f667b6d4951a1d9a8807c71aab3c974753caa637d220035e6142",
+   "bytes": 38545
+  },
+  {
+   "path": "data/mot17-05/img1/000505.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000505.jpg",
+   "sha256": "1c0d5a6545be1cf245368bdd3db75930e279cc6beca602a6337a74bc02d0d411",
+   "bytes": 38686
+  },
+  {
+   "path": "data/mot17-05/img1/000506.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000506.jpg",
+   "sha256": "57f59a70e83a5d8d3572d2e6cdf32b98966f3928e4745c0501f6101ef2bd0238",
+   "bytes": 38403
+  },
+  {
+   "path": "data/mot17-05/img1/000507.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000507.jpg",
+   "sha256": "6c268abfdc85c15c088e1e0d0a3f6c8c2859293eb56245f2dcfeeb4860f2afca",
+   "bytes": 38764
+  },
+  {
+   "path": "data/mot17-05/img1/000508.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000508.jpg",
+   "sha256": "88105f9b8c0a2ff091cc575b34506cc5f57a7fe64ef78a9e2dcfe08fb7abdead",
+   "bytes": 38941
+  },
+  {
+   "path": "data/mot17-05/img1/000509.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000509.jpg",
+   "sha256": "1bb30f05104918f9ac95b3cb81de815f48cfa7f95039e4eb0578280ddbacb650",
+   "bytes": 38679
+  },
+  {
+   "path": "data/mot17-05/img1/000510.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000510.jpg",
+   "sha256": "3290bbcfbdc9b6058dfbc8005234d53f55328966f79a6cb087e26041cdb19615",
+   "bytes": 39013
+  },
+  {
+   "path": "data/mot17-05/img1/000511.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000511.jpg",
+   "sha256": "c5e54a5da61ed6cc0393778ffe9a6dfa5d88eff4cb0967f8d4851ba5445da265",
+   "bytes": 38874
+  },
+  {
+   "path": "data/mot17-05/img1/000512.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000512.jpg",
+   "sha256": "fb5100a5241f8d70b457f3a509ad72ffdaafedb7307c37ca8ac020c94b9a8059",
+   "bytes": 39278
+  },
+  {
+   "path": "data/mot17-05/img1/000513.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000513.jpg",
+   "sha256": "4346948e492c5a8c9fc32ea3824289fda78eb1e15963a296f6a11796f729552a",
+   "bytes": 40200
+  },
+  {
+   "path": "data/mot17-05/img1/000514.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000514.jpg",
+   "sha256": "b0fb61893f0d753ec59cf11dd09d130a26161b2ce696a546482dca7e26e8dddf",
+   "bytes": 40068
+  },
+  {
+   "path": "data/mot17-05/img1/000515.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000515.jpg",
+   "sha256": "5643b47b4fa8dcfb1863500cf02bc856bcfcb3f82486398ff51a41c2bfa886ec",
+   "bytes": 40933
+  },
+  {
+   "path": "data/mot17-05/img1/000516.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000516.jpg",
+   "sha256": "b47524fbbbef2f7825d439310317383ac3764377cfcf3bd25344e2cfc4c28f74",
+   "bytes": 41888
+  },
+  {
+   "path": "data/mot17-05/img1/000517.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000517.jpg",
+   "sha256": "69616108c10d09be441b71559fce623280eda8f99b3d8bfa9a328f7ff1daa4de",
+   "bytes": 41831
+  },
+  {
+   "path": "data/mot17-05/img1/000518.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000518.jpg",
+   "sha256": "7d83fbd6e10535744fc3ed1bff240c256721c02df4af0dde1f558514c75758b7",
+   "bytes": 41811
+  },
+  {
+   "path": "data/mot17-05/img1/000519.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000519.jpg",
+   "sha256": "07fd7fd80a7886622c18fce1af0fe3db891ab156d42b5c5a2a7c0433fb948161",
+   "bytes": 41310
+  },
+  {
+   "path": "data/mot17-05/img1/000520.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000520.jpg",
+   "sha256": "9ae4dffc6e192018b8588c6654f1882b3a2bc98e32d303c5e5a106aba47917b6",
+   "bytes": 40666
+  },
+  {
+   "path": "data/mot17-05/img1/000521.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000521.jpg",
+   "sha256": "292b58a0c258b604d99b5ec11aed258c6fc142e9ccc37b6457e09b00d3ab60c6",
+   "bytes": 41155
+  },
+  {
+   "path": "data/mot17-05/img1/000522.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000522.jpg",
+   "sha256": "f1410613bd7b0a6ada849204087c2ebe4a941befb56f231f50e33f979702fb08",
+   "bytes": 41002
+  },
+  {
+   "path": "data/mot17-05/img1/000523.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000523.jpg",
+   "sha256": "886a15d31677ed7ce4c69fac40a646d501f59fd870f187dcf7e92898154efa10",
+   "bytes": 40743
+  },
+  {
+   "path": "data/mot17-05/img1/000524.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000524.jpg",
+   "sha256": "bb4dd198ffca2e69e28de9e0dd5213b3098b6238245d9f90b10040d9ee0a036c",
+   "bytes": 39980
+  },
+  {
+   "path": "data/mot17-05/img1/000525.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000525.jpg",
+   "sha256": "ad94a7383f6f1e434597f25f63be158e5e03fc4a9cbed077b79f8c52c5a71b7e",
+   "bytes": 39561
+  },
+  {
+   "path": "data/mot17-05/img1/000526.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000526.jpg",
+   "sha256": "6d34838fd8851029373c9a870e7fb7e9d96bd846838536a78b5ec80d557d90e7",
+   "bytes": 39236
+  },
+  {
+   "path": "data/mot17-05/img1/000527.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000527.jpg",
+   "sha256": "71dafbf5d9296861ffd8b8250a8965c5b5de22d022a889052a87a770fb7f408e",
+   "bytes": 39028
+  },
+  {
+   "path": "data/mot17-05/img1/000528.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000528.jpg",
+   "sha256": "23a88c17b3d255b8acd359f1cf3a5cf4b7bd43387f31308e2fd9566c8ca65d23",
+   "bytes": 40007
+  },
+  {
+   "path": "data/mot17-05/img1/000529.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000529.jpg",
+   "sha256": "2bc457647973f5c56987b32381853da691f9f219d363586901d3d8c6e7bda19b",
+   "bytes": 40542
+  },
+  {
+   "path": "data/mot17-05/img1/000530.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000530.jpg",
+   "sha256": "760d2f812968c748638584e6bd2a608d15268e61711fed47ecbe6198fee7fe13",
+   "bytes": 41086
+  },
+  {
+   "path": "data/mot17-05/img1/000531.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000531.jpg",
+   "sha256": "e21223306f7b526bba14c45c3525d95ca5fa4626c5f456d11f2a882571d22f78",
+   "bytes": 40976
+  },
+  {
+   "path": "data/mot17-05/img1/000532.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000532.jpg",
+   "sha256": "bc8b283aa653759b24c5d4c17a4f2baacbb1cc08990721a7b719c1b487d606a8",
+   "bytes": 40303
+  },
+  {
+   "path": "data/mot17-05/img1/000533.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000533.jpg",
+   "sha256": "3f2ddf46586111dc7c189c8295de0301659091ca11178ebbf3a7fae405c2ad85",
+   "bytes": 39550
+  },
+  {
+   "path": "data/mot17-05/img1/000534.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000534.jpg",
+   "sha256": "ea8f06176beecf56fb31ed8ffde15fe433619dbcc66e2bd2d852f76dce4157b1",
+   "bytes": 39266
+  },
+  {
+   "path": "data/mot17-05/img1/000535.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000535.jpg",
+   "sha256": "e4dcc1c14e74df189d9b17ede756054740f261cacc94379ea6a5d84b0708c301",
+   "bytes": 39134
+  },
+  {
+   "path": "data/mot17-05/img1/000536.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000536.jpg",
+   "sha256": "acd52edd3723d3c745cd5253ff5369cbff92b0298923f96263474aa069d481e5",
+   "bytes": 39512
+  },
+  {
+   "path": "data/mot17-05/img1/000537.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000537.jpg",
+   "sha256": "643cb72e69b7e69e11b22e993b4f55dff08b2adc1b09967faa7d10aa135d9907",
+   "bytes": 39197
+  },
+  {
+   "path": "data/mot17-05/img1/000538.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000538.jpg",
+   "sha256": "4e22e1c0fd0c623a587b0093efe500826eed6684eb82c6b13046890efb357039",
+   "bytes": 39260
+  },
+  {
+   "path": "data/mot17-05/img1/000539.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000539.jpg",
+   "sha256": "d1f51a8c8d63efc65f47c8d6972664159e87b7e344000b395f5244af9c8b0ccc",
+   "bytes": 39201
+  },
+  {
+   "path": "data/mot17-05/img1/000540.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000540.jpg",
+   "sha256": "6d94edd77370bdc67dc6ff0430d4e3b369080628cfb81911ca3ab4340f3ea92c",
+   "bytes": 39408
+  },
+  {
+   "path": "data/mot17-05/img1/000541.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000541.jpg",
+   "sha256": "938658643555b0a51b919e486a611e11d7656090025efb1157dd9a558a568114",
+   "bytes": 39314
+  },
+  {
+   "path": "data/mot17-05/img1/000542.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000542.jpg",
+   "sha256": "ed7cfbf3c1df35f8cd3e0b2ae9bb1ba3ec0dc66b3a0bf2aaac66c2c84c84759f",
+   "bytes": 38957
+  },
+  {
+   "path": "data/mot17-05/img1/000543.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000543.jpg",
+   "sha256": "95122def55c9c83d7a901892e7b7d0d88201e889ba1835c370307b83c0d5335a",
+   "bytes": 39304
+  },
+  {
+   "path": "data/mot17-05/img1/000544.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000544.jpg",
+   "sha256": "c0f841e273f4a09fe6b52683802c04c0c7da4b7225b9649c2892ddbb0309d489",
+   "bytes": 39027
+  },
+  {
+   "path": "data/mot17-05/img1/000545.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000545.jpg",
+   "sha256": "37b310997812cb3a8b6e9e2f3d8d0438d2b85cf0b04849e13cb04b9d6da17577",
+   "bytes": 39099
+  },
+  {
+   "path": "data/mot17-05/img1/000546.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000546.jpg",
+   "sha256": "d2acec418b6e151e953315c704c6fbabddd5401a124c364b0093e2ab001b74e0",
+   "bytes": 39279
+  },
+  {
+   "path": "data/mot17-05/img1/000547.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000547.jpg",
+   "sha256": "ff3a2156ef78f13f193895546bf74beb13d9677c4997907ce3f3f0fe12d82c81",
+   "bytes": 38835
+  },
+  {
+   "path": "data/mot17-05/img1/000548.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000548.jpg",
+   "sha256": "ed635c3a64cc917f1ea647e3ddd0e4d88cfbd831e5ab525799005391c66f31ec",
+   "bytes": 38796
+  },
+  {
+   "path": "data/mot17-05/img1/000549.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000549.jpg",
+   "sha256": "858693a957b56596924b4984b64e39d4171353d2e40c20979f6c8ce821005a62",
+   "bytes": 38255
+  },
+  {
+   "path": "data/mot17-05/img1/000550.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000550.jpg",
+   "sha256": "f1886408da1f74c984018df54dc74226eae5b93c7b91bc61fc9c59d0f3ce8626",
+   "bytes": 37510
+  },
+  {
+   "path": "data/mot17-05/img1/000551.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000551.jpg",
+   "sha256": "afd2fb5c602d869b1b6bbcaa238db763b4d876666ca433eeced14411740d4359",
+   "bytes": 37567
+  },
+  {
+   "path": "data/mot17-05/img1/000552.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000552.jpg",
+   "sha256": "d399480bdda9844821de8eedc24b50586da72bcd9fdca495df8afe86276554fd",
+   "bytes": 38172
+  },
+  {
+   "path": "data/mot17-05/img1/000553.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000553.jpg",
+   "sha256": "e864a63f6c7976f73c72497f87d9ef4e4e66d7b19f018d1e4ca7dba801f325c5",
+   "bytes": 38362
+  },
+  {
+   "path": "data/mot17-05/img1/000554.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000554.jpg",
+   "sha256": "491e594fb600320142f6b927ccc0fbd174a8a320486b6157adfdfa1601d9fd5d",
+   "bytes": 38225
+  },
+  {
+   "path": "data/mot17-05/img1/000555.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000555.jpg",
+   "sha256": "fefbf915229cbf337699661899d35a4be9f626f8cb715f56b9d885ed2158ef23",
+   "bytes": 37263
+  },
+  {
+   "path": "data/mot17-05/img1/000556.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000556.jpg",
+   "sha256": "bb0857ba85cebcafdb993ebad18e30ace9094f4469249a0424f0e9da70127ca5",
+   "bytes": 36909
+  },
+  {
+   "path": "data/mot17-05/img1/000557.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000557.jpg",
+   "sha256": "fc36df81f8642172aaf4fa369260dc50caad8da34620e72cbc9c0ccec0148574",
+   "bytes": 37741
+  },
+  {
+   "path": "data/mot17-05/img1/000558.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000558.jpg",
+   "sha256": "81955e4fdce4850f128e22024079b2a112531b13edb911ec060d36be1f49eace",
+   "bytes": 37322
+  },
+  {
+   "path": "data/mot17-05/img1/000559.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000559.jpg",
+   "sha256": "a63f86917400fca9c7ae0b260443f3a705fbd03b19e23321f501d83bcb67c7e8",
+   "bytes": 36663
+  },
+  {
+   "path": "data/mot17-05/img1/000560.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000560.jpg",
+   "sha256": "01dd6472deff3b02fe6b767e3de9a0423569a616b96eac1cb774f5142948f920",
+   "bytes": 36596
+  },
+  {
+   "path": "data/mot17-05/img1/000561.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000561.jpg",
+   "sha256": "49dfc5fbc7bf6160f2047a6065d322a1a78ac397cab1bbe4942769f60e615958",
+   "bytes": 36068
+  },
+  {
+   "path": "data/mot17-05/img1/000562.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000562.jpg",
+   "sha256": "d30217715b7a420849bde77c07be719069aef14561ddbec9f645d4097b21cd71",
+   "bytes": 36118
+  },
+  {
+   "path": "data/mot17-05/img1/000563.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000563.jpg",
+   "sha256": "989d274603f8a652d51b48c1ad972ee72fe9d7029a3d2894948594d2510d099f",
+   "bytes": 36476
+  },
+  {
+   "path": "data/mot17-05/img1/000564.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000564.jpg",
+   "sha256": "2179250c901753b3e204365c87cad628d54c0297dba1a29a36f4dcfd21319152",
+   "bytes": 36192
+  },
+  {
+   "path": "data/mot17-05/img1/000565.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000565.jpg",
+   "sha256": "1eb03c9730c1d12eaee55be96564269e5bc8b710dec66d8bca8521ffe7ddd9a4",
+   "bytes": 35954
+  },
+  {
+   "path": "data/mot17-05/img1/000566.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000566.jpg",
+   "sha256": "8b6f49fb15a7c463cf89fe40480641c5fc8407663979925c77823e82e6decbfc",
+   "bytes": 35742
+  },
+  {
+   "path": "data/mot17-05/img1/000567.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000567.jpg",
+   "sha256": "a3f743eb6fed017fb10a6e50ce066cdc9f3c04d3379310bb9109675ff60e4615",
+   "bytes": 35754
+  },
+  {
+   "path": "data/mot17-05/img1/000568.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000568.jpg",
+   "sha256": "de2161f0f4cabaaebfaf352f4f6a52a2e04488da1d639fdc24a4f9837e3b3dcb",
+   "bytes": 36100
+  },
+  {
+   "path": "data/mot17-05/img1/000569.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000569.jpg",
+   "sha256": "a2c78cbfcafdde63485cc41935f21ee14caabf0d81af2e7a40b91c5e32dd748e",
+   "bytes": 35285
+  },
+  {
+   "path": "data/mot17-05/img1/000570.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000570.jpg",
+   "sha256": "8c89ae9bce3e63dac494324718161a11a4d684d0bf01243ff80e36b71fc38a76",
+   "bytes": 34637
+  },
+  {
+   "path": "data/mot17-05/img1/000571.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000571.jpg",
+   "sha256": "00e1b6aa2a7c4c8639a01d4365d2c4ab3db77158fe7245ee842287ab7c51e52c",
+   "bytes": 34518
+  },
+  {
+   "path": "data/mot17-05/img1/000572.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000572.jpg",
+   "sha256": "5903ee67372bc5aaaeb0ce68fe515a5e30587b1aecc7863c814ec7a819c1e4fc",
+   "bytes": 34380
+  },
+  {
+   "path": "data/mot17-05/img1/000573.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000573.jpg",
+   "sha256": "39dfa1feb06508895ec41d4d5453303bdacb1ec016a3c44676bc5ab9279b9ec2",
+   "bytes": 35079
+  },
+  {
+   "path": "data/mot17-05/img1/000574.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000574.jpg",
+   "sha256": "5502478aec86588195d321eb4173696d34f4e39a69d0eb33e17a3023289bf7e9",
+   "bytes": 34701
+  },
+  {
+   "path": "data/mot17-05/img1/000575.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000575.jpg",
+   "sha256": "876bcbaa4313ce7a12eda9462d32d127295fe78a145189c37f80edb6bfaf1640",
+   "bytes": 33971
+  },
+  {
+   "path": "data/mot17-05/img1/000576.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000576.jpg",
+   "sha256": "5ea38c194040314b3f3d79c8b826f72a25822d6cddf6e78dd6b9c7fd5de6a854",
+   "bytes": 33841
+  },
+  {
+   "path": "data/mot17-05/img1/000577.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000577.jpg",
+   "sha256": "1bbb078db163d6d3cc51c886f50c2e10b22539e1a574843a5b30a3dfe2582a36",
+   "bytes": 33564
+  },
+  {
+   "path": "data/mot17-05/img1/000578.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000578.jpg",
+   "sha256": "faf948ed08a9549e3add2e0e383864ac7569a0b4dff461874d24ef22dd7cc036",
+   "bytes": 33217
+  },
+  {
+   "path": "data/mot17-05/img1/000579.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000579.jpg",
+   "sha256": "ddc99a490a1fb565bc756aa01956b328d4c12c28ba83374570454d2bda7a7688",
+   "bytes": 33797
+  },
+  {
+   "path": "data/mot17-05/img1/000580.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000580.jpg",
+   "sha256": "61c771391802060c67d4abb4e50a8cee3567e27868588a58bc20dc906dd4fb37",
+   "bytes": 33864
+  },
+  {
+   "path": "data/mot17-05/img1/000581.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000581.jpg",
+   "sha256": "e3c05202a60936ea5525d04c33553ecbec9f0bb8c175f1082aced8da1d6d7739",
+   "bytes": 33802
+  },
+  {
+   "path": "data/mot17-05/img1/000582.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000582.jpg",
+   "sha256": "27118f81d306aa84b2d9900363fdb5d4060e4332bc40c4b5ea597cbebb4975f3",
+   "bytes": 33727
+  },
+  {
+   "path": "data/mot17-05/img1/000583.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000583.jpg",
+   "sha256": "f5b8a2ff09ff8665b353fc3f56da3d4cf42fb48a87873cb4bf560e754b099ae2",
+   "bytes": 33718
+  },
+  {
+   "path": "data/mot17-05/img1/000584.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000584.jpg",
+   "sha256": "a342a6a54213ef4925fc8eba2ebb86e50d71174aff1357e41bf4ea10c6a899ee",
+   "bytes": 33609
+  },
+  {
+   "path": "data/mot17-05/img1/000585.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000585.jpg",
+   "sha256": "76a0118b46b243f3e3da4228bb13cdc71a0765e2bf27d041344d8b8eddebd1dd",
+   "bytes": 33498
+  },
+  {
+   "path": "data/mot17-05/img1/000586.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000586.jpg",
+   "sha256": "7076266228cece2fc916f5a174407e8cf93b228f77f61ea6f90c2efcbef8583d",
+   "bytes": 33322
+  },
+  {
+   "path": "data/mot17-05/img1/000587.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000587.jpg",
+   "sha256": "1e61756015d164f68193c084329d6a52f67757e56198b5a5bf3489710b463573",
+   "bytes": 32554
+  },
+  {
+   "path": "data/mot17-05/img1/000588.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000588.jpg",
+   "sha256": "1a5eb80e277dd2be6ac3913c22fdc4b1dfbe1afbf5425f9963b7da8abba111b2",
+   "bytes": 32496
+  },
+  {
+   "path": "data/mot17-05/img1/000589.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000589.jpg",
+   "sha256": "1fec09b6bb095653b81c19eea932089cac9036607e08b7520daf8ff2a41d8c50",
+   "bytes": 32181
+  },
+  {
+   "path": "data/mot17-05/img1/000590.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000590.jpg",
+   "sha256": "302161b2432a225930afe9e9f457cb26a9bf701457e9dfb659421ba1213be721",
+   "bytes": 32095
+  },
+  {
+   "path": "data/mot17-05/img1/000591.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000591.jpg",
+   "sha256": "6a82b8350ca7e0ffc55541325fce3bec1ad4d5c4e37cf6ddbba6befd70a109e4",
+   "bytes": 32328
+  },
+  {
+   "path": "data/mot17-05/img1/000592.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000592.jpg",
+   "sha256": "45217e3ec58f6260c7256bf0583cc2cfa6b6b7801ab3bb68e26402d6cdb4fe83",
+   "bytes": 32821
+  },
+  {
+   "path": "data/mot17-05/img1/000593.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000593.jpg",
+   "sha256": "7fe45d3acd2982976fb4d956dacf23ba1d81311c3b557f8aec2f40df2dde75aa",
+   "bytes": 31797
+  },
+  {
+   "path": "data/mot17-05/img1/000594.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000594.jpg",
+   "sha256": "15b7aa73f105ec98979cf0defe4c7144ef2e03bb8918af7215020c2b325f8898",
+   "bytes": 31379
+  },
+  {
+   "path": "data/mot17-05/img1/000595.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000595.jpg",
+   "sha256": "d76b5891a3a616d427c64f8a40c22d15050d24cc9873fc9889e0fae6741abcae",
+   "bytes": 31640
+  },
+  {
+   "path": "data/mot17-05/img1/000596.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000596.jpg",
+   "sha256": "45044ef3252ac50d00b77c80757ced0cfd1e9dc89f5f5a3bc1bb32e0f4748585",
+   "bytes": 31562
+  },
+  {
+   "path": "data/mot17-05/img1/000597.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000597.jpg",
+   "sha256": "e5c4361339c94d3678642b6ec4eb5b36f2c6e93ed8489adb4220280a0a9d919e",
+   "bytes": 31586
+  },
+  {
+   "path": "data/mot17-05/img1/000598.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000598.jpg",
+   "sha256": "9443a6c7ed848be01d5969ed98f1d20131cb9b9dfc521ce469de5edb66796ee9",
+   "bytes": 32846
+  },
+  {
+   "path": "data/mot17-05/img1/000599.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000599.jpg",
+   "sha256": "324662e9be4b958e229e6c889d59362aef8ce110b8191d7f028e1c079c7b87e3",
+   "bytes": 33160
+  },
+  {
+   "path": "data/mot17-05/img1/000600.jpg",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/img1/000600.jpg",
+   "sha256": "736d3386d196cb14bdd05c192ea7683bcad35ef584992e4da07101de4ae5109b",
+   "bytes": 33862
+  },
+  {
+   "path": "data/mot17-05/seqinfo.ini",
+   "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-05-FRCNN/seqinfo.ini",
+   "sha256": "fa8e5e46435cb9cdae76a915471cda214a90b4b2d182d57803fd3eea088a0e84",
+   "bytes": 105
+  },
+  {
    "path": "data/mot17-09/gt/gt.txt",
    "url": "https://huggingface.co/datasets/Morrison1025/MOT17/resolve/18fea9c0394dafc611032c5d419ff50b2b28af3f/train/MOT17-09-FRCNN/gt/gt.txt",
    "sha256": "fe5dffe25c2c590f7dadcbacc45f7b1f2f2bcb7159ef3ac08b33d6428fc008ce",

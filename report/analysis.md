@@ -70,8 +70,9 @@ MISSION_STRICT=1 python -m pytest -q
 - 칼만은 `cv2.KalmanFilter`(등속 모델)로 예측한 위치로 짝을 짓는다. 적용 전(greedy) 대비 Switch 0.6→0.2, 유지율 89.2→92.1%.
 - 하지만 어떤 매칭도 **정지 조건(Switch 3.0)** 은 못 고친다. 원인이 매칭이 아니라 검출(배경 흡수)이기 때문이다.
 - **직접 구현 Hungarian 적용(2026-12-08)**: 앱·배치의 기본 짝짓기로 바꿨다(`--match hungarian`, 원형은 `--match greedy`). 합성 4조건(`metrics.json:scenarios_hungarian`): single 0.0→0.0, cross 0.6→0.4, pause 3.0→3.0, light 0.8→0.4.
-  실제 영상 18개(`reports/hungarian/SUMMARY.md`)에서는 Switch 가 **늘었다**: 원형 검출 2,528→2,770, HOG+배경 1,854→2,166, +멈춤 유지 1,968→2,238. 놓친 비율·오검출은 거의 같다.
-  Hungarian 은 게이트 안에서 짝 수를 최대화하므로, greedy 라면 비워 뒀을 Track 을 덩어리·잘린 박스·새 사람에게 이어 붙여 번호가 넘어가는 것으로 본다(추정).
+  실제 영상 18개(`reports/hungarian/SUMMARY.md`): 1차 적용판은 Switch 가 **늘었다**(원형 검출 2,528→2,770, HOG+배경 1,854→2,166, +멈춤 유지 1,968→2,238).
+  게이트 안 총거리 최소는 짝 개수를 먼저 최대화해, greedy 라면 비워 뒀을 Track 을 먼 검출에 이어 붙이기 때문이다(예: A–x 5, A–y 45, B–x 30 → A–y + B–x).
+  행·열마다 '짝 없음'(비용 25px) 선택지를 둔 확장 행렬로 고친 현재판: 2,599 / 1,869 / 1,982 — greedy 대비 +0.7~2.8% 로 거의 같다. 실제 영상에서 greedy 보다 낫다고 말할 수는 없다.
 
 ## 4. 특징점 매칭 성능 (원문 5조건 + 확장, ORB 기본값)
 
@@ -250,7 +251,7 @@ MOT17-04 20초 안에서 고른 16프레임 사건 30개를 프레임별로 검�
 ## 11. 검증
 
 ```bash
-MISSION_STRICT=1 python -m pytest -q   # 52 passed (2026-12-08, OpenCV 4.11) · OpenCV 5.1 에서는 51 passed, 1 skipped(HOG 없음)
+MISSION_STRICT=1 python -m pytest -q   # 54 passed (2026-12-08, OpenCV 4.11) · OpenCV 5.1 에서는 53 passed, 1 skipped(HOG 없음)
 ```
 
 합성 수치는 재현 가능한 기준선이며 실운영 성능 보증이 아니다.

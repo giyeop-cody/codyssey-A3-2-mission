@@ -1,0 +1,41 @@
+{
+ "sequence": "KITTI-17",
+ "dataset": "MOT15",
+ "mirror": "https://huggingface.co/datasets/trackbench/mot15",
+ "revision": "3ab8a61a4fb09d7632e80d9301aa005dac7f3dd5",
+ "official": "https://motchallenge.net/data/MOT15/",
+ "license": "CC BY-NC-SA 3.0",
+ "visibility_available": false,
+ "frames": [
+  1,
+  145
+ ],
+ "fps": 10.0,
+ "duration_seconds": 14.5,
+ "original_resolution": [
+  1224,
+  370
+ ],
+ "evaluation_resolution": [
+  960,
+  290
+ ],
+ "camera_motion_median_px_per_frame": 0.07,
+ "camera": "static",
+ "people": 9,
+ "mean_people_per_frame": 4.7,
+ "metrics": {
+  "id_switch": 18,
+  "tracking_failure": 2,
+  "trailing": 0,
+  "occlusion_excluded": 0,
+  "eligible_object_frames": 683,
+  "missed_object_frames": 104,
+  "failure_rate_pct": 15.226939970717423
+ },
+ "detections_per_frame": 8.61,
+ "false_detection_pct": 36.3,
+ "ms_per_frame": 12.24,
+ "frame_sha256_of_concat": "c95448c99e97d5982fceb409b17af40c70ad0f1a58ba3d23524e6dc26928fc0b",
+ "note": "Automated diagnostic with the unchanged A3-2 pipeline; frame-count rules (5/10 frames) span longer time at low fps."
+}

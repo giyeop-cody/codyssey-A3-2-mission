@@ -1,0 +1,41 @@
+{
+ "sequence": "TUD-Campus",
+ "dataset": "MOT15",
+ "mirror": "https://huggingface.co/datasets/trackbench/mot15",
+ "revision": "3ab8a61a4fb09d7632e80d9301aa005dac7f3dd5",
+ "official": "https://motchallenge.net/data/MOT15/",
+ "license": "CC BY-NC-SA 3.0",
+ "visibility_available": false,
+ "frames": [
+  1,
+  71
+ ],
+ "fps": 25.0,
+ "duration_seconds": 2.84,
+ "original_resolution": [
+  640,
+  480
+ ],
+ "evaluation_resolution": [
+  640,
+  480
+ ],
+ "camera_motion_median_px_per_frame": 0.068,
+ "camera": "static",
+ "people": 8,
+ "mean_people_per_frame": 5.1,
+ "metrics": {
+  "id_switch": 15,
+  "tracking_failure": 0,
+  "trailing": 0,
+  "occlusion_excluded": 0,
+  "eligible_object_frames": 359,
+  "missed_object_frames": 53,
+  "failure_rate_pct": 14.763231197771587
+ },
+ "detections_per_frame": 16.62,
+ "false_detection_pct": 56.1,
+ "ms_per_frame": 10.81,
+ "frame_sha256_of_concat": "44349e7336656c4be67bf9b50d3d7c91003d0e86b8b574281d4db43afa8edd05",
+ "note": "Automated diagnostic with the unchanged A3-2 pipeline; frame-count rules (5/10 frames) span longer time at low fps."
+}

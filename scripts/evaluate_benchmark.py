@@ -123,6 +123,15 @@ def main():
         det.append([tuple(b[:4]) for b in to_bboxes(clean_mask(sub.apply(im)))])
     elapsed = time.perf_counter() - t0
     m = _measure(None, truth, occl, det, 'greedy')
+    # 오검출: 정답 중심(가려진 사람 포함) 50px 안에 아무도 없는 검출 박스
+    n_det = false_det = 0
+    for f, boxes in enumerate(det):
+        gts = truth[f][present[f]]
+        for x1, y1, x2, y2 in boxes:
+            n_det += 1
+            c = np.array([(x1 + x2) / 2, (y1 + y2) / 2])
+            if len(gts) == 0 or np.min(np.linalg.norm(gts - c, axis=1)) > 50:
+                false_det += 1
     m['occlusion_excluded'] -= int((~present).sum())
     motion = float(np.median(shifts)) if shifts else 0.0
     res = dict(sequence=name, **src, frames=[1, n], fps=fps, duration_seconds=round(n / fps, 2),
@@ -130,14 +139,16 @@ def main():
                camera_motion_median_px_per_frame=round(motion, 3),
                camera='moving' if motion > 0.5 else 'static',
                people=len(ids), mean_people_per_frame=round(float(present.sum(1).mean()), 1),
-               metrics=m, ms_per_frame=round(1000 * elapsed / n, 2),
+               metrics=m, detections_per_frame=round(n_det / n, 2),
+               false_detection_pct=round(100 * false_det / n_det, 1) if n_det else 0.0,
+               ms_per_frame=round(1000 * elapsed / n, 2),
                frame_sha256_of_concat=hashlib.sha256(''.join(hashes).encode()).hexdigest(),
                note='Automated diagnostic with the unchanged A3-2 pipeline; frame-count rules (5/10 frames) span longer time at low fps.')
     out = ROOT / 'reports/benchmarks'
     out.mkdir(parents=True, exist_ok=True)
     (out / f'{name}.json').write_text(json.dumps(res, indent=1))
     print(json.dumps({k: res[k] for k in ('sequence', 'camera', 'camera_motion_median_px_per_frame', 'fps', 'frames',
-                                           'mean_people_per_frame')} | {'missed_pct': round(m['failure_rate_pct'], 1),
+                                           'mean_people_per_frame')} | {'missed_pct': round(m['failure_rate_pct'], 1), 'det_per_frame': res['detections_per_frame'], 'false_det_pct': res['false_detection_pct'],
                                            'id_switch': m['id_switch'], 'failures': m['tracking_failure']}))
 
 

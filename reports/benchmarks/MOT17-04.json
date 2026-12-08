@@ -33,7 +33,9 @@
   "missed_object_frames": 8506,
   "failure_rate_pct": 49.23878437047757
  },
- "ms_per_frame": 19.78,
+ "detections_per_frame": 21.04,
+ "false_detection_pct": 10.8,
+ "ms_per_frame": 22.7,
  "frame_sha256_of_concat": "d24d665fbd03d94c9edce99aa9da93fcb95b312cde1bf9a5863c89b646a86223",
  "note": "Automated diagnostic with the unchanged A3-2 pipeline; frame-count rules (5/10 frames) span longer time at low fps."
 }

@@ -1,0 +1,41 @@
+{
+ "sequence": "MOT17-13",
+ "dataset": "MOT17",
+ "mirror": "https://huggingface.co/datasets/Morrison1025/MOT17",
+ "revision": "18fea9c0394dafc611032c5d419ff50b2b28af3f",
+ "official": "https://motchallenge.net/data/MOT17/",
+ "license": "CC BY-NC-SA 3.0",
+ "visibility_available": true,
+ "frames": [
+  1,
+  600
+ ],
+ "fps": 30.0,
+ "duration_seconds": 20.0,
+ "original_resolution": [
+  1920,
+  1080
+ ],
+ "evaluation_resolution": [
+  960,
+  540
+ ],
+ "camera_motion_median_px_per_frame": 2.192,
+ "camera": "moving",
+ "people": 105,
+ "mean_people_per_frame": 17.8,
+ "metrics": {
+  "id_switch": 98,
+  "tracking_failure": 78,
+  "trailing": 1,
+  "occlusion_excluded": 3569,
+  "eligible_object_frames": 7135,
+  "missed_object_frames": 3362,
+  "failure_rate_pct": 47.119831814996495
+ },
+ "detections_per_frame": 51.83,
+ "false_detection_pct": 81.5,
+ "ms_per_frame": 30.54,
+ "frame_sha256_of_concat": "f61f547b6b70eec8f846236f9a76623b6f4283a9b1558e9774f134026b713531",
+ "note": "Automated diagnostic with the unchanged A3-2 pipeline; frame-count rules (5/10 frames) span longer time at low fps."
+}

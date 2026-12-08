@@ -1,0 +1,41 @@
+{
+ "sequence": "ETH-Bahnhof",
+ "dataset": "MOT15",
+ "mirror": "https://huggingface.co/datasets/trackbench/mot15",
+ "revision": "3ab8a61a4fb09d7632e80d9301aa005dac7f3dd5",
+ "official": "https://motchallenge.net/data/MOT15/",
+ "license": "CC BY-NC-SA 3.0",
+ "visibility_available": false,
+ "frames": [
+  1,
+  600
+ ],
+ "fps": 14.0,
+ "duration_seconds": 42.86,
+ "original_resolution": [
+  640,
+  480
+ ],
+ "evaluation_resolution": [
+  640,
+  480
+ ],
+ "camera_motion_median_px_per_frame": 1.535,
+ "camera": "moving",
+ "people": 99,
+ "mean_people_per_frame": 5.7,
+ "metrics": {
+  "id_switch": 70,
+  "tracking_failure": 14,
+  "trailing": 0,
+  "occlusion_excluded": 0,
+  "eligible_object_frames": 3392,
+  "missed_object_frames": 833,
+  "failure_rate_pct": 24.557783018867923
+ },
+ "detections_per_frame": 34.85,
+ "false_detection_pct": 79.2,
+ "ms_per_frame": 12.51,
+ "frame_sha256_of_concat": "9d56b196b5a158b5b019648fb397da83780414614a497019dd002a8b185cf27e",
+ "note": "Automated diagnostic with the unchanged A3-2 pipeline; frame-count rules (5/10 frames) span longer time at low fps."
+}

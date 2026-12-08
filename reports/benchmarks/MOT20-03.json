@@ -1,0 +1,41 @@
+{
+ "sequence": "MOT20-03",
+ "dataset": "MOT20",
+ "mirror": "https://huggingface.co/datasets/trackbench/mot20",
+ "revision": "49a247949cb9b9084d7011222b50ea5fd63da94f",
+ "official": "https://motchallenge.net/data/MOT20/",
+ "license": "CC BY-NC-SA 3.0",
+ "visibility_available": true,
+ "frames": [
+  1,
+  600
+ ],
+ "fps": 25.0,
+ "duration_seconds": 24.0,
+ "original_resolution": [
+  1173,
+  880
+ ],
+ "evaluation_resolution": [
+  960,
+  720
+ ],
+ "camera_motion_median_px_per_frame": 0.302,
+ "camera": "static",
+ "people": 182,
+ "mean_people_per_frame": 93.2,
+ "metrics": {
+  "id_switch": 527,
+  "tracking_failure": 443,
+  "trailing": 26,
+  "occlusion_excluded": 14472,
+  "eligible_object_frames": 41467,
+  "missed_object_frames": 19139,
+  "failure_rate_pct": 46.154773675452766
+ },
+ "detections_per_frame": 58.02,
+ "false_detection_pct": 24.0,
+ "ms_per_frame": 27.41,
+ "frame_sha256_of_concat": "41fbd1be11ba2cd45c77d94a142eee28cacd4bf54e07482e316e8b49aaf7f208",
+ "note": "Automated diagnostic with the unchanged A3-2 pipeline; frame-count rules (5/10 frames) span longer time at low fps."
+}

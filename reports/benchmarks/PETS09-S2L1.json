@@ -1,0 +1,41 @@
+{
+ "sequence": "PETS09-S2L1",
+ "dataset": "MOT15",
+ "mirror": "https://huggingface.co/datasets/trackbench/mot15",
+ "revision": "3ab8a61a4fb09d7632e80d9301aa005dac7f3dd5",
+ "official": "https://motchallenge.net/data/MOT15/",
+ "license": "CC BY-NC-SA 3.0",
+ "visibility_available": false,
+ "frames": [
+  1,
+  600
+ ],
+ "fps": 7.0,
+ "duration_seconds": 85.71,
+ "original_resolution": [
+  768,
+  576
+ ],
+ "evaluation_resolution": [
+  768,
+  576
+ ],
+ "camera_motion_median_px_per_frame": 0.051,
+ "camera": "static",
+ "people": 16,
+ "mean_people_per_frame": 5.2,
+ "metrics": {
+  "id_switch": 38,
+  "tracking_failure": 19,
+  "trailing": 0,
+  "occlusion_excluded": 0,
+  "eligible_object_frames": 3121,
+  "missed_object_frames": 678,
+  "failure_rate_pct": 21.723806472284526
+ },
+ "detections_per_frame": 4.8,
+ "false_detection_pct": 10.4,
+ "ms_per_frame": 15.01,
+ "frame_sha256_of_concat": "834d479da486e5ad086f4f9de00823930d783f6e2ef320d97c5bc389348b9ba0",
+ "note": "Automated diagnostic with the unchanged A3-2 pipeline; frame-count rules (5/10 frames) span longer time at low fps."
+}

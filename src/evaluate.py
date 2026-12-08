@@ -63,6 +63,17 @@ def _detect_stream(frames, history=500, var=16):
 def _measure(frames, truth, occl, det_seq, match):
     """truth↔track 배정 후 Switch/실패/트레일링/가림제외 를 센다."""
     tr = Tracker(max_dist=MATCH_DIST, max_age=25, match=match)
+    # Retained tracks with missed>0 are predictions, not current detections.
+    cur_seq = ({t.id: np.array(t.center) for t in tr.update([(b[0], b[1], b[2], b[3], 1.0) for b in dets])
+                if t.missed == 0} for dets in det_seq)
+    return score_tracks(truth, occl, cur_seq)
+
+
+def score_tracks(truth, occl, cur_seq, record=None):
+    """프레임별 {track_id: 중심} 을 정답과 대조해 지표를 센다(추적기와 무관한 단일 채점 규칙).
+
+    record 에 리스트를 주면 프레임별 배정 {정답 열 번호: track_id} 를 담는다(사건 구간 채점용).
+    """
     n_obj = len(truth[0])
     last = {k: None for k in range(n_obj)}
     pend = {k: 0 for k in range(n_obj)}
@@ -70,10 +81,7 @@ def _measure(frames, truth, occl, det_seq, match):
     miss_run = {k: 0 for k in range(n_obj)}
     switches = fails = trailing = excluded = 0
     eligible = missed = 0
-    for f, (dets, tp) in enumerate(zip(det_seq, truth)):
-        tracks = tr.update([(b[0], b[1], b[2], b[3], 1.0) for b in dets])
-        # Retained tracks with missed>0 are predictions, not current detections.
-        cur = {t.id: np.array(t.center) for t in tracks if t.missed == 0}
+    for f, (cur, tp) in enumerate(zip(cur_seq, truth)):
         # One detected track must not explain two different ground-truth objects.
         assignments, used = {}, set()
         candidates = sorted((float(np.linalg.norm(center - np.array(g))), k, j)
@@ -83,6 +91,8 @@ def _measure(frames, truth, occl, det_seq, match):
             if distance <= MATCH_DIST and k not in assignments and j not in used:
                 assignments[k] = j
                 used.add(j)
+        if record is not None:
+            record.append(dict(assignments))
         for k, g in enumerate(tp):
             g = np.array(g)
             if occl[f][k] >= OCCL_EXCL:

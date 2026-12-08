@@ -81,11 +81,63 @@ class ShadowFreeMog2:
         return person_like([tuple(b[:4]) for b in to_bboxes(clean_mask(m))])
 
 
+class PersonSizeModel:
+    """원근 규칙: 고정 카메라에서 사람 키는 화면 아래(가까움)로 갈수록 커진다.
+    HOG 가 찾은 사람 박스들로 '발 위치 y → 키' 직선을 학습한다(최근 400개, 20개 이상일 때 사용)."""
+    def __init__(self, keep=400, min_n=20):
+        self.samples, self.keep, self.min_n, self.coef = [], keep, min_n, None
+
+    # HOG 기본 검출기의 창(64x128)은 사람(약 96px) 위아래에 여백을 둔다 → 박스 키 ≈ 실제 키 × 1.33
+    HOG_PAD = 128 / 96
+
+    def add(self, boxes):
+        # 발 위치도 여백만큼 아래로 밀려 있으므로 사람 키·발 위치로 되돌려 저장
+        for b in boxes:
+            h = (b[3] - b[1]) / self.HOG_PAD
+            foot = b[3] - (b[3] - b[1] - h) / 2
+            self.samples.append((foot, h))
+        self.samples = self.samples[-self.keep:]
+        if len(self.samples) >= self.min_n:
+            y, h = np.array(self.samples, float).T
+            self.coef = np.polyfit(y, h, 1) if np.ptp(y) > 20 else np.array([0.0, float(np.median(h))])
+
+    def height(self, y_bottom):
+        if self.coef is None:
+            return None
+        return max(8.0, float(np.polyval(self.coef, y_bottom)))
+
+
+def refine_boxes(boxes, size, split_ratio=None, min_frac=0.35, person_aspect=0.41):
+    """배경 차분 박스 정교화 규칙.
+    - 그 위치의 예상 키의 35% 미만인 박스는 잡음(손·가방·그림자 조각)으로 버린다.
+    - (선택, split_ratio) 가로가 예상 사람 폭의 split_ratio 배를 넘으면 합쳐진 덩어리로 보고 사람 폭 단위로 나눈다.
+      조정용 영상 4개에서 엉뚱한 곳 박스만 늘고 놓친 비율은 줄지 않아 기본값은 끔(None).
+    """
+    out = []
+    for b in boxes:
+        x1, y1, x2, y2 = b[:4]
+        eh = size.height(y2)
+        if eh is None:
+            out.append(tuple(b[:4])); continue
+        if (y2 - y1) < min_frac * eh:
+            continue
+        ew = person_aspect * eh
+        k = int(round((x2 - x1) / ew))
+        if split_ratio and k >= 2 and (x2 - x1) > split_ratio * ew:
+            step = (x2 - x1) / k
+            out += [(x1 + i * step, y1, x1 + (i + 1) * step, y2) for i in range(k)]
+        else:
+            out.append(tuple(b[:4]))
+    return out
+
+
 class HybridDetector:
-    """frame(BGR) → [(x1, y1, x2, y2)].  카메라 판정 결과는 .moving 에 있다."""
-    def __init__(self):
+    """frame(BGR) → [(x1, y1, x2, y2)].  카메라 판정 결과는 .moving 에 있다.
+    rules=True 면 배경 차분 박스에 원근 크기 규칙(refine_boxes)을 적용한다."""
+    def __init__(self, rules=False):
         self.hog, self.bg = HogPeople(), ShadowFreeMog2()
         self.prev, self.shifts, self.n = None, [], 0
+        self.rules, self.size = rules, PersonSizeModel()
 
     @property
     def moving(self):
@@ -104,7 +156,15 @@ class HybridDetector:
             return list(hog_boxes)
         return list(hog_boxes) + [b for b in bg_boxes if not any(near(b, h) for h in hog_boxes)]
 
+    def combine_rules(self, hog_boxes, bg_boxes):
+        """규칙 적용판 combine: HOG 박스로 크기 모델을 갱신하고, 배경 차분 박스를 정교화한 뒤 합친다."""
+        self.size.add(hog_boxes)
+        if self.moving:
+            return list(hog_boxes)
+        return self.combine(hog_boxes, refine_boxes(bg_boxes, self.size))
+
     def __call__(self, frame):
         self.observe(frame)
         bg = self.bg(frame)  # 배경 모델은 매 프레임 갱신해야 한다
-        return self.combine(self.hog(frame), bg)
+        hb = self.hog(frame)
+        return self.combine_rules(hb, bg) if self.rules else self.combine(hb, bg)

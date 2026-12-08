@@ -125,7 +125,7 @@ class FingerprintTracker:
                         continue
                     C[i, j] = (1 - self.w_app) * d / self.max_dist + self.w_app * a
             if self.assign == 'hungarian':
-                pairs = assign_min_cost(C, BIG / 2)   # 직접 구현 Hungarian (src/matcher.py)
+                pairs = assign_min_cost(C, BIG / 2, unmatched_cost=0.5)   # 직접 구현 Hungarian, 짝 없음 = 거리 25px 상당
             else:  # greedy: 비용 낮은 쌍부터 (과제 원형과 같은 방식에 외형 비용만 더함)
                 ut, ud = set(), set()
                 for flat in np.argsort(C, axis=None):

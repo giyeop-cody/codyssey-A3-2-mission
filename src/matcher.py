@@ -15,11 +15,8 @@ def hungarian(old,new,max_dist=50):
  if not old or not new:return []
  try:
   from scipy.optimize import linear_sum_assignment
-  D=distance_matrix(old,new); ok=D<=max_dist
-  if not ok.any():return []
-  # 직접 구현(assign_min_cost)과 같은 게이트: max_dist 밖 쌍은 풀기 전에 막는다
-  r,c=linear_sum_assignment(np.where(ok,D,(D[ok].max()+1)*(D.shape[0]+D.shape[1]+1)))
-  return [(int(i),int(j)) for i,j in zip(r,c) if ok[i,j]]
+  # 직접 구현(assign_min_cost)과 같은 문제(게이트 + '짝 없음' 비용)를 scipy 로 푼다 — 대조용
+  return assign_min_cost(distance_matrix(old,new),max_dist,solver=lambda S:linear_sum_assignment(S)[1])
  except ImportError:return greedy(old,new,max_dist)
 def iou(a,b):
  x1=max(a[0],b[0]); y1=max(a[1],b[1]); x2=min(a[2],b[2]); y2=min(a[3],b[3]); inter=max(0,x2-x1)*max(0,y2-y1)
@@ -77,31 +74,65 @@ def _hungarian_square(C):
     return assign
 
 
-def assign_min_cost(C, max_cost):
+def _components(ok):
+    """게이트를 통과한 칸(ok)으로 이어진 행·열 묶음 — 서로 영향을 주지 않는 묶음은 따로 풀어도 답이 같다."""
+    r, c = ok.shape
+    parent = list(range(r + c))
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    for i, j in zip(*np.nonzero(ok)):
+        parent[find(int(i))] = find(r + int(j))
+    groups = {}
+    for i in range(r):
+        if ok[i].any():
+            groups.setdefault(find(i), ([], []))[0].append(i)
+    for j in range(c):
+        if ok[:, j].any():
+            groups.setdefault(find(r + j), ([], []))[1].append(j)
+    return list(groups.values())
+
+
+def assign_min_cost(C, max_cost, unmatched_cost=None, solver=None):
     """비용 행렬 C(직사각 가능)에서 총비용이 최소인 일대일 배정을 직접 구현 Hungarian 으로 구한다.
 
-    max_cost 를 넘는 칸은 '짝지을 수 없음'(게이트)이다. 풀기 전에 큰 값으로 바꿔서, 먼 짝 하나 때문에
-    가까운 짝이 밀려나는 일이 없게 한다. 정사각으로 채운 칸·게이트 밖 칸에 배정된 결과는 버린다.
+    - 게이트: max_cost 를 넘는 칸은 '짝지을 수 없음'이다.
+    - '짝 없음' 비용(unmatched_cost, 기본 max_cost/2): 행·열마다 짝 없이 남는 선택지를 두고 그 비용을 매긴다.
+      이게 없으면 Hungarian 은 게이트 안에서 **짝의 개수부터 최대로** 만들어, 가까운 짝 하나 대신 먼 짝 둘을
+      고른다(실제 영상 18개에서 ID Switch 를 늘린 원인, 2026-12-08). 짝 하나(비용 d)는 둘 다 비워 두는 비용
+      2·unmatched_cost 보다 쌀 때만 맺어진다.
+    - 확장 행렬: [[C, 행별 짝없음 대각], [열별 짝없음 대각, 0]] — 크기 (r+c). 게이트로 이어진 묶음별로 따로 푼다.
     """
     C = np.asarray(C, float)
     if C.size == 0:
         return []
-    r, c = C.shape
     ok = C <= max_cost
     if not ok.any():
         return []
-    big = (float(C[ok].max()) + 1.0) * (r + c + 1)   # 어떤 정상 배정 합보다도 큰 값
-    n = max(r, c)
-    S = np.full((n, n), big)
-    S[:r, :c] = np.where(ok, C, big)
-    assign = _hungarian_square(S)
-    return [(int(i), int(j)) for i, j in enumerate(assign[:r]) if j < c and ok[i, j]]
+    u = max_cost / 2 if unmatched_cost is None else unmatched_cost
+    pairs = []
+    for rows, cols in _components(ok):
+        sub, sok = C[np.ix_(rows, cols)], ok[np.ix_(rows, cols)]
+        r, c = sub.shape
+        big = (float(sub[sok].max()) + 2 * u + 1.0) * (r + c + 1)   # 어떤 정상 배정 합보다도 큰 값
+        S = np.full((r + c, r + c), big)
+        S[:r, :c] = np.where(sok, sub, big)
+        S[np.arange(r), c + np.arange(r)] = u          # 행 i 가 짝 없이 남음
+        S[r + np.arange(c), np.arange(c)] = u          # 열 j 가 짝 없이 남음
+        S[r:, c:] = 0.0                                # 짝 없음끼리
+        assign = (solver or _hungarian_square)(S)
+        pairs += [(rows[i], cols[j]) for i, j in enumerate(assign[:r]) if j < c and sok[i, j]]
+    return sorted((int(i), int(j)) for i, j in pairs)
 
 
 def hungarian_manual(old, new, max_dist=50):
     """Hungarian 알고리즘 직접 구현(scipy 없이 NumPy) — 보너스 1. 앱·배치의 기본 매칭.
 
-    중심 거리 행렬에서 max_dist(50px) 를 넘는 쌍은 게이트로 막고, 남은 쌍 중 총거리가 최소인 배정을 고른다.
+    중심 거리 행렬에서 max_dist(50px) 를 넘는 쌍은 게이트로 막고, '짝 없음'에 25px(=max_dist/2) 비용을 준 뒤
+    총비용이 최소인 배정을 고른다(assign_min_cost).
     2026-12-08: 이전 판은 순열 전수 탐색(n! 시간)이라 Hungarian 이 아니었고 군중에서는 쓸 수 없었다 → 교체.
     """
     if not old or not new:

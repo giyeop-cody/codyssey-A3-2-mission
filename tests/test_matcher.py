@@ -81,3 +81,25 @@ def test_handout_example_greedy_swaps_but_hungarian_keeps_ids():
     old, new = [box(0), box(10)], [box(6), box(16)]
     assert sorted(greedy(old, new)) == [(0, 1), (1, 0)]            # B–x(4) 먼저 → 뒤바뀜
     assert sorted(hungarian_manual(old, new)) == [(0, 0), (1, 1)]  # 합 12 → 그대로
+
+
+def test_unmatched_cost_prevents_forcing_two_far_pairs():
+    # A–x 5, A–y 45, B–x 30, B–y 게이트 밖. 짝 개수 최대화(이전 판)는 A–y + B–x(합 75)를 골랐다.
+    # '짝 없음' 비용 25 를 두면 A–x(5) + B 없음(25) + y 없음(25) = 55 가 더 싸다 → 가까운 짝만 맺는다.
+    import numpy as np
+    from src.matcher import assign_min_cost
+    C = np.array([[5.0, 45.0], [30.0, 99.0]])
+    assert assign_min_cost(C, 50) == [(0, 0)]
+    assert assign_min_cost(C, 50, unmatched_cost=1000) == [(0, 1), (1, 0)]   # 짝 없음이 비싸면 개수 최대화
+
+
+def test_manual_and_scipy_hungarian_agree_on_tracker_problem():
+    import numpy as np
+    from src.matcher import hungarian, hungarian_manual
+    rng = np.random.default_rng(3)
+    for _ in range(30):
+        old = [tuple(b) for b in np.c_[rng.uniform(0, 300, (12, 2)), np.zeros((12, 2))]]
+        new = [tuple(b) for b in np.c_[rng.uniform(0, 300, (10, 2)), np.zeros((10, 2))]]
+        old = [(x, y, x + 10, y + 10) for x, y, *_ in old]; new = [(x, y, x + 10, y + 10) for x, y, *_ in new]
+        cost = lambda P: sum(np.hypot(old[i][0] - new[j][0], old[i][1] - new[j][1]) for i, j in P) + 25 * (22 - 2 * len(P))
+        assert abs(cost(hungarian(old, new)) - cost(hungarian_manual(old, new))) < 1e-6

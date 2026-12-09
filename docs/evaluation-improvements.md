@@ -34,6 +34,6 @@
 
 **문항 Q4-03**: ORB 또는 SIFT 특징점 매칭이 회전이나 가림 상황에서 성능이 떨어지는 이유는 무엇이며, 이를 완화하기 위해 어떤 방법을 시도해 보았고 그 결과는 어떠는지 정량적 데이터로 설명하라.
 
-**수정 후 답변**: ORB의 nfeatures/fast_threshold/ratio와 SIFT 대조를 추가했다. 동일 blur11 입력에서 기본 ORB 인라이어 0→민감 ORB(fastThreshold=5,nfeatures=1000) 17을 실측했다. SIFT는 해당 조건 인라이어 0으로 모든 기법의 개선을 주장하지 않는다. pause의 ID 유지 실패는 별도 조건 한계로 남긴다.
+**수정 후 답변**: ORB의 nfeatures/fast_threshold/ratio와 SIFT 대조를 추가했다. 실제 프레임(MOT17-02 건물 외벽) blur11 입력에서 기본 ORB 인라이어 23→민감 ORB(fastThreshold=5) 52를 실측했다. SIFT는 같은 조건 24로 모든 기법의 개선을 주장하지 않는다. 화면 전체 탐색에서는 특징점 500개로 600프레임 중 20프레임만 찾아 앱 기본값을 2,000개로 바꿨다(596프레임). pause의 ID 유지 실패는 별도 조건 한계로 남긴다.
 
 **근거**: [src/reid.py](../src/reid.py) · [scripts/evaluate_improvements.py](../scripts/evaluate_improvements.py) · [reports/evaluation-improvements.json](../reports/evaluation-improvements.json)

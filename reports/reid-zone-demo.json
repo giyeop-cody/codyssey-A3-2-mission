@@ -10,12 +10,12 @@
   ]
  },
  "frames": 600,
- "found_frames": 50,
+ "found_frames": 256,
  "found_first_last": [
-  293,
-  440
+  56,
+  514
  ],
- "reid_events": 48,
+ "reid_events": 133,
  "zone_video": "MOT17-02-FRCNN_960x540_20s.mp4",
  "zone": [
   600,

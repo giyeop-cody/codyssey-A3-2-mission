@@ -1,0 +1,414 @@
+{
+ "definition": [
+  "A. 영상 크기(해상도): 같은 영상을 640×360 · 960×540 · 1920×1080 으로 처리한다.",
+  "   고정 커널(3×3 열기 + 11×25 닫기, 960×540 기준으로 고름)과",
+  "   해상도에 비례한 커널(960×540 기준 크기 × 화면 높이/540)을 비교한다.",
+  "B. 물체 크기(960×540): 화면 전체에 같은 커널 대신 덩어리 크기에 맞춘 커널로 닫는다.",
+  "   - blob   : 3×3 열기 후 덩어리마다, 그 덩어리 키 h 에 비례한 커널(가로 0.12h · 세로 0.3h)로",
+  "              그 주변 영역을 닫는다. 큰 덩어리(몸통)는 큰 커널로 근처 조각(머리·발)까지 붙인다.",
+  "   - rows   : 원근. 지난 프레임 박스들로 '발 위치 y → 박스 키' 직선을 배우고,",
+  "              화면을 가로 띠 6개로 나눠 띠마다 예상 키에 비례한 커널로 닫는다.",
+  "",
+  "쪼개짐 지표는 scripts/experiment_fragmentation.py 와 같다. B 는 추적 지표(놓친 비율·엉뚱한 곳 박스·Switch)도 잰다."
+ ],
+ "object_size": {
+  "fixed 11x25 (default)": {
+   "mean_3videos": {
+    "boxes_per_frame": 11.34,
+    "boxes_per_detected_person": 1.34,
+    "split_person_pct": 21.6,
+    "detected_person_pct": 51.59,
+    "merged_box_pct": 21.85,
+    "false_box_pct": 19.66,
+    "missed_pct": 53.81,
+    "track_false_box_pct": 29.79,
+    "id_switch": 229
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 17.14,
+     "boxes_per_detected_person": 1.042,
+     "split_person_pct": 4.14,
+     "detected_person_pct": 50.98,
+     "merged_box_pct": 15.57,
+     "false_box_pct": 9.02,
+     "missed_pct": 50.76,
+     "track_false_box_pct": 6.38,
+     "id_switch": 114
+    },
+    "02": {
+     "boxes_per_frame": 8.09,
+     "boxes_per_detected_person": 1.678,
+     "split_person_pct": 36.84,
+     "detected_person_pct": 36.42,
+     "merged_box_pct": 29.15,
+     "false_box_pct": 9.71,
+     "missed_pct": 66.74,
+     "track_false_box_pct": 29.17,
+     "id_switch": 68
+    },
+    "09": {
+     "boxes_per_frame": 8.8,
+     "boxes_per_detected_person": 1.313,
+     "split_person_pct": 23.81,
+     "detected_person_pct": 67.38,
+     "merged_box_pct": 20.84,
+     "false_box_pct": 40.24,
+     "missed_pct": 43.92,
+     "track_false_box_pct": 53.81,
+     "id_switch": 47
+    }
+   }
+  },
+  "blob": {
+   "mean_3videos": {
+    "boxes_per_frame": 10.29,
+    "boxes_per_detected_person": 1.42,
+    "split_person_pct": 27.16,
+    "detected_person_pct": 46.24,
+    "merged_box_pct": 18.62,
+    "false_box_pct": 17.14,
+    "missed_pct": 58.7,
+    "track_false_box_pct": 29.23,
+    "id_switch": 244
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 15.87,
+     "boxes_per_detected_person": 1.115,
+     "split_person_pct": 10.59,
+     "detected_person_pct": 46.26,
+     "merged_box_pct": 10.6,
+     "false_box_pct": 5.28,
+     "missed_pct": 55.24,
+     "track_false_box_pct": 4.36,
+     "id_switch": 140
+    },
+    "02": {
+     "boxes_per_frame": 7.44,
+     "boxes_per_detected_person": 1.797,
+     "split_person_pct": 45.09,
+     "detected_person_pct": 30.68,
+     "merged_box_pct": 21.93,
+     "false_box_pct": 11.2,
+     "missed_pct": 72.03,
+     "track_false_box_pct": 32.97,
+     "id_switch": 57
+    },
+    "09": {
+     "boxes_per_frame": 7.56,
+     "boxes_per_detected_person": 1.357,
+     "split_person_pct": 25.81,
+     "detected_person_pct": 61.78,
+     "merged_box_pct": 23.32,
+     "false_box_pct": 34.93,
+     "missed_pct": 48.82,
+     "track_false_box_pct": 50.37,
+     "id_switch": 47
+    }
+   }
+  },
+  "rows": {
+   "mean_3videos": {
+    "boxes_per_frame": 11.76,
+    "boxes_per_detected_person": 1.48,
+    "split_person_pct": 27.93,
+    "detected_person_pct": 49.22,
+    "merged_box_pct": 16.95,
+    "false_box_pct": 19.87,
+    "missed_pct": 55.41,
+    "track_false_box_pct": 32.46,
+    "id_switch": 254
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 17.45,
+     "boxes_per_detected_person": 1.096,
+     "split_person_pct": 9.36,
+     "detected_person_pct": 50.43,
+     "merged_box_pct": 10.47,
+     "false_box_pct": 6.68,
+     "missed_pct": 51.1,
+     "track_false_box_pct": 5.65,
+     "id_switch": 129,
+     "height_model": [
+      0.1215,
+      27.0204
+     ]
+    },
+    "02": {
+     "boxes_per_frame": 9.4,
+     "boxes_per_detected_person": 2.091,
+     "split_person_pct": 56.31,
+     "detected_person_pct": 33.96,
+     "merged_box_pct": 18.7,
+     "false_box_pct": 9.25,
+     "missed_pct": 68.8,
+     "track_false_box_pct": 36.88,
+     "id_switch": 72,
+     "height_model": [
+      0.4224,
+      -73.3602
+     ]
+    },
+    "09": {
+     "boxes_per_frame": 8.44,
+     "boxes_per_detected_person": 1.258,
+     "split_person_pct": 18.11,
+     "detected_person_pct": 63.27,
+     "merged_box_pct": 21.69,
+     "false_box_pct": 43.67,
+     "missed_pct": 46.34,
+     "track_false_box_pct": 54.86,
+     "id_switch": 53,
+     "height_model": [
+      0.7973,
+      -108.8376
+     ]
+    }
+   }
+  }
+ },
+ "resolution": {
+  "640x360 fixed": {
+   "kernel_close": [
+    11,
+    25
+   ],
+   "mean_3videos": {
+    "boxes_per_frame": 8.99,
+    "boxes_per_detected_person": 1.22,
+    "split_person_pct": 15.63,
+    "detected_person_pct": 45.96,
+    "merged_box_pct": 25.91,
+    "false_box_pct": 18.36
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 13.87,
+     "boxes_per_detected_person": 1.018,
+     "split_person_pct": 1.78,
+     "detected_person_pct": 43.04,
+     "merged_box_pct": 18.13,
+     "false_box_pct": 7.33
+    },
+    "02": {
+     "boxes_per_frame": 6.22,
+     "boxes_per_detected_person": 1.438,
+     "split_person_pct": 29.45,
+     "detected_person_pct": 31.44,
+     "merged_box_pct": 32.98,
+     "false_box_pct": 12.14
+    },
+    "09": {
+     "boxes_per_frame": 6.88,
+     "boxes_per_detected_person": 1.191,
+     "split_person_pct": 15.66,
+     "detected_person_pct": 63.4,
+     "merged_box_pct": 26.61,
+     "false_box_pct": 35.6
+    }
+   }
+  },
+  "640x360 scaled": {
+   "kernel_close": [
+    7,
+    17
+   ],
+   "mean_3videos": {
+    "boxes_per_frame": 10.19,
+    "boxes_per_detected_person": 1.38,
+    "split_person_pct": 24.78,
+    "detected_person_pct": 49.03,
+    "merged_box_pct": 19.05,
+    "false_box_pct": 16.39
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 14.68,
+     "boxes_per_detected_person": 1.04,
+     "split_person_pct": 3.96,
+     "detected_person_pct": 45.66,
+     "merged_box_pct": 12.46,
+     "false_box_pct": 5.48
+    },
+    "02": {
+     "boxes_per_frame": 7.65,
+     "boxes_per_detected_person": 1.753,
+     "split_person_pct": 44.37,
+     "detected_person_pct": 31.79,
+     "merged_box_pct": 22.8,
+     "false_box_pct": 10.76
+    },
+    "09": {
+     "boxes_per_frame": 8.25,
+     "boxes_per_detected_person": 1.35,
+     "split_person_pct": 26.01,
+     "detected_person_pct": 69.64,
+     "merged_box_pct": 21.9,
+     "false_box_pct": 32.92
+    }
+   }
+  },
+  "960x540 fixed": {
+   "kernel_close": [
+    11,
+    25
+   ],
+   "mean_3videos": {
+    "boxes_per_frame": 11.34,
+    "boxes_per_detected_person": 1.34,
+    "split_person_pct": 21.6,
+    "detected_person_pct": 51.59,
+    "merged_box_pct": 21.85,
+    "false_box_pct": 19.66
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 17.14,
+     "boxes_per_detected_person": 1.042,
+     "split_person_pct": 4.14,
+     "detected_person_pct": 50.98,
+     "merged_box_pct": 15.57,
+     "false_box_pct": 9.02
+    },
+    "02": {
+     "boxes_per_frame": 8.09,
+     "boxes_per_detected_person": 1.678,
+     "split_person_pct": 36.84,
+     "detected_person_pct": 36.42,
+     "merged_box_pct": 29.15,
+     "false_box_pct": 9.71
+    },
+    "09": {
+     "boxes_per_frame": 8.8,
+     "boxes_per_detected_person": 1.313,
+     "split_person_pct": 23.81,
+     "detected_person_pct": 67.38,
+     "merged_box_pct": 20.84,
+     "false_box_pct": 40.24
+    }
+   }
+  },
+  "960x540 scaled": {
+   "kernel_close": [
+    11,
+    25
+   ],
+   "mean_3videos": {
+    "boxes_per_frame": 11.34,
+    "boxes_per_detected_person": 1.34,
+    "split_person_pct": 21.6,
+    "detected_person_pct": 51.59,
+    "merged_box_pct": 21.85,
+    "false_box_pct": 19.66
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 17.14,
+     "boxes_per_detected_person": 1.042,
+     "split_person_pct": 4.14,
+     "detected_person_pct": 50.98,
+     "merged_box_pct": 15.57,
+     "false_box_pct": 9.02
+    },
+    "02": {
+     "boxes_per_frame": 8.09,
+     "boxes_per_detected_person": 1.678,
+     "split_person_pct": 36.84,
+     "detected_person_pct": 36.42,
+     "merged_box_pct": 29.15,
+     "false_box_pct": 9.71
+    },
+    "09": {
+     "boxes_per_frame": 8.8,
+     "boxes_per_detected_person": 1.313,
+     "split_person_pct": 23.81,
+     "detected_person_pct": 67.38,
+     "merged_box_pct": 20.84,
+     "false_box_pct": 40.24
+    }
+   }
+  },
+  "1920x1080 fixed": {
+   "kernel_close": [
+    11,
+    25
+   ],
+   "mean_3videos": {
+    "boxes_per_frame": 15.49,
+    "boxes_per_detected_person": 1.52,
+    "split_person_pct": 29.14,
+    "detected_person_pct": 58.33,
+    "merged_box_pct": 17.06,
+    "false_box_pct": 24.77
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 21.32,
+     "boxes_per_detected_person": 1.123,
+     "split_person_pct": 11.92,
+     "detected_person_pct": 56.86,
+     "merged_box_pct": 11.25,
+     "false_box_pct": 10.07
+    },
+    "02": {
+     "boxes_per_frame": 12.96,
+     "boxes_per_detected_person": 1.97,
+     "split_person_pct": 41.95,
+     "detected_person_pct": 45.25,
+     "merged_box_pct": 24.57,
+     "false_box_pct": 16.4
+    },
+    "09": {
+     "boxes_per_frame": 12.19,
+     "boxes_per_detected_person": 1.454,
+     "split_person_pct": 33.54,
+     "detected_person_pct": 72.88,
+     "merged_box_pct": 15.35,
+     "false_box_pct": 47.83
+    }
+   }
+  },
+  "1920x1080 scaled": {
+   "kernel_close": [
+    23,
+    51
+   ],
+   "mean_3videos": {
+    "boxes_per_frame": 10.56,
+    "boxes_per_detected_person": 1.42,
+    "split_person_pct": 26.38,
+    "detected_person_pct": 50.1,
+    "merged_box_pct": 18.36,
+    "false_box_pct": 15.65
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 15.19,
+     "boxes_per_detected_person": 1.044,
+     "split_person_pct": 4.4,
+     "detected_person_pct": 46.74,
+     "merged_box_pct": 12.6,
+     "false_box_pct": 5.5
+    },
+    "02": {
+     "boxes_per_frame": 8.02,
+     "boxes_per_detected_person": 1.832,
+     "split_person_pct": 46.47,
+     "detected_person_pct": 32.44,
+     "merged_box_pct": 21.11,
+     "false_box_pct": 9.29
+    },
+    "09": {
+     "boxes_per_frame": 8.48,
+     "boxes_per_detected_person": 1.377,
+     "split_person_pct": 28.28,
+     "detected_person_pct": 71.13,
+     "merged_box_pct": 21.37,
+     "false_box_pct": 32.16
+    }
+   }
+  }
+ }
+}

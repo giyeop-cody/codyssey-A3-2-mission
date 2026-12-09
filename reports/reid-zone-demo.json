@@ -15,7 +15,7 @@
   56,
   514
  ],
- "reid_events": 133,
+ "reid_events": 106,
  "zone_video": "MOT17-02-FRCNN_960x540_20s.mp4",
  "zone": [
   600,
@@ -24,6 +24,6 @@
   420
  ],
  "zone_frames": 600,
- "intrusion_events": 198,
- "intrusion_tracks": 31
+ "intrusion_events": 104,
+ "intrusion_tracks": 20
 }

@@ -1,0 +1,343 @@
+{
+ "definition": [
+  "MOT17-04·02·09 앞 600프레임(960×540)에서 '화면에 보이는 박스'를 잰다.",
+  "",
+  "  보이는 박스/프레임 : 이번 프레임에 짝지어져 화면에 그려지는 Track 수",
+  "  놓친 비율          : 보이는 사람(가시도 > 0.5) 중 50px 안에 표시 박스가 없던 비율 (앱 지표와 같음)",
+  "  엉뚱한 곳 박스     : 50px 안에 정답 사람이 없는 표시 박스 비율",
+  "  쪼개진 사람        : 표시 박스가 2개 이상 붙은 사람 비율",
+  "  ID Switch          : 3개 영상 합",
+  "",
+  "거르기",
+  "  confirm N  : N 프레임 이상 이어진 Track 만 표시 (잠깐 생겼다 사라지는 박스 숨김)",
+  "  area xK    : 최소 넓이 K 배 (기본 화면의 0.02%)",
+  "  shape      : 세로 ≥ 0.6 × 가로 인 박스만 (src/people.py person_like)",
+  "  perspective: 지난 박스로 '발 위치 → 키' 직선을 배우고(src/perspective.py), 그 자리 예상 키의 40% 보다",
+  "               작은 박스를 버림",
+  "  contained  : 다른 박스 안에 넓이 80% 이상 들어간 박스를 버림",
+  "",
+  "    python scripts/experiment_box_filters.py    # → reports/box-filters.json"
+ ],
+ "results": {
+  "default": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 11.38,
+    "missed_pct": 53.74,
+    "false_box_pct": 29.84,
+    "split_person_pct": 21.69,
+    "id_switch": 232
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 17.19,
+     "missed_pct": 50.65,
+     "false_box_pct": 6.4,
+     "split_person_pct": 4.18,
+     "id_switch": 117
+    },
+    "02": {
+     "shown_boxes_per_frame": 8.11,
+     "missed_pct": 66.69,
+     "false_box_pct": 29.22,
+     "split_person_pct": 36.92,
+     "id_switch": 68
+    },
+    "09": {
+     "shown_boxes_per_frame": 8.84,
+     "missed_pct": 43.89,
+     "false_box_pct": 53.89,
+     "split_person_pct": 23.98,
+     "id_switch": 47
+    }
+   }
+  },
+  "confirm 3": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 10.8,
+    "missed_pct": 54.86,
+    "false_box_pct": 28.46,
+    "split_person_pct": 20.14,
+    "id_switch": 227
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 16.75,
+     "missed_pct": 51.43,
+     "false_box_pct": 6.07,
+     "split_person_pct": 3.67,
+     "id_switch": 115
+    },
+    "02": {
+     "shown_boxes_per_frame": 7.58,
+     "missed_pct": 67.74,
+     "false_box_pct": 27.58,
+     "split_person_pct": 34.8,
+     "id_switch": 68
+    },
+    "09": {
+     "shown_boxes_per_frame": 8.06,
+     "missed_pct": 45.42,
+     "false_box_pct": 51.74,
+     "split_person_pct": 21.96,
+     "id_switch": 44
+    }
+   }
+  },
+  "confirm 5": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 10.32,
+    "missed_pct": 55.95,
+    "false_box_pct": 27.39,
+    "split_person_pct": 19.0,
+    "id_switch": 215
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 16.37,
+     "missed_pct": 52.2,
+     "false_box_pct": 5.88,
+     "split_person_pct": 3.41,
+     "id_switch": 108
+    },
+    "02": {
+     "shown_boxes_per_frame": 7.15,
+     "missed_pct": 68.84,
+     "false_box_pct": 26.26,
+     "split_person_pct": 33.07,
+     "id_switch": 62
+    },
+    "09": {
+     "shown_boxes_per_frame": 7.43,
+     "missed_pct": 46.82,
+     "false_box_pct": 50.04,
+     "split_person_pct": 20.51,
+     "id_switch": 45
+    }
+   }
+  },
+  "area x3": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 7.5,
+    "missed_pct": 62.17,
+    "false_box_pct": 23.6,
+    "split_person_pct": 13.0,
+    "id_switch": 160
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 11.34,
+     "missed_pct": 63.5,
+     "false_box_pct": 2.12,
+     "split_person_pct": 0.28,
+     "id_switch": 70
+    },
+    "02": {
+     "shown_boxes_per_frame": 5.38,
+     "missed_pct": 75.27,
+     "false_box_pct": 28.04,
+     "split_person_pct": 26.43,
+     "id_switch": 53
+    },
+    "09": {
+     "shown_boxes_per_frame": 5.78,
+     "missed_pct": 47.74,
+     "false_box_pct": 40.65,
+     "split_person_pct": 12.29,
+     "id_switch": 37
+    }
+   }
+  },
+  "shape": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 11.09,
+    "missed_pct": 54.14,
+    "false_box_pct": 29.09,
+    "split_person_pct": 21.12,
+    "id_switch": 231
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 16.96,
+     "missed_pct": 50.93,
+     "false_box_pct": 6.0,
+     "split_person_pct": 4.2,
+     "id_switch": 118
+    },
+    "02": {
+     "shown_boxes_per_frame": 7.86,
+     "missed_pct": 66.75,
+     "false_box_pct": 28.44,
+     "split_person_pct": 35.77,
+     "id_switch": 67
+    },
+    "09": {
+     "shown_boxes_per_frame": 8.44,
+     "missed_pct": 44.75,
+     "false_box_pct": 52.84,
+     "split_person_pct": 23.39,
+     "id_switch": 46
+    }
+   }
+  },
+  "perspective": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 9.53,
+    "missed_pct": 55.94,
+    "false_box_pct": 22.52,
+    "split_person_pct": 14.52,
+    "id_switch": 202
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 15.6,
+     "missed_pct": 53.23,
+     "false_box_pct": 4.98,
+     "split_person_pct": 2.25,
+     "id_switch": 98
+    },
+    "02": {
+     "shown_boxes_per_frame": 6.93,
+     "missed_pct": 68.0,
+     "false_box_pct": 21.39,
+     "split_person_pct": 31.29,
+     "id_switch": 62
+    },
+    "09": {
+     "shown_boxes_per_frame": 6.07,
+     "missed_pct": 46.59,
+     "false_box_pct": 41.2,
+     "split_person_pct": 10.02,
+     "id_switch": 42
+    }
+   }
+  },
+  "contained": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 10.82,
+    "missed_pct": 54.57,
+    "false_box_pct": 27.64,
+    "split_person_pct": 19.61,
+    "id_switch": 230
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 17.18,
+     "missed_pct": 50.66,
+     "false_box_pct": 6.4,
+     "split_person_pct": 4.1,
+     "id_switch": 119
+    },
+    "02": {
+     "shown_boxes_per_frame": 7.51,
+     "missed_pct": 67.35,
+     "false_box_pct": 27.18,
+     "split_person_pct": 33.65,
+     "id_switch": 65
+    },
+    "09": {
+     "shown_boxes_per_frame": 7.76,
+     "missed_pct": 45.7,
+     "false_box_pct": 49.35,
+     "split_person_pct": 21.09,
+     "id_switch": 46
+    }
+   }
+  },
+  "shape + perspective + confirm 3": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 8.94,
+    "missed_pct": 57.32,
+    "false_box_pct": 20.49,
+    "split_person_pct": 13.15,
+    "id_switch": 197
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 15.09,
+     "missed_pct": 54.09,
+     "false_box_pct": 4.39,
+     "split_person_pct": 1.78,
+     "id_switch": 98
+    },
+    "02": {
+     "shown_boxes_per_frame": 6.37,
+     "missed_pct": 69.01,
+     "false_box_pct": 19.55,
+     "split_person_pct": 28.44,
+     "id_switch": 61
+    },
+    "09": {
+     "shown_boxes_per_frame": 5.37,
+     "missed_pct": 48.85,
+     "false_box_pct": 37.53,
+     "split_person_pct": 9.22,
+     "id_switch": 38
+    }
+   }
+  },
+  "shape + perspective + contained + confirm 3": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 8.79,
+    "missed_pct": 57.56,
+    "false_box_pct": 19.77,
+    "split_person_pct": 12.0,
+    "id_switch": 195
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 15.09,
+     "missed_pct": 54.1,
+     "false_box_pct": 4.4,
+     "split_person_pct": 1.75,
+     "id_switch": 100
+    },
+    "02": {
+     "shown_boxes_per_frame": 5.99,
+     "missed_pct": 69.32,
+     "false_box_pct": 17.68,
+     "split_person_pct": 25.51,
+     "id_switch": 58
+    },
+    "09": {
+     "shown_boxes_per_frame": 5.28,
+     "missed_pct": 49.27,
+     "false_box_pct": 37.24,
+     "split_person_pct": 8.75,
+     "id_switch": 37
+    }
+   }
+  },
+  "area x3 + shape + confirm 3": {
+   "mean_3videos": {
+    "shown_boxes_per_frame": 7.02,
+    "missed_pct": 63.57,
+    "false_box_pct": 21.45,
+    "split_person_pct": 11.5,
+    "id_switch": 156
+   },
+   "per_video": {
+    "04": {
+     "shown_boxes_per_frame": 11.02,
+     "missed_pct": 64.25,
+     "false_box_pct": 1.75,
+     "split_person_pct": 0.18,
+     "id_switch": 68
+    },
+    "02": {
+     "shown_boxes_per_frame": 4.93,
+     "missed_pct": 76.14,
+     "false_box_pct": 25.81,
+     "split_person_pct": 23.75,
+     "id_switch": 53
+    },
+    "09": {
+     "shown_boxes_per_frame": 5.1,
+     "missed_pct": 50.32,
+     "false_box_pct": 36.79,
+     "split_person_pct": 10.56,
+     "id_switch": 35
+    }
+   }
+  }
+ }
+}

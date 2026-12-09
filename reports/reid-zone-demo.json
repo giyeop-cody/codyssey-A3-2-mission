@@ -1,0 +1,29 @@
+{
+ "reid_video": "MOT17-11-FRCNN_960x540_20s.mp4",
+ "reid_reference": {
+  "frame": 301,
+  "box": [
+   760,
+   0,
+   960,
+   120
+  ]
+ },
+ "frames": 600,
+ "found_frames": 50,
+ "found_first_last": [
+  293,
+  440
+ ],
+ "reid_events": 48,
+ "zone_video": "MOT17-02-FRCNN_960x540_20s.mp4",
+ "zone": [
+  600,
+  300,
+  760,
+  420
+ ],
+ "zone_frames": 600,
+ "intrusion_events": 198,
+ "intrusion_tracks": 31
+}

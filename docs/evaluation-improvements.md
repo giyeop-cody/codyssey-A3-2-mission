@@ -24,7 +24,7 @@
 
 **문항 Q1-05**: 분석 보고서에 ID Switch 횟수와 조건별(겨침, 정지, 조명 변화) 실패율이 표로 정리되어 있으며, 측정 기준이 명시되어 있는가?
 
-**수정 후 답변**: 추적 실패 사건 수와 별도로 missed_object_frames/eligible_object_frames ×100의 실패율을 추가했다. 가림≥50% 제외와 분모를 보고한다. 3회 동일 합성 대조의 single/cross/pause/light 평균 실패율은 4.697/4.545/7.955/6.212%다. 사건 수와 프레임 비율은 서로 다른 값이다.
+**수정 후 답변**: 추적 실패 사건 수와 별도로 missed_object_frames/eligible_object_frames ×100의 실패율을 추가했다. 가림≥50% 제외와 분모를 보고한다. 조건별 실패율은 실제 영상 사건 구간(MOT17-04·02·09)에서 잰다(README 5.1절). 사건 수와 프레임 비율은 서로 다른 값이다.
 
 **근거**: [src/evaluate.py](../src/evaluate.py) · [reports/metrics.json](../reports/metrics.json) · [reports/evaluation-improvements.json](../reports/evaluation-improvements.json) · [scripts/evaluate_improvements.py](../scripts/evaluate_improvements.py)
 

@@ -39,4 +39,4 @@ python scripts/convert_mot.py --root data/external/MOT17 --out data/mot17.csv
 python -m src.batch --input data/external/MOT17/train/MOT17-04/img1 --report reports/mot17-04.json
 ```
 
-데이터셋을 내려받지 못하는 환경에서는 `python data/synth.py`를 사용한다. 합성 데이터 결과와 공개 실데이터 결과를 같은 표에 섞지 않고 별도 구분한다.
+모든 측정은 이 공개 데이터셋으로만 한다. 내려받기: `python scripts/fetch_mot17.py`, `python scripts/evaluate_benchmark.py`.

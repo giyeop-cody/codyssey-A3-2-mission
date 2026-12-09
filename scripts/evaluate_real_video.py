@@ -1,4 +1,4 @@
-"""Public real-video benchmark, separate from synthetic/manual condition trials.
+"""Public real-video benchmark, separate from the manual condition event windows.
 
 Download 600 original MOT17-11 frames via fetch_real_video.py; run unchanged MOG2,
 mask cleaning, detector and greedy tracker. Ground truth is MOT pedestrian class 1,

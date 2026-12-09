@@ -7,7 +7,7 @@ from .tracker import Tracker
 def process(input_path, report_path, match='hungarian_manual'):
  import pathlib as _pl
  if not _pl.Path(input_path).exists():
-  raise SystemExit(f"error: input not found: {input_path} (먼저 `python data/synth.py --video {input_path}` 로 생성)")
+  raise SystemExit(f"error: input not found: {input_path} (예: videos/MOT17-11-FRCNN_960x540_20s.mp4)")
  cap=cv2.VideoCapture(str(input_path)); sub=create_mog2(); tracker=Tracker(match=match); frames=0; detections=0; t0=time.perf_counter()
  while True:
   ok,frame=cap.read()
@@ -21,5 +21,5 @@ def process(input_path, report_path, match='hungarian_manual'):
  import pathlib; p=pathlib.Path(report_path); p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(result,indent=2)); return result
 if __name__=='__main__':
  p=argparse.ArgumentParser(); p.add_argument('--input',required=True); p.add_argument('--report',default='reports/video-benchmark.json')
- p.add_argument('--match',default='hungarian_manual',choices=['hungarian_manual','greedy','hungarian','iou','kalman'])
+ p.add_argument('--match',default='hungarian_manual',choices=['hungarian_manual','greedy','hungarian','iou','kalman','kalman_hungarian'])
  a=p.parse_args(); print(process(a.input,a.report,a.match))

@@ -12,7 +12,7 @@
 6. 한 sequence 전체 평가
 7. ID Switch·추적 실패·visibility·FPS 기록
 8. `reports/mot17-<sequence>.json/.md` 생성
-9. 합성 결과와 실데이터 결과 분리
+9. 모든 결과를 실데이터로 측정
 10. README·`report/analysis.md`·studylog 업데이트
 
 ## 문제 해결 규칙

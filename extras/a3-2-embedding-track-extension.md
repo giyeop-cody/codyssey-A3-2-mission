@@ -50,7 +50,7 @@ candidate bbox
 
 개발 순서:
 
-1. 합성·MOT annotation으로 bbox 포맷 통일
+1. MOT annotation으로 bbox 포맷 통일
 2. 경량 person detector 선택
 3. detector confidence와 bbox 저장
 4. false positive·miss 측정
@@ -171,7 +171,6 @@ Tracklet마다 원본 얼굴 이미지가 아니라 최소 정보와 품질 좋�
 반드시 다음 결과를 분리한다.
 
 ```text
-synthetic baseline
 single-camera MOT benchmark
 cross-camera Re-ID benchmark
 edge system benchmark
@@ -189,7 +188,7 @@ A3-2 미션 레포에서 실제로 구현·제출하는 범위는 다음으로 �
 - 정지·가림·교차 상황의 ID 상태 관리
 - ORB 또는 소형 appearance baseline
 - 작은 gallery의 top-K embedding 검색 예제
-- 합성·공개 단일 시퀀스 기준 정량 평가
+- 공개 단일 시퀀스 기준 정량 평가
 - 한계와 다음 프로젝트 제안 문서화
 
 다음 항목은 설계 문서에서만 다루며 A3-2 필수 구현으로 확장하지 않는다.

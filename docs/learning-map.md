@@ -45,7 +45,7 @@
 | A3-2-T10 | 특징점 재인식 | ORB + RANSAC | 변형 10종 표(추출·매칭·매칭률·인라이어) | 10 | T6 | ☑ report §4 (blur11 붕괴 0/0 포함) |
 | A3-2-T11 | ReID 파이프라인 | 재인식 로그 | TARGET DETECTED 앱 연결 + ID 재사용 시점 기록 | 5 | T10 | ☑ `--reid-log` found/lost/untracked/ID new·reused 기록 · `reports/reid-log.csv` |
 | A3-2-T12 | 보고서·그래프 | `report/analysis.md` | 목표1~4 "내 답" + 재현 커맨드 | 8 | T9,T10 | ☑ 2026-12-08 정정 후 수치판 |
-| A3-2-T13 | 리팩·재현·채점 | README | 클론 후 재현 시퀀스 | 4 | T12 | ☑ synth→evaluate→batch→strict pytest |
+| A3-2-T13 | 리팩·재현·채점 | README | 클론 후 재현 시퀀스 | 4 | T12 | ☑ fetch_mot17→evaluate→batch→strict pytest |
 
 ## 4. 위험 · Plan B (studylog 04-plan 의 원본 표를 그대로 옮긴 것)
 

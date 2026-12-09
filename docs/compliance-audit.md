@@ -12,16 +12,16 @@
 - Tracker ID 발급·유지·dropout·소멸: `src/tracker.py`, `tests/test_tracker.py`
 - Greedy/Hungarian/수동 Hungarian/IoU/centroid Kalman: `src/matcher.py`, `src/kalman.py`
 - ORB·BFMatcher·RANSAC 및 "TARGET DETECTED" 앱 연결·재인식 로그(`--reid-log`): `src/reid.py`, `src/app.py`
-- 합성 평가, 헤드리스 MP4 평가, MOT 포맷 변환: `src/evaluate.py`, `src/batch.py`, `scripts/convert_mot.py`
+- 실제 영상(MOT17) 평가, 헤드리스 MP4 평가, MOT 포맷 변환: `src/evaluate.py`, `src/batch.py`, `scripts/convert_mot.py`
 - 보고서·학습로그·데이터셋 출처·재현 명령: `report/`, `docs/`, `reports/`
 
 재검증 명령:
 
 ```bash
 python -m py_compile src/*.py scripts/*.py
-python data/synth.py --out data/synth
+python scripts/fetch_mot17.py
 python -m src.evaluate
-python -m src.batch --input data/validation.mp4 --report reports/video-benchmark.json
+python -m src.batch --input videos/MOT17-11-FRCNN_960x540_20s.mp4 --report reports/video-benchmark.json
 MISSION_STRICT=1 pytest -q
 ```
 
@@ -30,11 +30,11 @@ MISSION_STRICT=1 pytest -q
 ## 남은 항목과 정확한 판정
 
 1. **MOT17/Kaggle/VisDrone 원본 실측** — 미실행. 원본은 대용량·라이선스 때문에 저장소에 넣지 않았고, 다운로드 후 변환기와 batch 평가를 실행해야 한다.
-2. **실제 가림 50% 제외 규칙** — 합성 영상에는 실제 가림 annotation이 없어 미검증. 실제 MOT sequence에서 visibility 필드를 연결해야 한다.
+2. **실제 가림 50% 제외 규칙** — 당시 미검증. 이후 MOT17 visibility 필드로 연결했다.
 3. **공식 MOTA/IDF1** — 원문 필수는 아니지만 제출 신뢰도를 위해 추가 권장. 현재는 ID Switch·추적 실패 자체 지표를 사용한다.
-4. **실시간 성능 보장** — 2.565ms/frame은 합성 MP4·현재 환경 기준이며 웹캠/실제 영상 보장은 아니다.
+4. **실시간 성능 보장** — 당시 측정은 실제 영상 기준이 아니었다. 이후 MOT17-11 영상으로 다시 쟀다(README 9.6절).
 5. **SIFT 선택지** — 원문은 ORB 또는 SIFT이므로 ORB 구현으로 요구 충족. SIFT는 선택 사항으로 남긴다.
-6. **보고서 수치 자동화** — `reports/metrics.json`의 합성 benchmark 값은 재현 가능한 기준선이다. 실제 MOT 수치로 교체할 때 `reports/`를 다시 생성해야 한다.
+6. **보고서 수치 자동화** — 이후 `reports/metrics.json` 전체를 실제 MOT17 측정으로 교체했다.
 
 ## 오류·불일치 처리
 
@@ -57,21 +57,21 @@ MISSION_STRICT=1 pytest -q
    `test_gates.py` 는 json 읽기만. → 실측 드라이버·산출물 구조 검증으로 교체. 새 gates.json 은
    `measured: true` + 환경 버전 + 측정 시각을 각인.
 2. **`MISSION_STRICT` 미구현** — 광고만 되고 코드 없음. → conftest `needs()` 가
-   single/cross 재계산 대조(기록 min..max 범위)를 수행.
-3. **재현 누락** — `data/synth.py`·`data/validation.mp4` 가 역사(23커밋)에 한 번도 없음.
-   → `data/synth.py` 추가(studylog probe 설계 이식·시드 고정), `.gitignore` 는 스크립트만 추적.
+   재계산 대조를 수행(현재는 MOT17-04 사건 구간 재계산).
+3. **재현 누락** — 측정 입력을 만드는 스크립트가 역사(23커밋)에 한 번도 없음.
+   → 입력 생성 스크립트 추가. 이후 측정 입력은 공개 MOT17 영상으로 바뀌었다(`scripts/fetch_mot17.py`).
 4. **수치 오류** — `single.tracking_failure` 하드코딩 0 ↔ studylog E1/E6 실측 1. → 실측 1.0±0.0.
 5. **알고리즘 버그** — `matcher.hungarian_manual` 이 len(old)>len(new) 에서 첫 r행만 후보
    (트랙 영구 배제 → ID 난립). → 직교 정정 + 비대칭 회귀 테스트.
 6. **침묵 실패** — `src.batch` 가 입력 없으면 0프레임·exit 0 으로 reports 덮어씀
    (검증 세션이 실제로 덮어쓴 뒤 복원으로 입증). → 명시적 SystemExit.
-7. **문서 불일치** — README "완료 0/13"·"테스트 10"·"게이트 출처 synthetic 자기표시" 등이
+7. **문서 불일치** — README "완료 0/13"·"테스트 10"·"게이트 출처 자기표시" 등이
    실제(13중 12☑·15 테스트·실측 게이트)와 불일치. → README·analysis·learning-map 갱신.
 
 ### 재감사 결과
 
-- `python data/synth.py … && python -m src.evaluate && python -m src.batch … && MISSION_STRICT=1 pytest -q`
-  전체 시퀀스 클론 직후 실행 가능(영상은 gitignore — 생성 명령 포함).
+- `python scripts/fetch_mot17.py && python -m src.evaluate && python -m src.batch … && MISSION_STRICT=1 pytest -q`
+  전체 시퀀스 클론 직후 실행 가능(원본 프레임은 gitignore — 내려받기 명령 포함).
 - 당시 테스트 **15 passed**(기본 0.4s · strict 4.9s).
 - 원문 표 형식 준수: 추적 표 테스트 횟수 10/10/5/5 열 · 특징점 표 5조건 3열(+인라이어) ·
   학습률 ≥3종 관찰 · 보너스 4종 중 Hungarian(직접)·IoU·Kalman 구현, 침입 감지 구역은 당시 미구현 → 2026-12-08 `--zone` 으로 구현.

@@ -11,10 +11,10 @@ from src.app import make_state, process_frame
 from src.reid import orb_match
 
 @pytest.fixture(scope='module')
-def validation_video(tmp_path_factory):
-    from conftest import synth
-    path = tmp_path_factory.mktemp('video') / 'validation.mp4'
-    synth.write_validation_video(path)
+def validation_video():
+    from pathlib import Path
+    path = Path(__file__).resolve().parents[1] / 'videos' / 'MOT17-02-FRCNN_960x540_20s.mp4'
+    assert path.exists(), path
     return str(path)
 
 
@@ -42,7 +42,7 @@ def test_process_frame_pipeline_runs_and_tracks(validation_video):
         assert isinstance(fps, float) and fps > 0
         assert found is False  # reference 없음
         total_tracks += len(tracks)
-    # validation.mp4(single+cross) 에는 움직이는 객체가 있어 검출·추적이 발생해야 함
+    # MOT17-02 광장 영상에는 걸어가는 사람이 있어 검출·추적이 발생해야 함
     assert total_tracks > 0, "프레임에서 한 번도 객체가 검출/추적되지 않음"
 
 
@@ -63,7 +63,7 @@ def test_process_frame_with_reference_exercises_found_branch(validation_video):
     cap = cv2.VideoCapture(validation_video)
     ok, frame = cap.read()
     cap.release()
-    assert ok, 'Generated validation video must decode successfully'
+    assert ok, 'MOT17-02 video must decode successfully'
     tex = (np.random.rand(140, 140) * 255).astype(np.uint8)
     # reference PNG 를 임시 파일로 만들어 make_state 가 로드하게 함
     import pathlib, tempfile

@@ -185,12 +185,11 @@ python -m src.app --input 영상.mp4 --reference 타겟.png \
 ### 실험 재현
 
 ```bash
-python data/synth.py --out data/synth --video data/validation.mp4   # 합성 시나리오 + 검증 영상 (시드 고정)
-python -m src.evaluate                       # 합성 10/10/5/5 시행 → reports/metrics.json · gates.json · measurement-log.csv
+python scripts/fetch_mot17.py                # MOT17 원본 프레임·정답 (CC BY-NC-SA 3.0)
+python -m src.evaluate                       # MOT17-04·02·09 사건 구간·짝짓기·학습률·커널·ORB·처리 시간 → reports/metrics.json · gates.json · measurement-log.csv
 python scripts/render_measurement_report.py  # report/measurement-reverification.md
-python -m src.batch --input data/validation.mp4 --report reports/video-benchmark.json
-python scripts/demo_reid_zone.py             # 재인식 로그·침입 구역 시연 → reports/reid-log.csv · zone-log.csv
-python scripts/fetch_mot17.py                # MOT17 영상 (CC BY-NC-SA 3.0)
+python -m src.batch --input videos/MOT17-11-FRCNN_960x540_20s.mp4 --report reports/video-benchmark.json
+python scripts/demo_reid_zone.py             # 재인식 로그(MOT17-11)·침입 구역(MOT17-02) → reports/reid-log.csv · zone-log.csv
 python scripts/evaluate_benchmark.py         # 공개 영상 18개 측정 (6절)
 python scripts/summarize_benchmarks.py
 python scripts/experiment_improvements.py    # 1차 개선 5가지 방식 비교 (7절, OpenCV 4.x)
@@ -205,7 +204,7 @@ python scripts/experiment_matching.py eval --combos "$(python -c 'import json;pr
 python scripts/summarize_matching.py
 python scripts/make_readme_figures.py        # README 그림 3개
 python -m pytest -q                          # OpenCV 4.11: 59 passed / 5.x: 58 passed, 1 skipped
-MISSION_STRICT=1 python -m pytest -q         # + 합성 single/cross 재계산 대조 (불일치 시 실패)
+MISSION_STRICT=1 python -m pytest -q         # + MOT17-04 사건 30구간 재계산 대조 (불일치 시 실패)
 ```
 
 `reports/*.json` 의 계측 카운트(시나리오·매칭·재인식·검출·Track 수)는 재실행해도 같다. 처리 시간과 타임스탬프만 실행 환경에 따라 달라진다.
@@ -224,11 +223,10 @@ src/
   matcher.py        매칭 전략: Hungarian(NumPy 직접 구현, 기본) / scipy Hungarian(대조용) / greedy / IoU
   kalman.py         cv2.KalmanFilter 등속 모델 래퍼
   reid.py           ORB + 비율 검사 + RANSAC 호모그래피 → 인라이어 ≥10 이면 'TARGET DETECTED'
-  evaluate.py       합성 시나리오 측정기: ID Switch, 추적 실패, 유지율, 학습률·커널 스윕, 매칭 비교
+  evaluate.py       실제 영상(MOT17) 측정기: 사건 구간 ID Switch·추적 실패, 짝짓기 비교, 학습률·커널 비교, ORB, 처리 시간
   batch.py          헤드리스 영상 처리 성능 측정
   people.py         (1차 개선) HOG 보행자 검출, 카메라 이동 판정, HybridDetector
   appearance.py     (2차 개선) HSV 색 지문, FingerprintTracker (멈춤 유지·지문 짝짓기)
-data/synth.py       결정론적 합성 시나리오 생성기 (single / cross / pause / light)
 scripts/            공개 영상 다운로드, 정답 대조, 벤치마크, 개선 실험, 그림 생성
 videos/             MOT17 원본 영상 4개 (960×540, 20초) — 직접 검토에 쓴 영상
 reports/            모든 수치의 출처 (metrics.json, benchmarks/, improvements/, rules/, manual-review*/)

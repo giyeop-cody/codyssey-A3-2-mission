@@ -36,8 +36,8 @@ Track B — 확장 학습: AI CV / Re-ID
 | ORB 또는 SIFT 재인식 | `reid.py`의 ORB | 일치 |
 | Target Found 표시 | `app.py` | 일치 |
 | ID Switch·추적 실패 측정 | `reports/metrics.json`, 평가 문서 | 기준선 구현 |
-| 배경 학습률 3종 비교 | 합성 benchmark·학습로그 | 실측 재현 자료로 분리 |
-| 겹침·정지·조명 변화 분석 | 합성 시나리오 | 일치하나 실영상 추가 가능 |
+| 배경 학습률 3종 비교 | 실제 영상 비교·학습로그 | 일치 |
+| 겹침·정지·조명 변화 분석 | 실제 영상 사건 구간 | 일치 |
 | 딥러닝 Person Detector | 원문 필수 아님 | 확장 트랙 |
 | Person Re-ID embedding | 원문 필수 아님 | 확장 트랙 |
 | 수천 명 gallery 검색 | 원문 범위 아님 | 후속 프로젝트 |

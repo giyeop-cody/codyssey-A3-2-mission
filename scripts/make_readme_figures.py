@@ -85,12 +85,13 @@ def methods_chart():
 
 def matching_chart():
     m = json.loads((ROOT / 'reports/metrics.json').read_text())
-    names = {'greedy': 'greedy (기본)', 'hungarian': 'Hungarian (scipy)', 'hungarian_manual': 'Hungarian (직접)',
-             'iou': 'IoU', 'kalman': 'Kalman'}
+    names = {'greedy': 'greedy (원형)', 'hungarian': 'Hungarian (scipy)', 'hungarian_manual': 'Hungarian (직접, 기본)',
+             'iou': 'IoU', 'kalman': '칼만', 'kalman_hungarian': '칼만+Hungarian'}
     keys = list(names)
-    fig, axes = plt.subplots(1, 2, figsize=(10, 3.4), dpi=150)
+    sw = [m['matching'][k] for k in keys]
+    fig, axes = plt.subplots(1, 2, figsize=(10, 3.6), dpi=150)
     for ax, vals, title, xmax, fmt in (
-            (axes[0], [m['matching'][k] for k in keys], 'ID Switch 평균 (낮을수록 좋음)', 0.8, '{:.1f}'),
+            (axes[0], sw, 'ID Switch 합 (낮을수록 좋음)', max(sw) * 1.15, '{:.0f}'),
             (axes[1], [m['matching_retention_pct'][k] for k in keys], '추적 유지율 (높을수록 좋음)', 100, '{:.1f}%')):
         style(ax)
         y = np.arange(len(keys))
@@ -101,7 +102,7 @@ def matching_chart():
         ax.invert_yaxis(); ax.set_xlim(0, xmax)
         ax.set_title(title, loc='left', fontsize=11, color=INK)
     axes[1].set_yticks([])
-    fig.suptitle('매칭 전략 비교 — 합성 겹침 시나리오 10회', x=0.01, ha='left', fontsize=12, color=INK)
+    fig.suptitle('짝짓기 비교 — MOT17-02·04·09 각 20초, 같은 검출(MOG2)', x=0.01, ha='left', fontsize=12, color=INK)
     fig.tight_layout(rect=(0, 0, 1, 0.92))
     fig.savefig(FIG / 'matching_bonus.png', facecolor='white')
 

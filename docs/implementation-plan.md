@@ -19,7 +19,7 @@ report/    최종 분석 보고서
 |---|---|---|
 | 영상 입력·키 제어·FPS | `src/app.py` | 수동 체크리스트 + batch 실행 |
 | MOG2·직접 EMA | `src/bgsubtract.py` | 조건별 마스크·오류율 |
-| 모폴로지·윤곽선·bbox | `src/detector.py` | 합성 GT 검출률 |
+| 모폴로지·윤곽선·bbox | `src/detector.py` | 정답 박스 대비 검출률 |
 | ID 관리 | `src/tracker.py` | 생성/갱신/dropout/삭제 테스트 |
 | 거리·Hungarian·IoU·Kalman | `src/matcher.py` | 동일 영상 ID Switch 표 |
 | ORB/SIFT 재인식 | `src/reid.py` | 굿매칭/inlier 10종 표 |

@@ -1,5 +1,4 @@
 data/*
-!data/synth.py
 *.csv
 !reports/*.csv
 *.npy

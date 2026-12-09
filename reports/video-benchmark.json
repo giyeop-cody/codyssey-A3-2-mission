@@ -1,9 +1,9 @@
 {
-  "input": "data/validation.mp4",
-  "frames": 150,
-  "detections": 219,
+  "input": "/home/user/codyssey-A3-2-mission/videos/MOT17-11-FRCNN_960x540_20s.mp4",
+  "frames": 600,
+  "detections": 30220,
   "match": "hungarian_manual",
-  "tracks_created": 5,
-  "elapsed_seconds": 0.3573,
-  "ms_per_frame": 2.382
+  "tracks_created": 792,
+  "elapsed_seconds": 10.5097,
+  "ms_per_frame": 17.516
 }

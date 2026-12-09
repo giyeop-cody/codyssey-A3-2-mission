@@ -1,573 +1,606 @@
 {
   "definition": {
-    "id_switch": "same truth object maps to a different track ID for >=5 consecutive frames",
-    "failure_rate_pct": "100 * missed object-frames / eligible object-frames; occlusion >=50% excluded; differs from >=10-frame event count",
-    "tracking_failure": "object present but undetected or without ID for >=10 frames; occlusion >=50% excluded; trailing never-redetected intervals counted once"
+    "id_switch": "same truth person maps to a different track ID for >=5 consecutive frames",
+    "failure_rate_pct": "100 * missed person-frames / eligible person-frames; visibility <=0.5 excluded",
+    "tracking_failure": "visible person undetected or without ID for >=10 consecutive frames; visibility <=0.5 excluded"
+  },
+  "data": {
+    "sequences": [
+      "MOT17-04",
+      "MOT17-02",
+      "MOT17-09"
+    ],
+    "frames_per_sequence": 600,
+    "resolution": [
+      960,
+      540
+    ],
+    "events": "reports/manual-review*/ (single 10 · cross 10 · pause 5 · light 5 per video)",
+    "detector": "MOG2 history=500 varThreshold=16, morphology 5x5, contour area >= 0.0002*W*H"
   },
   "scenarios": {
     "single": {
       "n_trials": 10,
       "id_switch": {
-        "mean": 0.0,
-        "sd": 0.0,
+        "mean": 0.3,
+        "sd": 0.458,
         "min": 0.0,
-        "max": 0.0
-      },
-      "tracking_failure": {
-        "mean": 1.0,
-        "sd": 0.0,
-        "min": 1.0,
         "max": 1.0
       },
-      "trailing": {
+      "tracking_failure": {
         "mean": 0.0,
         "sd": 0.0,
         "min": 0.0,
         "max": 0.0
       },
-      "occlusion_excluded": {
-        "mean": 0.0,
-        "sd": 0.0,
-        "min": 0.0,
-        "max": 0.0
-      },
-      "eligible_object_frames": {
-        "mean": 220.0,
-        "sd": 0.0,
-        "min": 220.0,
-        "max": 220.0
-      },
-      "missed_object_frames": {
-        "mean": 12.1,
-        "sd": 1.7,
-        "min": 10.0,
-        "max": 15.0
-      },
-      "failure_rate_pct": {
-        "mean": 5.5,
-        "sd": 0.773,
-        "min": 4.545454545454546,
-        "max": 6.818181818181818
-      },
-      "id_retention_pct": {
-        "mean": 94.5,
-        "sd": 0.773,
-        "min": 93.18181818181819,
-        "max": 95.45454545454545
-      }
+      "eligible_object_frames": 160,
+      "missed_object_frames": 21,
+      "failure_rate_pct": 13.12
     },
     "cross": {
       "n_trials": 10,
       "id_switch": {
-        "mean": 0.6,
-        "sd": 0.917,
-        "min": 0.0,
-        "max": 2.0
-      },
-      "tracking_failure": {
-        "mean": 2.1,
-        "sd": 0.3,
-        "min": 2.0,
-        "max": 3.0
-      },
-      "trailing": {
-        "mean": 0.1,
-        "sd": 0.3,
+        "mean": 0.3,
+        "sd": 0.458,
         "min": 0.0,
         "max": 1.0
       },
-      "occlusion_excluded": {
-        "mean": 0.0,
-        "sd": 0.0,
+      "tracking_failure": {
+        "mean": 0.8,
+        "sd": 0.6,
         "min": 0.0,
-        "max": 0.0
+        "max": 2.0
       },
-      "eligible_object_frames": {
-        "mean": 440.0,
-        "sd": 0.0,
-        "min": 440.0,
-        "max": 440.0
-      },
-      "missed_object_frames": {
-        "mean": 33.1,
-        "sd": 16.531,
-        "min": 20.0,
-        "max": 64.0
-      },
-      "failure_rate_pct": {
-        "mean": 7.523,
-        "sd": 3.757,
-        "min": 4.545454545454546,
-        "max": 14.545454545454545
-      },
-      "id_retention_pct": {
-        "mean": 89.25,
-        "sd": 9.746,
-        "min": 63.18181818181818,
-        "max": 95.45454545454545
-      }
+      "eligible_object_frames": 317,
+      "missed_object_frames": 175,
+      "failure_rate_pct": 55.21
     },
     "pause": {
       "n_trials": 5,
       "id_switch": {
-        "mean": 3.0,
-        "sd": 0.632,
-        "min": 2.0,
-        "max": 4.0
-      },
-      "tracking_failure": {
-        "mean": 4.8,
-        "sd": 1.166,
-        "min": 4.0,
-        "max": 7.0
-      },
-      "trailing": {
         "mean": 0.0,
         "sd": 0.0,
         "min": 0.0,
         "max": 0.0
       },
-      "occlusion_excluded": {
-        "mean": 7.6,
-        "sd": 15.2,
+      "tracking_failure": {
+        "mean": 0.2,
+        "sd": 0.4,
         "min": 0.0,
-        "max": 38.0
+        "max": 1.0
       },
-      "eligible_object_frames": {
-        "mean": 432.4,
-        "sd": 15.2,
-        "min": 402.0,
-        "max": 440.0
-      },
-      "missed_object_frames": {
-        "mean": 100.2,
-        "sd": 19.291,
-        "min": 85.0,
-        "max": 131.0
-      },
-      "failure_rate_pct": {
-        "mean": 23.336,
-        "sd": 5.326,
-        "min": 19.318181818181817,
-        "max": 32.58706467661692
-      },
-      "id_retention_pct": {
-        "mean": 40.672,
-        "sd": 0.435,
-        "min": 40.45454545454545,
-        "max": 41.54228855721393
-      }
+      "eligible_object_frames": 80,
+      "missed_object_frames": 38,
+      "failure_rate_pct": 47.5
     },
     "light": {
       "n_trials": 5,
       "id_switch": {
-        "mean": 0.8,
-        "sd": 1.6,
+        "mean": 0.2,
+        "sd": 0.4,
         "min": 0.0,
-        "max": 4.0
+        "max": 1.0
       },
       "tracking_failure": {
-        "mean": 2.4,
-        "sd": 0.8,
-        "min": 2.0,
-        "max": 4.0
-      },
-      "trailing": {
-        "mean": 0.0,
-        "sd": 0.0,
+        "mean": 0.4,
+        "sd": 0.49,
         "min": 0.0,
-        "max": 0.0
+        "max": 1.0
       },
-      "occlusion_excluded": {
-        "mean": 0.0,
-        "sd": 0.0,
-        "min": 0.0,
-        "max": 0.0
-      },
-      "eligible_object_frames": {
-        "mean": 440.0,
-        "sd": 0.0,
-        "min": 440.0,
-        "max": 440.0
-      },
-      "missed_object_frames": {
-        "mean": 39.6,
-        "sd": 31.954,
-        "min": 20.0,
-        "max": 103.0
-      },
-      "failure_rate_pct": {
-        "mean": 9.0,
-        "sd": 7.262,
-        "min": 4.545454545454546,
-        "max": 23.40909090909091
-      },
-      "id_retention_pct": {
-        "mean": 85.0,
-        "sd": 19.226,
-        "min": 46.59090909090909,
-        "max": 95.45454545454545
-      }
+      "eligible_object_frames": 80,
+      "missed_object_frames": 31,
+      "failure_rate_pct": 38.75
     }
   },
   "scenarios_hungarian": {
     "single": {
       "n_trials": 10,
       "id_switch": {
-        "mean": 0.0,
-        "sd": 0.0,
+        "mean": 0.2,
+        "sd": 0.4,
         "min": 0.0,
-        "max": 0.0
-      },
-      "tracking_failure": {
-        "mean": 1.0,
-        "sd": 0.0,
-        "min": 1.0,
         "max": 1.0
       },
-      "trailing": {
+      "tracking_failure": {
         "mean": 0.0,
         "sd": 0.0,
         "min": 0.0,
         "max": 0.0
       },
-      "occlusion_excluded": {
-        "mean": 0.0,
-        "sd": 0.0,
-        "min": 0.0,
-        "max": 0.0
-      },
-      "eligible_object_frames": {
-        "mean": 220.0,
-        "sd": 0.0,
-        "min": 220.0,
-        "max": 220.0
-      },
-      "missed_object_frames": {
-        "mean": 12.1,
-        "sd": 1.7,
-        "min": 10.0,
-        "max": 15.0
-      },
-      "failure_rate_pct": {
-        "mean": 5.5,
-        "sd": 0.773,
-        "min": 4.545454545454546,
-        "max": 6.818181818181818
-      },
-      "id_retention_pct": {
-        "mean": 94.5,
-        "sd": 0.773,
-        "min": 93.18181818181819,
-        "max": 95.45454545454545
-      }
+      "eligible_object_frames": 160,
+      "missed_object_frames": 21,
+      "failure_rate_pct": 13.12
     },
     "cross": {
       "n_trials": 10,
       "id_switch": {
-        "mean": 0.4,
-        "sd": 0.8,
+        "mean": 0.3,
+        "sd": 0.458,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "tracking_failure": {
+        "mean": 0.8,
+        "sd": 0.6,
         "min": 0.0,
         "max": 2.0
       },
-      "tracking_failure": {
-        "mean": 2.1,
-        "sd": 0.3,
-        "min": 2.0,
-        "max": 3.0
+      "eligible_object_frames": 317,
+      "missed_object_frames": 175,
+      "failure_rate_pct": 55.21
+    },
+    "pause": {
+      "n_trials": 5,
+      "id_switch": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "min": 0.0,
+        "max": 0.0
       },
-      "trailing": {
+      "tracking_failure": {
+        "mean": 0.2,
+        "sd": 0.4,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "eligible_object_frames": 80,
+      "missed_object_frames": 38,
+      "failure_rate_pct": 47.5
+    },
+    "light": {
+      "n_trials": 5,
+      "id_switch": {
+        "mean": 0.2,
+        "sd": 0.4,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "tracking_failure": {
+        "mean": 0.4,
+        "sd": 0.49,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "eligible_object_frames": 80,
+      "missed_object_frames": 31,
+      "failure_rate_pct": 38.75
+    }
+  },
+  "scenarios_3videos": {
+    "single": {
+      "n_trials": 30,
+      "id_switch": {
+        "mean": 0.133,
+        "sd": 0.34,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "tracking_failure": {
+        "mean": 0.167,
+        "sd": 0.373,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "eligible_object_frames": 480,
+      "missed_object_frames": 132,
+      "failure_rate_pct": 27.5
+    },
+    "cross": {
+      "n_trials": 30,
+      "id_switch": {
+        "mean": 0.233,
+        "sd": 0.423,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "tracking_failure": {
+        "mean": 0.567,
+        "sd": 0.616,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "eligible_object_frames": 798,
+      "missed_object_frames": 452,
+      "failure_rate_pct": 56.64
+    },
+    "pause": {
+      "n_trials": 15,
+      "id_switch": {
+        "mean": 0.2,
+        "sd": 0.4,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "tracking_failure": {
+        "mean": 0.267,
+        "sd": 0.442,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "eligible_object_frames": 240,
+      "missed_object_frames": 101,
+      "failure_rate_pct": 42.08
+    },
+    "light": {
+      "n_trials": 15,
+      "id_switch": {
+        "mean": 0.2,
+        "sd": 0.4,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "tracking_failure": {
+        "mean": 0.333,
+        "sd": 0.471,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "eligible_object_frames": 238,
+      "missed_object_frames": 108,
+      "failure_rate_pct": 45.38
+    }
+  },
+  "scenarios_3videos_hungarian": {
+    "single": {
+      "n_trials": 30,
+      "id_switch": {
         "mean": 0.1,
         "sd": 0.3,
         "min": 0.0,
         "max": 1.0
       },
-      "occlusion_excluded": {
-        "mean": 0.0,
-        "sd": 0.0,
+      "tracking_failure": {
+        "mean": 0.167,
+        "sd": 0.373,
         "min": 0.0,
-        "max": 0.0
+        "max": 1.0
       },
-      "eligible_object_frames": {
-        "mean": 440.0,
-        "sd": 0.0,
-        "min": 440.0,
-        "max": 440.0
-      },
-      "missed_object_frames": {
-        "mean": 33.1,
-        "sd": 16.531,
-        "min": 20.0,
-        "max": 64.0
-      },
-      "failure_rate_pct": {
-        "mean": 7.523,
-        "sd": 3.757,
-        "min": 4.545454545454546,
-        "max": 14.545454545454545
-      },
-      "id_retention_pct": {
-        "mean": 91.909,
-        "sd": 4.47,
-        "min": 83.63636363636364,
-        "max": 95.45454545454545
-      }
+      "eligible_object_frames": 480,
+      "missed_object_frames": 132,
+      "failure_rate_pct": 27.5
     },
-    "pause": {
-      "n_trials": 5,
+    "cross": {
+      "n_trials": 30,
       "id_switch": {
-        "mean": 3.0,
-        "sd": 0.632,
-        "min": 2.0,
-        "max": 4.0
+        "mean": 0.233,
+        "sd": 0.423,
+        "min": 0.0,
+        "max": 1.0
       },
       "tracking_failure": {
-        "mean": 4.8,
-        "sd": 1.166,
-        "min": 4.0,
-        "max": 7.0
-      },
-      "trailing": {
-        "mean": 0.0,
-        "sd": 0.0,
-        "min": 0.0,
-        "max": 0.0
-      },
-      "occlusion_excluded": {
-        "mean": 7.6,
-        "sd": 15.2,
-        "min": 0.0,
-        "max": 38.0
-      },
-      "eligible_object_frames": {
-        "mean": 432.4,
-        "sd": 15.2,
-        "min": 402.0,
-        "max": 440.0
-      },
-      "missed_object_frames": {
-        "mean": 100.2,
-        "sd": 19.291,
-        "min": 85.0,
-        "max": 131.0
-      },
-      "failure_rate_pct": {
-        "mean": 23.336,
-        "sd": 5.326,
-        "min": 19.318181818181817,
-        "max": 32.58706467661692
-      },
-      "id_retention_pct": {
-        "mean": 40.772,
-        "sd": 0.634,
-        "min": 40.45454545454545,
-        "max": 42.039800995024876
-      }
-    },
-    "light": {
-      "n_trials": 5,
-      "id_switch": {
-        "mean": 0.4,
-        "sd": 0.8,
+        "mean": 0.567,
+        "sd": 0.616,
         "min": 0.0,
         "max": 2.0
       },
+      "eligible_object_frames": 798,
+      "missed_object_frames": 452,
+      "failure_rate_pct": 56.64
+    },
+    "pause": {
+      "n_trials": 15,
+      "id_switch": {
+        "mean": 0.133,
+        "sd": 0.34,
+        "min": 0.0,
+        "max": 1.0
+      },
       "tracking_failure": {
-        "mean": 2.4,
-        "sd": 0.8,
-        "min": 2.0,
-        "max": 4.0
-      },
-      "trailing": {
-        "mean": 0.0,
-        "sd": 0.0,
+        "mean": 0.267,
+        "sd": 0.442,
         "min": 0.0,
-        "max": 0.0
+        "max": 1.0
       },
-      "occlusion_excluded": {
-        "mean": 0.0,
-        "sd": 0.0,
+      "eligible_object_frames": 240,
+      "missed_object_frames": 101,
+      "failure_rate_pct": 42.08
+    },
+    "light": {
+      "n_trials": 15,
+      "id_switch": {
+        "mean": 0.2,
+        "sd": 0.4,
         "min": 0.0,
-        "max": 0.0
+        "max": 1.0
       },
-      "eligible_object_frames": {
-        "mean": 440.0,
-        "sd": 0.0,
-        "min": 440.0,
-        "max": 440.0
+      "tracking_failure": {
+        "mean": 0.333,
+        "sd": 0.471,
+        "min": 0.0,
+        "max": 1.0
       },
-      "missed_object_frames": {
-        "mean": 39.6,
-        "sd": 31.954,
-        "min": 20.0,
-        "max": 103.0
-      },
-      "failure_rate_pct": {
-        "mean": 9.0,
-        "sd": 7.262,
-        "min": 4.545454545454546,
-        "max": 23.40909090909091
-      },
-      "id_retention_pct": {
-        "mean": 90.409,
-        "sd": 8.436,
-        "min": 73.63636363636364,
-        "max": 95.45454545454545
-      }
+      "eligible_object_frames": 238,
+      "missed_object_frames": 108,
+      "failure_rate_pct": 45.38
     }
   },
   "matching": {
-    "greedy": 0.6,
-    "hungarian": 0.4,
-    "hungarian_manual": 0.4,
-    "iou": 0.6,
-    "kalman": 0.2,
-    "kalman_hungarian": 0.2
+    "greedy": 315,
+    "hungarian": 315,
+    "hungarian_manual": 315,
+    "iou": 313,
+    "kalman": 333,
+    "kalman_hungarian": 331
   },
   "matching_retention_pct": {
-    "greedy": 89.25,
-    "hungarian": 91.91,
-    "hungarian_manual": 91.91,
-    "iou": 84.16,
-    "kalman": 92.07,
-    "kalman_hungarian": 92.07
+    "greedy": 21.91,
+    "hungarian": 22.6,
+    "hungarian_manual": 22.6,
+    "iou": 22.73,
+    "kalman": 21.81,
+    "kalman_hungarian": 21.36
+  },
+  "matching_cross_switch": {
+    "greedy": 7,
+    "hungarian": 7,
+    "hungarian_manual": 7,
+    "iou": 4,
+    "kalman": 6,
+    "kalman_hungarian": 6
+  },
+  "matching_missed_pct": {
+    "greedy": 54.21,
+    "hungarian": 54.21,
+    "hungarian_manual": 54.21,
+    "iou": 54.21,
+    "kalman": 54.21,
+    "kalman_hungarian": 54.21
+  },
+  "whole_video": {
+    "MOT17-04": {
+      "greedy": {
+        "id_switch": 180,
+        "tracking_failure": 151,
+        "trailing": 10,
+        "occlusion_excluded": 19925,
+        "eligible_object_frames": 17275,
+        "missed_object_frames": 8506,
+        "failure_rate_pct": 49.24,
+        "id_retention_pct": 26.22,
+        "false_box_pct": 10.8
+      },
+      "hungarian_manual": {
+        "id_switch": 181,
+        "tracking_failure": 151,
+        "trailing": 10,
+        "occlusion_excluded": 19925,
+        "eligible_object_frames": 17275,
+        "missed_object_frames": 8506,
+        "failure_rate_pct": 49.24,
+        "id_retention_pct": 26.68,
+        "false_box_pct": 10.8
+      }
+    },
+    "MOT17-02": {
+      "greedy": {
+        "id_switch": 71,
+        "tracking_failure": 93,
+        "trailing": 10,
+        "occlusion_excluded": 29963,
+        "eligible_object_frames": 7237,
+        "missed_object_frames": 5387,
+        "failure_rate_pct": 74.44,
+        "id_retention_pct": 8.72,
+        "false_box_pct": 53.68
+      },
+      "hungarian_manual": {
+        "id_switch": 72,
+        "tracking_failure": 93,
+        "trailing": 10,
+        "occlusion_excluded": 29963,
+        "eligible_object_frames": 7237,
+        "missed_object_frames": 5387,
+        "failure_rate_pct": 74.44,
+        "id_retention_pct": 9.02,
+        "false_box_pct": 53.68
+      }
+    },
+    "MOT17-09": {
+      "greedy": {
+        "id_switch": 64,
+        "tracking_failure": 29,
+        "trailing": 0,
+        "occlusion_excluded": 10508,
+        "eligible_object_frames": 3142,
+        "missed_object_frames": 1099,
+        "failure_rate_pct": 34.98,
+        "id_retention_pct": 28.61,
+        "false_box_pct": 59.85
+      },
+      "hungarian_manual": {
+        "id_switch": 62,
+        "tracking_failure": 29,
+        "trailing": 0,
+        "occlusion_excluded": 10508,
+        "eligible_object_frames": 3142,
+        "missed_object_frames": 1099,
+        "failure_rate_pct": 34.98,
+        "id_retention_pct": 31.41,
+        "false_box_pct": 59.85
+      }
+    }
   },
   "reid": [
     {
       "condition": "front",
-      "kp_extracted": 209,
-      "kp_matched": 165,
-      "match_rate": 0.7895,
-      "inliers": 165
+      "kp_extracted": 201,
+      "kp_matched": 137,
+      "match_rate": 0.6816,
+      "inliers": 114,
+      "found": true
     },
     {
       "condition": "30deg",
-      "kp_extracted": 209,
-      "kp_matched": 64,
-      "match_rate": 0.3062,
-      "inliers": 29
+      "kp_extracted": 201,
+      "kp_matched": 103,
+      "match_rate": 0.5124,
+      "inliers": 97,
+      "found": true
     },
     {
       "condition": "60deg",
-      "kp_extracted": 209,
-      "kp_matched": 66,
-      "match_rate": 0.3158,
-      "inliers": 34
+      "kp_extracted": 201,
+      "kp_matched": 101,
+      "match_rate": 0.5025,
+      "inliers": 89,
+      "found": true
     },
     {
       "condition": "30pct occlusion",
-      "kp_extracted": 209,
-      "kp_matched": 93,
-      "match_rate": 0.445,
-      "inliers": 90
+      "kp_extracted": 201,
+      "kp_matched": 72,
+      "match_rate": 0.3582,
+      "inliers": 69,
+      "found": true
     },
     {
       "condition": "50pct occlusion",
-      "kp_extracted": 209,
-      "kp_matched": 24,
-      "match_rate": 0.1148,
-      "inliers": 19
+      "kp_extracted": 201,
+      "kp_matched": 37,
+      "match_rate": 0.1841,
+      "inliers": 30,
+      "found": true
     },
     {
       "condition": "blur5",
-      "kp_extracted": 209,
-      "kp_matched": 28,
-      "match_rate": 0.134,
-      "inliers": 18
+      "kp_extracted": 201,
+      "kp_matched": 71,
+      "match_rate": 0.3532,
+      "inliers": 66,
+      "found": true
     },
     {
       "condition": "blur11",
-      "kp_extracted": 209,
-      "kp_matched": 0,
-      "match_rate": 0.0,
-      "inliers": 0
+      "kp_extracted": 201,
+      "kp_matched": 28,
+      "match_rate": 0.1393,
+      "inliers": 23,
+      "found": true
     },
     {
       "condition": "brightness",
-      "kp_extracted": 209,
-      "kp_matched": 78,
-      "match_rate": 0.3732,
-      "inliers": 72
+      "kp_extracted": 201,
+      "kp_matched": 73,
+      "match_rate": 0.3632,
+      "inliers": 66,
+      "found": true
     },
     {
       "condition": "noise40",
-      "kp_extracted": 209,
-      "kp_matched": 40,
-      "match_rate": 0.1914,
-      "inliers": 11
+      "kp_extracted": 201,
+      "kp_matched": 54,
+      "match_rate": 0.2687,
+      "inliers": 42,
+      "found": true
     },
     {
       "condition": "90deg",
-      "kp_extracted": 209,
-      "kp_matched": 87,
-      "match_rate": 0.4163,
-      "inliers": 60
+      "kp_extracted": 201,
+      "kp_matched": 144,
+      "match_rate": 0.7164,
+      "inliers": 133,
+      "found": true
     }
   ],
+  "reid_source": {
+    "sequence": "MOT17-02",
+    "box_960x540": [
+      80,
+      0,
+      220,
+      140
+    ],
+    "reference_frame": 1,
+    "query_frame": 300
+  },
   "background_learning_rate": [
     {
       "model": "MOG2 history=20",
-      "mean_error_pct": 2.027
+      "missed_pct": 92.56,
+      "false_box_pct": 60.16,
+      "pause_missed_pct": 100.0,
+      "light_missed_pct": 91.6
     },
     {
       "model": "MOG2 history=500",
-      "mean_error_pct": 0.952
+      "missed_pct": 54.21,
+      "false_box_pct": 35.32,
+      "pause_missed_pct": 42.08,
+      "light_missed_pct": 45.38
     },
     {
       "model": "MOG2 history=2000",
-      "mean_error_pct": 0.952
+      "missed_pct": 53.13,
+      "false_box_pct": 34.47,
+      "pause_missed_pct": 36.25,
+      "light_missed_pct": 44.54
     },
     {
       "model": "manual EMA alpha=0.005",
-      "mean_error_pct": 55.845
+      "missed_pct": 35.87,
+      "false_box_pct": 39.43,
+      "pause_missed_pct": 46.67,
+      "light_missed_pct": 71.43
     },
     {
       "model": "manual EMA alpha=0.05",
-      "mean_error_pct": 1.873
+      "missed_pct": 49.53,
+      "false_box_pct": 33.78,
+      "pause_missed_pct": 48.75,
+      "light_missed_pct": 67.65
     },
     {
       "model": "manual EMA alpha=0.2",
-      "mean_error_pct": 1.635
+      "missed_pct": 70.84,
+      "false_box_pct": 42.72,
+      "pause_missed_pct": 75.83,
+      "light_missed_pct": 63.87
     }
   ],
   "morphology_kernel": [
     {
       "kernel": 3,
-      "mean_detections_per_frame": 15.855,
-      "mean_object_detections_per_frame": 0.892,
-      "mean_total_area_per_frame": 4228.9
+      "boxes_per_frame": 17.91,
+      "missed_pct": 49.27,
+      "false_box_pct": 34.68,
+      "id_switch": 380
     },
     {
       "kernel": 5,
-      "mean_detections_per_frame": 19.161,
-      "mean_object_detections_per_frame": 0.882,
-      "mean_total_area_per_frame": 4619.0
+      "boxes_per_frame": 15.73,
+      "missed_pct": 54.21,
+      "false_box_pct": 35.32,
+      "id_switch": 315
     },
     {
       "kernel": 7,
-      "mean_detections_per_frame": 20.598,
-      "mean_object_detections_per_frame": 0.862,
-      "mean_total_area_per_frame": 4886.6
+      "boxes_per_frame": 13.93,
+      "missed_pct": 58.37,
+      "false_box_pct": 35.72,
+      "id_switch": 297
     },
     {
       "kernel": 9,
-      "mean_detections_per_frame": 0.929,
-      "mean_object_detections_per_frame": 0.842,
-      "mean_total_area_per_frame": 2653.1
+      "boxes_per_frame": 12.15,
+      "missed_pct": 62.45,
+      "false_box_pct": 35.58,
+      "id_switch": 275
     },
     {
       "kernel": 11,
-      "mean_detections_per_frame": 0.871,
-      "mean_object_detections_per_frame": 0.829,
-      "mean_total_area_per_frame": 2610.5
+      "boxes_per_frame": 10.82,
+      "missed_pct": 65.76,
+      "false_box_pct": 36.42,
+      "id_switch": 219
     }
   ],
   "performance": {
-    "input": "data/validation.mp4",
-    "frames": 150,
-    "detections": 219,
-    "tracks_created": 5,
-    "elapsed_seconds": 0.2103,
-    "ms_per_frame": 1.402
+    "input": "videos/MOT17-11-FRCNN_960x540_20s.mp4",
+    "frames": 600,
+    "detections": 30220,
+    "match": "hungarian_manual",
+    "tracks_created": 792,
+    "elapsed_seconds": 10.5097,
+    "ms_per_frame": 17.516
   }
 }

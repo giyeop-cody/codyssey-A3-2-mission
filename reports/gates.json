@@ -3,10 +3,10 @@
   "G2": true,
   "G3": true,
   "measured": true,
-  "measured_at": "2026-12-09T03:18:42+0000",
+  "measured_at": "2026-12-09T05:08:53+0000",
   "environment": {
     "cv2": "4.11.0",
     "numpy": "2.2.6"
   },
-  "source": "src/evaluate.py measured on data/synth deterministic scenarios (10/10/5/5 trials); synthetic — real-video validation outstanding"
+  "source": "src/evaluate.py measured on public MOT17 video (02/04/09 reviewed event windows, 20 s each)"
 }

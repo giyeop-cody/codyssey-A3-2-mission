@@ -4,6 +4,6 @@
   "detections": 30220,
   "match": "hungarian_manual",
   "tracks_created": 792,
-  "elapsed_seconds": 10.5097,
-  "ms_per_frame": 17.516
+  "elapsed_seconds": 11.0058,
+  "ms_per_frame": 18.343
 }

@@ -60,3 +60,18 @@ def test_occlusion_hold_keeps_hidden_track_longer():
         ts = tr.update([big, (40, 50, 60, 120, 1)])
         return small in [t.id for t in ts]
     assert scenario(10) and not scenario(0)
+
+
+def test_ground_plane_scale_finds_horizon():
+    import numpy as np
+    from src.perspective import GroundPlaneScale
+    g = GroundPlaneScale(min_samples=20, refit_every=1)
+    rng = np.random.default_rng(0)
+    for _ in range(40):                       # h = 0.5 (y - 100): 지평선 y0 = 100
+        y = rng.uniform(150, 400, 5)
+        g.observe([(0, yy - 0.5 * (yy - 100), 10, yy) for yy in y])
+    g.observe([(0, 0, 10, 300)])              # 덩어리 박스 같은 이상값 1개
+    assert abs(g.horizon - 100) < 3
+    assert abs(float(g.expected_height(300)) - 100) < 3
+    tr = Tracker(match="hungarian_manual", gate="scene")
+    assert tr.update([(0, 0, 10, 40, 1)])     # 모델이 없을 때도 동작(키 비례로 대체)

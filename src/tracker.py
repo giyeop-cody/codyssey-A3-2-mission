@@ -12,6 +12,7 @@ import numpy as np
 
 from . import matcher
 from .kalman import CentroidKalman
+from .perspective import GroundPlaneScale
 
 
 @dataclass
@@ -39,6 +40,9 @@ class Tracker:
     인물 구분 규칙(기본값은 모두 꺼짐 → 과제 원형과 같은 결과):
       gate="height": 고정 50px 대신 '사람 키 × gate_k' 를 거리 제한으로 쓴다(원근: 가까운 큰 사람은 넓게,
                      먼 작은 사람은 좁게). 거리 비용도 그 제한으로 나눠 비교한다. 최소 min_gate px.
+      gate="scene":  사람 키를 Track 박스 대신 '그 발 위치에서의 예상 키'(src/perspective.py, 검출 박스로 맞춘
+                     지평선 모델 h = a·(y − y0))로 잡는다. 덩어리·잘린 박스의 키가 틀려도 제한이 흔들리지 않는다.
+                     모델이 아직 없으면 gate="height" 와 같다.
       size_gate:     박스 키 비율이 이 값(예: 1.5배)을 넘게 달라지면 잇지 않는다.
       w_size:        키 차이 |log(새 키/이전 키)| 를 비용에 더하는 가중치.
       occlusion_hold: 못 본 Track 의 (예측) 중심이 다른 Track 이 잡은 박스 안에 있으면 '가려짐'으로 보고
@@ -50,7 +54,7 @@ class Tracker:
     def __init__(self, max_dist=50, max_age=25, min_hits=1, match="greedy",
                  gate="fixed", gate_k=0.5, min_gate=10.0, size_gate=None, w_size=0.0, occlusion_hold=0):
         assert match in self.MATCHES, match
-        assert gate in ("fixed", "height"), gate
+        assert gate in ("fixed", "height", "scene"), gate
         self.max_dist = max_dist
         self.max_age = max_age
         self.min_hits = min_hits
@@ -61,6 +65,7 @@ class Tracker:
         self.tracks = []
         self.frame = 0
         self._pos = []
+        self.scene = GroundPlaneScale() if gate == "scene" else None
 
     @property
     def uses_kalman(self):
@@ -73,8 +78,13 @@ class Tracker:
         dc = np.c_[(dets[:, 0] + dets[:, 2]) / 2, (dets[:, 1] + dets[:, 3]) / 2]
         D = np.linalg.norm(pos[:, None, :] - dc[None, :, :], axis=2)
         th = np.array([max(t.bbox[3] - t.bbox[1], 1.0) for t in self.tracks])
-        g = np.full(len(self.tracks), float(self.max_dist)) if self.gate == "fixed" \
-            else np.maximum(self.min_gate, self.gate_k * th)
+        if self.gate == "fixed":
+            g = np.full(len(self.tracks), float(self.max_dist))
+        else:
+            ref = th
+            if self.scene is not None and self.scene.coef is not None:
+                ref = self.scene.expected_height([t.bbox[3] for t in self.tracks])
+            g = np.maximum(self.min_gate, self.gate_k * ref)
         C = D / g[:, None]
         bad = D > g[:, None]
         if self.size_gate or self.w_size:
@@ -124,6 +134,8 @@ class Tracker:
         self.frame += 1
         detections = list(detections)
         pairs = self._pairs(detections)
+        if self.scene is not None:
+            self.scene.observe([d[:4] for d in detections])
         used_t = {i for i, _ in pairs}
         used_d = {j for _, j in pairs}
         merged = set()          # 가려진 Track 을 품은 덩어리 박스

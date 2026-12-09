@@ -421,14 +421,16 @@
     "hungarian": 0.4,
     "hungarian_manual": 0.4,
     "iou": 0.6,
-    "kalman": 0.2
+    "kalman": 0.2,
+    "kalman_hungarian": 0.2
   },
   "matching_retention_pct": {
     "greedy": 89.25,
     "hungarian": 91.91,
     "hungarian_manual": 91.91,
     "iou": 84.16,
-    "kalman": 92.07
+    "kalman": 92.07,
+    "kalman_hungarian": 92.07
   },
   "reid": [
     {
@@ -565,7 +567,7 @@
     "frames": 150,
     "detections": 219,
     "tracks_created": 5,
-    "elapsed_seconds": 0.2607,
-    "ms_per_frame": 1.738
+    "elapsed_seconds": 0.2103,
+    "ms_per_frame": 1.402
   }
 }

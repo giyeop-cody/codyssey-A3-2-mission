@@ -25,17 +25,18 @@
  "people": 82,
  "mean_people_per_frame": 8.0,
  "metrics": {
-  "id_switch": 49,
-  "tracking_failure": 10,
-  "trailing": 0,
+  "id_switch": 29,
+  "tracking_failure": 28,
+  "trailing": 1,
   "occlusion_excluded": 2380,
   "eligible_object_frames": 2427,
-  "missed_object_frames": 629,
-  "failure_rate_pct": 25.91676967449526
+  "missed_object_frames": 1407,
+  "failure_rate_pct": 57.972805933250925,
+  "id_retention_pct": 16.893283889575606
  },
- "detections_per_frame": 48.19,
- "false_detection_pct": 80.8,
- "ms_per_frame": 12.64,
+ "detections_per_frame": 19.52,
+ "false_detection_pct": 82.7,
+ "ms_per_frame": 28.58,
  "frame_sha256_of_concat": "c4b9b13f371339c9ec1d0f42cc83a6f3bea736bacb67e1ca849c71ade1dd749e",
  "note": "Automated diagnostic with the unchanged A3-2 pipeline; frame-count rules (5/10 frames) span longer time at low fps."
 }

@@ -14,7 +14,7 @@ def make_state(reference=None, zone=None, detector="mog2", tracker="position", m
              "fingerprint"(위치+외형 지문 매칭 + 멈춤 유지). src/appearance.py
 
     match: 검출↔Track 짝짓기. "hungarian"(기본, NumPy 직접 구현 src/matcher.py — 보너스 1) ·
-           "greedy"(과제 원형, 가장 가까운 쌍부터) · "iou" · "kalman"(cv2.KalmanFilter 예측 위치).
+           "greedy"(과제 원형, 가장 가까운 쌍부터) · "iou" · "kalman"(cv2.KalmanFilter 예측 위치 + greedy) · "kalman_hungarian"(예측 위치 + Hungarian).
            hold/fingerprint 추적기는 hungarian·greedy 만 지원한다.
 
     zone: (x1, y1, x2, y2) 침입 감지 구역(보너스). None 이면 비활성.
@@ -24,7 +24,7 @@ def make_state(reference=None, zone=None, detector="mog2", tracker="position", m
         raise ValueError(f"알 수 없는 검출기: {detector}")
     if tracker not in ("position", "hold", "fingerprint"):
         raise ValueError(f"알 수 없는 추적기: {tracker}")
-    if match not in ("hungarian", "greedy", "iou", "kalman"):
+    if match not in ("hungarian", "greedy", "iou", "kalman", "kalman_hungarian"):
         raise ValueError(f"알 수 없는 매칭: {match}")
     if tracker != "position" and match not in ("hungarian", "greedy"):
         raise ValueError(f"{tracker} 추적기는 hungarian·greedy 매칭만 지원합니다")
@@ -255,7 +255,7 @@ if __name__ == '__main__':
                    help='hybrid = HOG 보행자 검출 + 배경 차분(정확도↑, 속도 약 1/10, OpenCV 4.x 필요)')
     p.add_argument('--tracker', choices=['position', 'hold', 'fingerprint'], default='position',
                    help='hold = 지문으로 확인한 멈춤 유지(권장), fingerprint = 외형 지문 매칭 + 멈춤 유지')
-    p.add_argument('--match', choices=['hungarian', 'greedy', 'iou', 'kalman'], default='hungarian',
+    p.add_argument('--match', choices=['hungarian', 'greedy', 'iou', 'kalman', 'kalman_hungarian'], default='hungarian',
                    help='hungarian = NumPy 직접 구현 Hungarian(기본), greedy = 과제 원형(가장 가까운 쌍부터)')
     a = p.parse_args()
     run(a.input, a.output, a.reference, a.zone, a.reid_log, a.zone_log, a.snapshot_dir, a.detector, a.tracker,

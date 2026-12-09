@@ -39,7 +39,7 @@ from src.detector import clean_mask, to_bboxes
 from src.tracker import Tracker
 
 TRIALS = {"single": 10, "cross": 10, "pause": 5, "light": 5}
-STRATEGIES = ("greedy", "hungarian", "hungarian_manual", "iou", "kalman")
+STRATEGIES = ("greedy", "hungarian", "hungarian_manual", "iou", "kalman", "kalman_hungarian")
 MATCH_DIST = 50.0
 SW_HOLD = 5      # ID Switch 유지 창(원문)
 FAIL_RUN = 10    # 추적 실패 미검출 창(원문)

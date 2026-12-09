@@ -7,7 +7,7 @@ import cv2
 import numpy as np
 
 
-def orb_match(reference, current, min_inliers=10, *, nfeatures=500, fast_threshold=20,
+def orb_match(reference, current, min_inliers=10, *, nfeatures=2000, fast_threshold=20,
               ratio=0.75, method="orb"):
     if method not in {"orb", "sift"}:
         raise ValueError(f"Unknown feature method: {method}")

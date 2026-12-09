@@ -1,0 +1,803 @@
+{
+ "definition": [
+  "정답 사람 박스와 검출 박스를 비교한다.",
+  "",
+  "  사람당 박스   : 박스 중심이 정답 사람 박스 안에 있으면 그 사람의 박스로 센다. 1개 이상 잡힌 사람의 평균.",
+  "  쪼개진 사람   : 박스가 2개 이상 붙은 사람의 비율.",
+  "  잡힌 사람     : 박스가 1개 이상 붙은 사람의 비율 (가시도 > 0.5 인 사람만)."
+ ],
+ "results": {
+  "mog2_500_16 | base_open5_close5": {
+   "mean_3videos": {
+    "boxes_per_frame": 15.57,
+    "boxes_per_detected_person": 1.91,
+    "split_person_pct": 44.99,
+    "detected_person_pct": 53.14,
+    "merged_box_pct": 10.93,
+    "false_box_pct": 22.05
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 20.96,
+     "boxes_per_detected_person": 1.205,
+     "split_person_pct": 18.96,
+     "detected_person_pct": 49.32,
+     "merged_box_pct": 10.39,
+     "false_box_pct": 13.34
+    },
+    "02": {
+     "boxes_per_frame": 12.53,
+     "boxes_per_detected_person": 2.735,
+     "split_person_pct": 68.83,
+     "detected_person_pct": 30.68,
+     "merged_box_pct": 9.09,
+     "false_box_pct": 18.08
+    },
+    "09": {
+     "boxes_per_frame": 13.22,
+     "boxes_per_detected_person": 1.801,
+     "split_person_pct": 47.17,
+     "detected_person_pct": 79.41,
+     "merged_box_pct": 13.3,
+     "false_box_pct": 34.74
+    }
+   }
+  },
+  "mog2_500_16 | base + merge_near": {
+   "mean_3videos": {
+    "boxes_per_frame": 3.79,
+    "boxes_per_detected_person": 1.07,
+    "split_person_pct": 5.99,
+    "detected_person_pct": 20.75,
+    "merged_box_pct": 41.21,
+    "false_box_pct": 24.33
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 5.73,
+     "boxes_per_detected_person": 1.02,
+     "split_person_pct": 2.03,
+     "detected_person_pct": 15.11,
+     "merged_box_pct": 34.89,
+     "false_box_pct": 20.3
+    },
+    "02": {
+     "boxes_per_frame": 2.58,
+     "boxes_per_detected_person": 1.165,
+     "split_person_pct": 13.67,
+     "detected_person_pct": 14.85,
+     "merged_box_pct": 43.7,
+     "false_box_pct": 18.49
+    },
+    "09": {
+     "boxes_per_frame": 3.05,
+     "boxes_per_detected_person": 1.025,
+     "split_person_pct": 2.27,
+     "detected_person_pct": 32.3,
+     "merged_box_pct": 45.03,
+     "false_box_pct": 34.21
+    }
+   }
+  },
+  "mog2_500_16 | close_ellipse_9x15": {
+   "mean_3videos": {
+    "boxes_per_frame": 13.93,
+    "boxes_per_detected_person": 1.42,
+    "split_person_pct": 26.67,
+    "detected_person_pct": 49.48,
+    "merged_box_pct": 20.33,
+    "false_box_pct": 29.48
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 21.66,
+     "boxes_per_detected_person": 1.108,
+     "split_person_pct": 10.19,
+     "detected_person_pct": 50.54,
+     "merged_box_pct": 20.47,
+     "false_box_pct": 17.95
+    },
+    "02": {
+     "boxes_per_frame": 9.62,
+     "boxes_per_detected_person": 1.781,
+     "split_person_pct": 40.84,
+     "detected_person_pct": 36.2,
+     "merged_box_pct": 23.58,
+     "false_box_pct": 19.31
+    },
+    "09": {
+     "boxes_per_frame": 10.51,
+     "boxes_per_detected_person": 1.366,
+     "split_person_pct": 28.98,
+     "detected_person_pct": 61.71,
+     "merged_box_pct": 16.93,
+     "false_box_pct": 51.19
+    }
+   }
+  },
+  "mog2_500_16 | close_ellipse_11x25": {
+   "mean_3videos": {
+    "boxes_per_frame": 12.54,
+    "boxes_per_detected_person": 1.27,
+    "split_person_pct": 18.54,
+    "detected_person_pct": 47.32,
+    "merged_box_pct": 25.4,
+    "false_box_pct": 30.7
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 20.34,
+     "boxes_per_detected_person": 1.065,
+     "split_person_pct": 6.29,
+     "detected_person_pct": 48.71,
+     "merged_box_pct": 24.26,
+     "false_box_pct": 18.23
+    },
+    "02": {
+     "boxes_per_frame": 8.19,
+     "boxes_per_detected_person": 1.515,
+     "split_person_pct": 30.61,
+     "detected_person_pct": 35.75,
+     "merged_box_pct": 32.15,
+     "false_box_pct": 20.68
+    },
+    "09": {
+     "boxes_per_frame": 9.09,
+     "boxes_per_detected_person": 1.221,
+     "split_person_pct": 18.71,
+     "detected_person_pct": 57.51,
+     "merged_box_pct": 19.8,
+     "false_box_pct": 53.19
+    }
+   }
+  },
+  "mog2_500_16 | median5 + close_11x25": {
+   "mean_3videos": {
+    "boxes_per_frame": 13.65,
+    "boxes_per_detected_person": 1.2,
+    "split_person_pct": 14.97,
+    "detected_person_pct": 46.8,
+    "merged_box_pct": 26.18,
+    "false_box_pct": 39.86
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 21.21,
+     "boxes_per_detected_person": 1.073,
+     "split_person_pct": 7.04,
+     "detected_person_pct": 49.07,
+     "merged_box_pct": 26.8,
+     "false_box_pct": 20.47
+    },
+    "02": {
+     "boxes_per_frame": 10.75,
+     "boxes_per_detected_person": 1.372,
+     "split_person_pct": 24.64,
+     "detected_person_pct": 38.58,
+     "merged_box_pct": 31.8,
+     "false_box_pct": 40.16
+    },
+    "09": {
+     "boxes_per_frame": 8.98,
+     "boxes_per_detected_person": 1.156,
+     "split_person_pct": 13.22,
+     "detected_person_pct": 52.74,
+     "merged_box_pct": 19.94,
+     "false_box_pct": 58.94
+    }
+   }
+  },
+  "mog2_500_16 | median5 + close_11x25 + merge_near": {
+   "mean_3videos": {
+    "boxes_per_frame": 2.42,
+    "boxes_per_detected_person": 1.01,
+    "split_person_pct": 1.45,
+    "detected_person_pct": 12.78,
+    "merged_box_pct": 59.41,
+    "false_box_pct": 39.07
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 3.0,
+     "boxes_per_detected_person": 1.026,
+     "split_person_pct": 2.58,
+     "detected_person_pct": 5.15,
+     "merged_box_pct": 53.09,
+     "false_box_pct": 44.75
+    },
+    "02": {
+     "boxes_per_frame": 2.04,
+     "boxes_per_detected_person": 1.008,
+     "split_person_pct": 0.81,
+     "detected_person_pct": 13.58,
+     "merged_box_pct": 69.28,
+     "false_box_pct": 25.65
+    },
+    "09": {
+     "boxes_per_frame": 2.21,
+     "boxes_per_detected_person": 1.01,
+     "split_person_pct": 0.97,
+     "detected_person_pct": 19.61,
+     "merged_box_pct": 55.86,
+     "false_box_pct": 46.81
+    }
+   }
+  },
+  "mog2_500_16 | base, min_area x5": {
+   "mean_3videos": {
+    "boxes_per_frame": 6.9,
+    "boxes_per_detected_person": 1.27,
+    "split_person_pct": 19.53,
+    "detected_person_pct": 39.61,
+    "merged_box_pct": 24.16,
+    "false_box_pct": 15.21
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 10.12,
+     "boxes_per_detected_person": 1.029,
+     "split_person_pct": 2.9,
+     "detected_person_pct": 31.32,
+     "merged_box_pct": 20.12,
+     "false_box_pct": 11.76
+    },
+    "02": {
+     "boxes_per_frame": 4.76,
+     "boxes_per_detected_person": 1.565,
+     "split_person_pct": 37.51,
+     "detected_person_pct": 21.51,
+     "merged_box_pct": 22.23,
+     "false_box_pct": 15.65
+    },
+    "09": {
+     "boxes_per_frame": 5.81,
+     "boxes_per_detected_person": 1.228,
+     "split_person_pct": 18.18,
+     "detected_person_pct": 66.01,
+     "merged_box_pct": 30.14,
+     "false_box_pct": 18.22
+    }
+   }
+  },
+  "mog2_500_16 | base + drop_contained": {
+   "mean_3videos": {
+    "boxes_per_frame": 14.45,
+    "boxes_per_detected_person": 1.8,
+    "split_person_pct": 41.28,
+    "detected_person_pct": 50.81,
+    "merged_box_pct": 11.93,
+    "false_box_pct": 22.37
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 20.46,
+     "boxes_per_detected_person": 1.191,
+     "split_person_pct": 17.78,
+     "detected_person_pct": 48.8,
+     "merged_box_pct": 10.65,
+     "false_box_pct": 13.11
+    },
+    "02": {
+     "boxes_per_frame": 11.15,
+     "boxes_per_detected_person": 2.507,
+     "split_person_pct": 65.03,
+     "detected_person_pct": 29.92,
+     "merged_box_pct": 10.17,
+     "false_box_pct": 18.15
+    },
+    "09": {
+     "boxes_per_frame": 11.73,
+     "boxes_per_detected_person": 1.693,
+     "split_person_pct": 41.02,
+     "detected_person_pct": 73.71,
+     "merged_box_pct": 14.97,
+     "false_box_pct": 35.86
+    }
+   }
+  },
+  "mog2_500_16 | median5 + close_11x25 + drop_contained": {
+   "mean_3videos": {
+    "boxes_per_frame": 12.83,
+    "boxes_per_detected_person": 1.17,
+    "split_person_pct": 12.69,
+    "detected_person_pct": 44.19,
+    "merged_box_pct": 27.59,
+    "false_box_pct": 40.18
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 20.85,
+     "boxes_per_detected_person": 1.07,
+     "split_person_pct": 6.66,
+     "detected_person_pct": 48.3,
+     "merged_box_pct": 27.27,
+     "false_box_pct": 20.46
+    },
+    "02": {
+     "boxes_per_frame": 9.71,
+     "boxes_per_detected_person": 1.326,
+     "split_person_pct": 21.01,
+     "detected_person_pct": 35.32,
+     "merged_box_pct": 33.71,
+     "false_box_pct": 42.01
+    },
+    "09": {
+     "boxes_per_frame": 7.94,
+     "boxes_per_detected_person": 1.124,
+     "split_person_pct": 10.4,
+     "detected_person_pct": 48.95,
+     "merged_box_pct": 21.8,
+     "false_box_pct": 58.08
+    }
+   }
+  },
+  "mog2_500_40 | base_open5_close5": {
+   "mean_3videos": {
+    "boxes_per_frame": 14.23,
+    "boxes_per_detected_person": 1.98,
+    "split_person_pct": 46.1,
+    "detected_person_pct": 53.93,
+    "merged_box_pct": 8.1,
+    "false_box_pct": 12.97
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 19.47,
+     "boxes_per_detected_person": 1.251,
+     "split_person_pct": 22.5,
+     "detected_person_pct": 47.41,
+     "merged_box_pct": 6.65,
+     "false_box_pct": 8.55
+    },
+    "02": {
+     "boxes_per_frame": 10.84,
+     "boxes_per_detected_person": 2.762,
+     "split_person_pct": 64.76,
+     "detected_person_pct": 28.0,
+     "merged_box_pct": 5.06,
+     "false_box_pct": 12.53
+    },
+    "09": {
+     "boxes_per_frame": 12.38,
+     "boxes_per_detected_person": 1.935,
+     "split_person_pct": 51.03,
+     "detected_person_pct": 86.38,
+     "merged_box_pct": 12.59,
+     "false_box_pct": 17.84
+    }
+   }
+  },
+  "mog2_500_40 | median5 + close_11x25 + drop_contained": {
+   "mean_3videos": {
+    "boxes_per_frame": 11.99,
+    "boxes_per_detected_person": 1.3,
+    "split_person_pct": 19.95,
+    "detected_person_pct": 49.29,
+    "merged_box_pct": 22.91,
+    "false_box_pct": 26.19
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 18.95,
+     "boxes_per_detected_person": 1.052,
+     "split_person_pct": 5.01,
+     "detected_person_pct": 49.79,
+     "merged_box_pct": 21.37,
+     "false_box_pct": 13.07
+    },
+    "02": {
+     "boxes_per_frame": 8.5,
+     "boxes_per_detected_person": 1.598,
+     "split_person_pct": 33.41,
+     "detected_person_pct": 34.66,
+     "merged_box_pct": 26.44,
+     "false_box_pct": 21.46
+    },
+    "09": {
+     "boxes_per_frame": 8.53,
+     "boxes_per_detected_person": 1.248,
+     "split_person_pct": 21.42,
+     "detected_person_pct": 63.43,
+     "merged_box_pct": 20.92,
+     "false_box_pct": 44.04
+    }
+   }
+  },
+  "mog2_2000_16 | base_open5_close5": {
+   "mean_3videos": {
+    "boxes_per_frame": 15.61,
+    "boxes_per_detected_person": 1.88,
+    "split_person_pct": 44.36,
+    "detected_person_pct": 52.89,
+    "merged_box_pct": 12.3,
+    "false_box_pct": 23.11
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 21.25,
+     "boxes_per_detected_person": 1.186,
+     "split_person_pct": 17.6,
+     "detected_person_pct": 49.22,
+     "merged_box_pct": 12.98,
+     "false_box_pct": 15.6
+    },
+    "02": {
+     "boxes_per_frame": 12.18,
+     "boxes_per_detected_person": 2.652,
+     "split_person_pct": 67.58,
+     "detected_person_pct": 30.86,
+     "merged_box_pct": 10.69,
+     "false_box_pct": 17.95
+    },
+    "09": {
+     "boxes_per_frame": 13.4,
+     "boxes_per_detected_person": 1.811,
+     "split_person_pct": 47.91,
+     "detected_person_pct": 78.58,
+     "merged_box_pct": 13.23,
+     "false_box_pct": 35.78
+    }
+   }
+  },
+  "mog2_2000_16 | median5 + close_11x25 + drop_contained": {
+   "mean_3videos": {
+    "boxes_per_frame": 12.79,
+    "boxes_per_detected_person": 1.16,
+    "split_person_pct": 11.86,
+    "detected_person_pct": 43.05,
+    "merged_box_pct": 28.53,
+    "false_box_pct": 42.14
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 20.63,
+     "boxes_per_detected_person": 1.067,
+     "split_person_pct": 6.31,
+     "detected_person_pct": 47.59,
+     "merged_box_pct": 30.45,
+     "false_box_pct": 22.05
+    },
+    "02": {
+     "boxes_per_frame": 9.85,
+     "boxes_per_detected_person": 1.283,
+     "split_person_pct": 19.88,
+     "detected_person_pct": 34.82,
+     "merged_box_pct": 33.89,
+     "false_box_pct": 44.65
+    },
+    "09": {
+     "boxes_per_frame": 7.89,
+     "boxes_per_detected_person": 1.115,
+     "split_person_pct": 9.39,
+     "detected_person_pct": 46.75,
+     "merged_box_pct": 21.26,
+     "false_box_pct": 59.72
+    }
+   }
+  },
+  "mog2_500_16_shadow | base_open5_close5": {
+   "mean_3videos": {
+    "boxes_per_frame": 13.16,
+    "boxes_per_detected_person": 2.01,
+    "split_person_pct": 45.39,
+    "detected_person_pct": 51.87,
+    "merged_box_pct": 8.26,
+    "false_box_pct": 11.91
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 15.51,
+     "boxes_per_detected_person": 1.206,
+     "split_person_pct": 18.56,
+     "detected_person_pct": 42.63,
+     "merged_box_pct": 4.91,
+     "false_box_pct": 3.44
+    },
+    "02": {
+     "boxes_per_frame": 11.2,
+     "boxes_per_detected_person": 2.874,
+     "split_person_pct": 67.82,
+     "detected_person_pct": 29.11,
+     "merged_box_pct": 6.55,
+     "false_box_pct": 7.98
+    },
+    "09": {
+     "boxes_per_frame": 12.78,
+     "boxes_per_detected_person": 1.936,
+     "split_person_pct": 49.79,
+     "detected_person_pct": 83.86,
+     "merged_box_pct": 13.32,
+     "false_box_pct": 24.31
+    }
+   }
+  },
+  "mog2_500_16_shadow | base + merge_near": {
+   "mean_3videos": {
+    "boxes_per_frame": 5.59,
+    "boxes_per_detected_person": 1.07,
+    "split_person_pct": 5.89,
+    "detected_person_pct": 29.33,
+    "merged_box_pct": 32.02,
+    "false_box_pct": 15.72
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 10.56,
+     "boxes_per_detected_person": 1.027,
+     "split_person_pct": 2.44,
+     "detected_person_pct": 33.15,
+     "merged_box_pct": 14.1,
+     "false_box_pct": 5.54
+    },
+    "02": {
+     "boxes_per_frame": 3.12,
+     "boxes_per_detected_person": 1.161,
+     "split_person_pct": 12.53,
+     "detected_person_pct": 19.52,
+     "merged_box_pct": 37.93,
+     "false_box_pct": 12.71
+    },
+    "09": {
+     "boxes_per_frame": 3.08,
+     "boxes_per_detected_person": 1.03,
+     "split_person_pct": 2.7,
+     "detected_person_pct": 35.33,
+     "merged_box_pct": 44.04,
+     "false_box_pct": 28.91
+    }
+   }
+  },
+  "mog2_500_16_shadow | close_ellipse_9x15": {
+   "mean_3videos": {
+    "boxes_per_frame": 12.3,
+    "boxes_per_detected_person": 1.52,
+    "split_person_pct": 30.22,
+    "detected_person_pct": 52.55,
+    "merged_box_pct": 17.34,
+    "false_box_pct": 18.29
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 17.64,
+     "boxes_per_detected_person": 1.08,
+     "split_person_pct": 7.89,
+     "detected_person_pct": 51.41,
+     "merged_box_pct": 12.58,
+     "false_box_pct": 7.96
+    },
+    "02": {
+     "boxes_per_frame": 9.44,
+     "boxes_per_detected_person": 2.014,
+     "split_person_pct": 49.67,
+     "detected_person_pct": 35.11,
+     "merged_box_pct": 20.74,
+     "false_box_pct": 9.55
+    },
+    "09": {
+     "boxes_per_frame": 9.83,
+     "boxes_per_detected_person": 1.453,
+     "split_person_pct": 33.11,
+     "detected_person_pct": 71.13,
+     "merged_box_pct": 18.7,
+     "false_box_pct": 37.36
+    }
+   }
+  },
+  "mog2_500_16_shadow | close_ellipse_11x25": {
+   "mean_3videos": {
+    "boxes_per_frame": 11.34,
+    "boxes_per_detected_person": 1.34,
+    "split_person_pct": 21.6,
+    "detected_person_pct": 51.59,
+    "merged_box_pct": 21.85,
+    "false_box_pct": 19.66
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 17.14,
+     "boxes_per_detected_person": 1.042,
+     "split_person_pct": 4.14,
+     "detected_person_pct": 50.98,
+     "merged_box_pct": 15.57,
+     "false_box_pct": 9.02
+    },
+    "02": {
+     "boxes_per_frame": 8.09,
+     "boxes_per_detected_person": 1.678,
+     "split_person_pct": 36.84,
+     "detected_person_pct": 36.42,
+     "merged_box_pct": 29.15,
+     "false_box_pct": 9.71
+    },
+    "09": {
+     "boxes_per_frame": 8.8,
+     "boxes_per_detected_person": 1.313,
+     "split_person_pct": 23.81,
+     "detected_person_pct": 67.38,
+     "merged_box_pct": 20.84,
+     "false_box_pct": 40.24
+    }
+   }
+  },
+  "mog2_500_16_shadow | median5 + close_11x25": {
+   "mean_3videos": {
+    "boxes_per_frame": 11.87,
+    "boxes_per_detected_person": 1.3,
+    "split_person_pct": 19.24,
+    "detected_person_pct": 51.95,
+    "merged_box_pct": 23.8,
+    "false_box_pct": 23.02
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 18.05,
+     "boxes_per_detected_person": 1.048,
+     "split_person_pct": 4.71,
+     "detected_person_pct": 52.33,
+     "merged_box_pct": 16.45,
+     "false_box_pct": 10.5
+    },
+    "02": {
+     "boxes_per_frame": 8.56,
+     "boxes_per_detected_person": 1.577,
+     "split_person_pct": 30.68,
+     "detected_person_pct": 39.23,
+     "merged_box_pct": 34.08,
+     "false_box_pct": 13.44
+    },
+    "09": {
+     "boxes_per_frame": 8.99,
+     "boxes_per_detected_person": 1.275,
+     "split_person_pct": 22.33,
+     "detected_person_pct": 64.29,
+     "merged_box_pct": 20.88,
+     "false_box_pct": 45.11
+    }
+   }
+  },
+  "mog2_500_16_shadow | median5 + close_11x25 + merge_near": {
+   "mean_3videos": {
+    "boxes_per_frame": 4.61,
+    "boxes_per_detected_person": 1.02,
+    "split_person_pct": 1.77,
+    "detected_person_pct": 22.7,
+    "merged_box_pct": 46.94,
+    "false_box_pct": 22.44
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 8.6,
+     "boxes_per_detected_person": 1.004,
+     "split_person_pct": 0.4,
+     "detected_person_pct": 24.31,
+     "merged_box_pct": 29.4,
+     "false_box_pct": 16.55
+    },
+    "02": {
+     "boxes_per_frame": 2.73,
+     "boxes_per_detected_person": 1.029,
+     "split_person_pct": 2.66,
+     "detected_person_pct": 19.77,
+     "merged_box_pct": 60.62,
+     "false_box_pct": 11.42
+    },
+    "09": {
+     "boxes_per_frame": 2.5,
+     "boxes_per_detected_person": 1.025,
+     "split_person_pct": 2.25,
+     "detected_person_pct": 24.03,
+     "merged_box_pct": 50.8,
+     "false_box_pct": 39.36
+    }
+   }
+  },
+  "mog2_500_16_shadow | base, min_area x5": {
+   "mean_3videos": {
+    "boxes_per_frame": 5.18,
+    "boxes_per_detected_person": 1.3,
+    "split_person_pct": 21.55,
+    "detected_person_pct": 35.9,
+    "merged_box_pct": 18.82,
+    "false_box_pct": 7.6
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 5.7,
+     "boxes_per_detected_person": 1.014,
+     "split_person_pct": 1.37,
+     "detected_person_pct": 20.74,
+     "merged_box_pct": 11.55,
+     "false_box_pct": 2.22
+    },
+    "02": {
+     "boxes_per_frame": 4.14,
+     "boxes_per_detected_person": 1.591,
+     "split_person_pct": 43.18,
+     "detected_person_pct": 19.65,
+     "merged_box_pct": 15.81,
+     "false_box_pct": 8.61
+    },
+    "09": {
+     "boxes_per_frame": 5.7,
+     "boxes_per_detected_person": 1.285,
+     "split_person_pct": 20.09,
+     "detected_person_pct": 67.31,
+     "merged_box_pct": 29.09,
+     "false_box_pct": 11.96
+    }
+   }
+  },
+  "mog2_500_16_shadow | base + drop_contained": {
+   "mean_3videos": {
+    "boxes_per_frame": 12.42,
+    "boxes_per_detected_person": 1.9,
+    "split_person_pct": 42.1,
+    "detected_person_pct": 50.36,
+    "merged_box_pct": 9.01,
+    "false_box_pct": 12.5
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 15.44,
+     "boxes_per_detected_person": 1.201,
+     "split_person_pct": 18.13,
+     "detected_person_pct": 42.63,
+     "merged_box_pct": 4.93,
+     "false_box_pct": 3.45
+    },
+    "02": {
+     "boxes_per_frame": 10.64,
+     "boxes_per_detected_person": 2.73,
+     "split_person_pct": 65.68,
+     "detected_person_pct": 29.03,
+     "merged_box_pct": 6.89,
+     "false_box_pct": 8.29
+    },
+    "09": {
+     "boxes_per_frame": 11.17,
+     "boxes_per_detected_person": 1.755,
+     "split_person_pct": 42.48,
+     "detected_person_pct": 79.41,
+     "merged_box_pct": 15.21,
+     "false_box_pct": 25.75
+    }
+   }
+  },
+  "mog2_500_16_shadow | median5 + close_11x25 + drop_contained": {
+   "mean_3videos": {
+    "boxes_per_frame": 11.3,
+    "boxes_per_detected_person": 1.26,
+    "split_person_pct": 16.86,
+    "detected_person_pct": 49.8,
+    "merged_box_pct": 25.38,
+    "false_box_pct": 23.07
+   },
+   "per_video": {
+    "04": {
+     "boxes_per_frame": 18.03,
+     "boxes_per_detected_person": 1.047,
+     "split_person_pct": 4.66,
+     "detected_person_pct": 52.3,
+     "merged_box_pct": 16.47,
+     "false_box_pct": 10.51
+    },
+    "02": {
+     "boxes_per_frame": 7.92,
+     "boxes_per_detected_person": 1.501,
+     "split_person_pct": 27.16,
+     "detected_person_pct": 38.05,
+     "merged_box_pct": 36.08,
+     "false_box_pct": 13.89
+    },
+    "09": {
+     "boxes_per_frame": 7.96,
+     "boxes_per_detected_person": 1.233,
+     "split_person_pct": 18.76,
+     "detected_person_pct": 59.04,
+     "merged_box_pct": 23.58,
+     "false_box_pct": 44.8
+    }
+   }
+  }
+ }
+}

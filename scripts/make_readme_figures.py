@@ -120,7 +120,7 @@ def gallery(frame_no=300):
     for seq, label in vids:
         paths, gt, fps, (W, H), _ = eb.load_mot17(seq)
         s = 960 / W
-        mog, tr_a = create_mog2(detect_shadows=False), Tracker()
+        mog, tr_a = create_mog2(), Tracker()
         hyb = HybridDetector()
         tr_c = FingerprintTracker(hold=True, w_app=0.0, app_gate=1.0, reid_gate=1.0, reid_dist=50)
         for p in paths[:frame_no]:

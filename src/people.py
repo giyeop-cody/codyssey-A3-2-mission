@@ -78,7 +78,7 @@ class ShadowFreeMog2:
     def __call__(self, frame):
         m = self.sub.apply(frame)
         m[m == 127] = 0
-        return person_like([tuple(b[:4]) for b in to_bboxes(clean_mask(m))])
+        return person_like([tuple(b[:4]) for b in to_bboxes(clean_mask(m, kernel=5))])  # 조정된 개선 검출기: 이전 5×5 유지
 
 
 class PersonSizeModel:

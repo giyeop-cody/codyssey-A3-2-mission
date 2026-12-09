@@ -73,7 +73,7 @@ def run(job):
         f, k = int(f) - 1, col[int(i)]
         truth[f, k] = [(x + w / 2) * s, (y + h / 2) * s]; occl[f, k] = 1 - v; present[f, k] = True
     hogp, shadow_det, hyb = HogPeople(), ShadowFreeMog2(), HybridDetector()
-    mog_a = create_mog2(detect_shadows=False)
+    mog_a = create_mog2()
     stab = Stabilized()
     dets = {v: [] for v in variants}; times = {v: 0.0 for v in variants}
     need_hog = any(v in ('hog', 'hybrid') for v in variants)

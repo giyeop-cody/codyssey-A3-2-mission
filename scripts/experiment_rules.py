@@ -105,7 +105,7 @@ def run(job):
     for f, i, x, y, w, h, v in gt:
         f, k = int(f) - 1, col[int(i)]
         truth[f, k] = [(x + w / 2) * s, (y + h / 2) * s]; occl[f, k] = 1 - v; present[f, k] = True
-    mog, shadow_det, hogp, hyb = create_mog2(detect_shadows=False), ShadowFreeMog2(), HogPeople(), HybridDetector(rules=True)
+    mog, shadow_det, hogp, hyb = create_mog2(), ShadowFreeMog2(), HogPeople(), HybridDetector(rules=True)
     trackers = {c: make_tracker(k) for c, (_, k) in COMBOS.items()}
     cur = {c: [] for c in COMBOS}; nbox = {c: 0 for c in COMBOS}; nfalse = {c: 0 for c in COMBOS}
     for fi, p in enumerate(paths):

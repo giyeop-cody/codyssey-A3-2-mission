@@ -107,7 +107,7 @@ def main():
         truth[f, k] = [(x + w / 2) * s, (y + h / 2) * s]
         occl[f, k] = 1 - v
         present[f, k] = True
-    sub = create_mog2(detect_shadows=False)
+    sub = create_mog2()
     det, hashes, shifts, prev = [], [], [], None
     t0 = time.perf_counter()
     for p in paths:

@@ -99,10 +99,12 @@ def frames(seq, gains=None):
         yield im
 
 
-def detect(seq, gains=None, model="mog2", history=500, var=16, alpha=None, kernel=5):
-    """프레임별 검출 박스 목록. model='mog2'(앱 기본 500/16) 또는 'ema'(수동 EMA, alpha)."""
+def detect(seq, gains=None, model="mog2", history=500, var=16, alpha=None, kernel=None, shadows=True):
+    """프레임별 검출 박스 목록. model='mog2'(앱 기본 500/16) 또는 'ema'(수동 EMA, alpha).
+    기본 마스크 정리는 그림자 제거 + 3×3 열기 + 11×25 세로 타원 닫기(kernel=None).
+    이전 기본값은 kernel=5, shadows=False."""
     sub = ManualEMA(alpha=alpha) if model == "ema" else create_mog2(history=history, var_threshold=var,
-                                                                   detect_shadows=False)
+                                                                   detect_shadows=shadows)
     return [[tuple(b[:4]) for b in to_bboxes(clean_mask(sub.apply(im), kernel=kernel))]
             for im in frames(seq, gains)]
 
@@ -247,11 +249,12 @@ def _stats(values):
 
 
 # ---------------------------------------------------------------- 측정
-def run_sequence(seq, matches=STRATEGIES):
-    """한 영상: 원본·밝기 변화 두 흐름을 한 번씩 검출하고, 짝짓기마다 영상 전체와 사건 구간을 센다."""
+def run_sequence(seq, matches=STRATEGIES, **det_kw):
+    """한 영상: 원본·밝기 변화 두 흐름을 한 번씩 검출하고, 짝짓기마다 영상 전체와 사건 구간을 센다.
+    det_kw 로 검출 설정을 바꾼다(이전 기본값: kernel=5, shadows=False)."""
     data = load_truth(seq)
     events, gains = load_events(seq)
-    det = {"original": detect(seq), "gain-stress": detect(seq, gains)}
+    det = {"original": detect(seq, **det_kw), "gain-stress": detect(seq, gains, **det_kw)}
     out = {}
     for m in matches:
         rec, whole = {}, {}
@@ -321,14 +324,24 @@ def background_learning_rate_sweep(seqs=SEQS):
     return out
 
 
-def morphology_kernel_sweep(seqs=SEQS, kernels=(3, 5, 7, 9, 11)):
-    """원문 §4.3: 커널 크기에 따른 박스 수·놓친 비율·엉뚱한 곳 박스·ID Switch."""
+KERNEL_SWEEP = (("5x5 square, shadows kept (previous default)", dict(kernel=5, shadows=False)),
+                ("3x3 square", dict(kernel=3)), ("5x5 square", dict(kernel=5)), ("7x7 square", dict(kernel=7)),
+                ("9x9 square", dict(kernel=9)), ("11x11 square", dict(kernel=11)),
+                ("open 3x3 + close 11x25 tall ellipse (default)", dict(kernel=None)))
+
+
+def morphology_kernel_sweep(seqs=SEQS, kernels=KERNEL_SWEEP):
+    """원문 §4.3: 커널 크기에 따른 박스 수·놓친 비율·엉뚱한 곳 박스·ID Switch.
+    '이전 기본값' 행 외에는 모두 그림자를 지운 마스크다."""
     out = []
-    for k in kernels:
+    from scripts.experiment_fragmentation import gt_boxes, score as frag_score
+    for k, kw in kernels:
         el = mi = nb = nf = sw = nd = nfr = 0
+        split = []
         for seq in seqs:
             data = load_truth(seq)
-            det = detect(seq, kernel=k)
+            det = detect(seq, **kw)
+            split.append(frag_score(det, gt_boxes(seq)))
             cur = track(det, "hungarian_manual")
             m = score_tracks(data["truth"], data["occl"], cur)
             el += m["eligible_object_frames"]
@@ -342,7 +355,9 @@ def morphology_kernel_sweep(seqs=SEQS, kernels=(3, 5, 7, 9, 11)):
                     nb += 1
                     nf += len(gts) == 0 or np.min(np.linalg.norm(gts - v, axis=1)) > MATCH_DIST
         out.append({"kernel": k, "boxes_per_frame": round(nd / nfr, 2), "missed_pct": round(100 * mi / el, 2),
-                    "false_box_pct": round(100 * nf / nb, 2), "id_switch": sw})
+                    "false_box_pct": round(100 * nf / nb, 2), "id_switch": sw,
+                    "split_person_pct": round(float(np.mean([x["split_person_pct"] for x in split])), 2),
+                    "merged_box_pct": round(float(np.mean([x["merged_box_pct"] for x in split])), 2)})
     return out
 
 

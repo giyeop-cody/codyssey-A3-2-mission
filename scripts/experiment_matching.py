@@ -54,7 +54,7 @@ def cache_one(job):
     for f, i, x, y, w, h, v in gt:
         f, k = int(f) - 1, col[int(i)]
         truth[f, k] = [(x + w / 2) * s, (y + h / 2) * s]; occl[f, k] = 1 - v; present[f, k] = True
-    mog = er.create_mog2(detect_shadows=False)
+    mog = er.create_mog2()
     shadow_det, hogp, hyb = er.ShadowFreeMog2(), er.HogPeople(), er.HybridDetector(rules=True)
     base, hybs = [], []
     for p in paths:

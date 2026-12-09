@@ -20,6 +20,7 @@ def mog2_available():
     except ImportError:
         return False
 
-def create_mog2(history=500, var_threshold=16, detect_shadows=False):
+def create_mog2(history=500, var_threshold=16, detect_shadows=True):
+    """기본은 그림자 판정을 켠다(그림자=127, clean_mask 가 지운다)."""
     import cv2
     return cv2.createBackgroundSubtractorMOG2(history=history, varThreshold=var_threshold, detectShadows=detect_shadows)

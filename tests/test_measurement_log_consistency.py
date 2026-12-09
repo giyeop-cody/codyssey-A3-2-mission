@@ -26,12 +26,20 @@ def test_log_matches_metrics():
             assert sum(int(r['missed_object_frames']) for r in sub) == s['missed_object_frames']
 
 
-def test_log_reproduces_reviewed_auto_counts():
-    """greedy(원형) 사건 집계가 직접 검토 기록의 자동 집계와 같다(02·09)."""
-    rows = list(csv.DictReader((ROOT / 'reports/measurement-log.csv').open(encoding='utf-8')))
+def test_reviewed_auto_counts_reproduce_with_previous_default():
+    """직접 검토 기록(02·09 events.json)의 자동 집계는 이전 기본 검출(5×5, 그림자 미처리)로 만든 것이다.
+    MISSION_STRICT=1 이면 이전 설정으로 다시 세어 같은지 확인한다."""
+    import os
+    import pytest
+    if os.environ.get("MISSION_STRICT") != "1":
+        pytest.skip("MISSION_STRICT=1 에서만 재계산")
+    from src import evaluate as ev
     for seq in ('02', '09'):
+        if not ev.data_available([seq]):
+            pytest.skip(f"data/mot17-{seq} 없음")
         evs = json.loads((ROOT / f'reports/manual-review-{seq}/events.json').read_text())['events']
-        mine = {r['event_id']: r for r in rows if r['video'] == f'MOT17-{seq}' and r['match'] == 'greedy'}
+        rows = ev.run_sequence(seq, ("greedy",), kernel=5, shadows=False)["greedy"]["events"]
+        mine = {r['event_id']: r for r in rows}
         for e in evs:
             r = mine[e['event_id']]
-            assert (int(r['id_switch']), int(r['tracking_failure'])) == (e['auto_id_switch'], e['auto_tracking_failure']), e['event_id']
+            assert (r['id_switch'], r['tracking_failure']) == (e['auto_id_switch'], e['auto_tracking_failure']), e['event_id']

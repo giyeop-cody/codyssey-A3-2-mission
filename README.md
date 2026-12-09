@@ -234,7 +234,7 @@ python -m src.batch --input videos/MOT17-11-FRCNN_960x540_20s.mp4 --report repor
 python scripts/demo_reid_zone.py             # 재인식 로그(MOT17-11)·침입 구역(MOT17-02) → reports/reid-log.csv · zone-log.csv
 python scripts/reid_fullframe.py             # 화면 전체 ORB 재인식, 특징점 500 vs 2000 (5.2절)
 python scripts/evaluate_improvements.py      # ORB 민감 설정·SIFT 비교 (5.2절)
-python scripts/evaluate_benchmark.py         # 공개 영상 18개 측정 (6절)
+python scripts/evaluate_benchmark.py --dataset mot17 --sequence 02   # 공개 영상 18개를 하나씩 (6절, mot15·mot20 은 --sequence 에 영상 이름)
 python scripts/summarize_benchmarks.py
 python scripts/experiment_improvements.py    # 1차 개선 5가지 방식 비교 (7절, OpenCV 4.x)
 python scripts/summarize_improvements.py

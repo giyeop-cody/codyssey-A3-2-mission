@@ -54,7 +54,7 @@ for mode in ['original','gain-stress']:
   im=cv2.resize(cv2.imread(str(D/f'img1/{f:06}.jpg')),(960,540))
   if mode!='original':
    gain=gains.get(f,gain);im=np.clip(im.astype(float)*gain,0,255).astype('uint8');w.write(im)
-  ts=tracker.update(to_bboxes(clean_mask(sub.apply(im))))
+  ts=tracker.update(to_bboxes(clean_mask(sub.apply(im), kernel=5)))
   cur={t.id:t for t in ts if t.missed==0};assign={};used=set()
   rows=by[f];pairs=sorted((float(np.linalg.norm(np.array(t.center)-(z[2:4]+z[4:6]/2)/2)),int(z[1]),i) for z in rows if z[8]>.5 for i,t in cur.items())
   for dist,truth,i in pairs:

@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from src.evaluate import _measure  # noqa: E402
 from src.bgsubtract import create_mog2  # noqa: E402
-from src.detector import clean_mask, to_bboxes  # noqa: E402
+from src.detector import Detector  # noqa: E402
 
 REVS = {'mot15': '3ab8a61a4fb09d7632e80d9301aa005dac7f3dd5', 'mot20': '49a247949cb9b9084d7011222b50ea5fd63da94f'}
 MAXF = 600
@@ -107,7 +107,7 @@ def main():
         truth[f, k] = [(x + w / 2) * s, (y + h / 2) * s]
         occl[f, k] = 1 - v
         present[f, k] = True
-    sub = create_mog2()
+    sub = Detector()
     det, hashes, shifts, prev = [], [], [], None
     t0 = time.perf_counter()
     for p in paths:
@@ -120,7 +120,7 @@ def main():
             (dx, dy), _ = cv2.phaseCorrelate(prev, gray)
             shifts.append(float(np.hypot(dx, dy)))
         prev = gray
-        det.append([tuple(b[:4]) for b in to_bboxes(clean_mask(sub.apply(im)))])
+        det.append([tuple(b[:4]) for b in sub(im)])
     elapsed = time.perf_counter() - t0
     m = _measure(None, truth, occl, det, 'greedy')
     # 오검출: 정답 중심(가려진 사람 포함) 50px 안에 아무도 없는 검출 박스

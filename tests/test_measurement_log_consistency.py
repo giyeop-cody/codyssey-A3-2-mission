@@ -27,7 +27,7 @@ def test_log_matches_metrics():
 
 
 def test_reviewed_auto_counts_reproduce_with_previous_default():
-    """직접 검토 기록(02·09 events.json)의 자동 집계는 이전 기본 검출(5×5, 그림자 미처리)로 만든 것이다.
+    """직접 검토 기록(02·09 events.json)의 자동 집계는 이전 기본 검출(5×5, 그림자 미처리, 거르기 없음)로 만든 것이다.
     MISSION_STRICT=1 이면 이전 설정으로 다시 세어 같은지 확인한다."""
     import os
     import pytest
@@ -38,7 +38,7 @@ def test_reviewed_auto_counts_reproduce_with_previous_default():
         if not ev.data_available([seq]):
             pytest.skip(f"data/mot17-{seq} 없음")
         evs = json.loads((ROOT / f'reports/manual-review-{seq}/events.json').read_text())['events']
-        rows = ev.run_sequence(seq, ("greedy",), kernel=5, shadows=False)["greedy"]["events"]
+        rows = ev.run_sequence(seq, ("greedy",), kernel=5, shadows=False, perspective=None)["greedy"]["events"]
         mine = {r['event_id']: r for r in rows}
         for e in evs:
             r = mine[e['event_id']]

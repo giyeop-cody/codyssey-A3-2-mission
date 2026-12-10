@@ -1,7 +1,6 @@
 import argparse, csv, time, cv2
 from pathlib import Path
-from .bgsubtract import create_mog2
-from .detector import clean_mask, to_bboxes
+from .detector import Detector
 from .tracker import Tracker
 from .reid import orb_match
 
@@ -39,7 +38,7 @@ def make_state(reference=None, zone=None, detector="mog2", tracker="position", m
     if detector == "hybrid":
         from .people import HybridDetector
         hybrid = HybridDetector()
-    return {"sub": create_mog2(), "hybrid": hybrid, "tr": tr, "ref": ref, "last": [time.perf_counter()],
+    return {"sub": Detector(), "hybrid": hybrid, "tr": tr, "ref": ref, "last": [time.perf_counter()],
             "zone": tuple(zone) if zone else None, "frame": 0,
             # 재인식 로그(태스크 T11): 타겟 등장·소실·연결된 Track ID 변경 시점
             "reid_events": [], "target_prev": None, "target_ids": [],
@@ -135,7 +134,7 @@ def process_frame(frame, state):
     if state.get("hybrid") is not None:
         dets = [(*b, 1.0) for b in state["hybrid"](frame)]
     else:
-        dets = to_bboxes(clean_mask(sub.apply(frame)))
+        dets = sub(frame)
     tracks = tr.update(dets) if isinstance(tr, Tracker) else tr.update(dets, frame)
     out = frame.copy()
     inside = _check_zone(state, tracks) if state["zone"] else set()

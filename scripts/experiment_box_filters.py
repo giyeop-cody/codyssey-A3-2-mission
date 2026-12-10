@@ -94,6 +94,9 @@ VARIANTS = {
     "area x3": ("area3", 1),
     "shape": ("shape", 1),
     "perspective": ("persp", 1),
+    "perspective 0.3": ("persp0.3", 1),
+    "perspective 0.5": ("persp0.5", 1),
+    "perspective 0.6": ("persp0.6", 1),
     "contained": ("cont", 1),
     "shape + perspective + confirm 3": ("shape+persp", 3),
     "shape + perspective + contained + confirm 3": ("shape+persp+cont", 3),
@@ -102,6 +105,8 @@ VARIANTS = {
 
 
 def make(name):
+    if name and name.startswith("persp0."):
+        return perspective_filter(float(name[5:]))
     return {None: None, "area3": area_filter(3), "shape": shape_filter, "persp": perspective_filter(),
             "cont": contained_filter, "shape+persp": chain(shape_filter, perspective_filter()),
             "shape+persp+cont": chain(shape_filter, perspective_filter(), contained_filter),
@@ -109,11 +114,17 @@ def make(name):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", default="", help="쉼표로 구분한 VARIANTS 이름만")
+    ap.add_argument("--out", default="reports/box-filters.json")
+    a = ap.parse_args()
+    variants = {k: v for k, v in VARIANTS.items() if not a.only or k in a.only.split(",")}
     dets = {s: raw(s) for s in SEQS}
     truth = {s: ev.load_truth(s) for s in SEQS}
     gts = {s: gt_boxes(s) for s in SEQS}
     res = {}
-    for name, (fname, confirm) in VARIANTS.items():
+    for name, (fname, confirm) in variants.items():
         per = {}
         for s in SEQS:
             cur, bx = run(dets[s], make(fname), confirm)
@@ -127,7 +138,7 @@ def main():
         mean["id_switch"] = int(sum(per[s]["id_switch"] for s in SEQS))
         res[name] = {"mean_3videos": mean, "per_video": per}
         print(name, mean, flush=True)
-    p = ROOT / "reports" / "box-filters.json"
+    p = ROOT / a.out
     p.write_text(json.dumps({"definition": __doc__.strip().splitlines()[3:21], "results": res},
                             ensure_ascii=False, indent=1))
     print(p)

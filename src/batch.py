@@ -1,18 +1,17 @@
 """Headless video pipeline for reproducible validation."""
 import argparse, json, time, cv2
-from .bgsubtract import create_mog2
-from .detector import clean_mask,to_bboxes
+from .detector import Detector
 from .tracker import Tracker
 
 def process(input_path, report_path, match='hungarian_manual'):
  import pathlib as _pl
  if not _pl.Path(input_path).exists():
   raise SystemExit(f"error: input not found: {input_path} (예: videos/MOT17-11-FRCNN_960x540_20s.mp4)")
- cap=cv2.VideoCapture(str(input_path)); sub=create_mog2(); tracker=Tracker(match=match); frames=0; detections=0; t0=time.perf_counter()
+ cap=cv2.VideoCapture(str(input_path)); sub=Detector(); tracker=Tracker(match=match); frames=0; detections=0; t0=time.perf_counter()
  while True:
   ok,frame=cap.read()
   if not ok: break
-  mask=clean_mask(sub.apply(frame)); boxes=to_bboxes(mask); tracks=tracker.update(boxes)
+  boxes=sub(frame); tracks=tracker.update(boxes)
   frames+=1; detections+=len(boxes)
  cap.release(); elapsed=time.perf_counter()-t0
  if frames == 0:

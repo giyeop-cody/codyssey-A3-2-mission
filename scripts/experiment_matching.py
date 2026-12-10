@@ -54,13 +54,13 @@ def cache_one(job):
     for f, i, x, y, w, h, v in gt:
         f, k = int(f) - 1, col[int(i)]
         truth[f, k] = [(x + w / 2) * s, (y + h / 2) * s]; occl[f, k] = 1 - v; present[f, k] = True
-    mog = er.create_mog2()
+    mog = er.Detector()
     shadow_det, hogp, hyb = er.ShadowFreeMog2(), er.HogPeople(), er.HybridDetector(rules=True)
     base, hybs = [], []
     for p in paths:
         im = cv2.imread(str(p)); im = cv2.resize(im, size) if s < 1 else im
         hyb.observe(im)
-        base.append([tuple(map(float, b[:4])) for b in er.to_bboxes(er.clean_mask(mog.apply(im)))])
+        base.append([tuple(map(float, b[:4])) for b in mog(im)])
         shadow = shadow_det(im); hb = hogp(im)
         hybs.append([tuple(map(float, b)) for b in hyb.combine(hb, shadow)])
         hyb.combine_rules(hb, shadow)   # experiment_rules 와 같은 상태 갱신 순서

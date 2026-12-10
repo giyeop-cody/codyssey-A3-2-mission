@@ -10,7 +10,7 @@ import cv2,numpy as np
 ROOT=pathlib.Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 from src.evaluate import _measure
 from src.bgsubtract import create_mog2
-from src.detector import clean_mask,to_bboxes
+from src.detector import Detector
 
 def main():
  parser=argparse.ArgumentParser();parser.add_argument('--sequence',default='11');args=parser.parse_args()
@@ -30,11 +30,10 @@ def main():
   f,i=int(row[0])-1,idx[int(row[1])]
   truth[f,i]=[(row[2]+row[4]/2)/2,(row[3]+row[5]/2)/2]
   occl[f,i]=1-row[8];presence[f,i]=True
- det=[];sub=create_mog2();start=time.perf_counter();frame_hashes=[]
+ det=[];sub=Detector();start=time.perf_counter();frame_hashes=[]
  for f in range(1,N+1):
   p=r/f'img1/{f:06}.jpg';frame_hashes.append(hashlib.sha256(p.read_bytes()).hexdigest())
-  im=cv2.resize(cv2.imread(str(p)),(960,540));mask=clean_mask(sub.apply(im))
-  det.append([tuple(b[:4]) for b in to_bboxes(mask)])
+  im=cv2.resize(cv2.imread(str(p)),(960,540));det.append([tuple(b[:4]) for b in sub(im)])
  # _measure's occlusion mask skips absent columns; strip their bookkeeping count.
  measured=_measure(None,truth,occl,det,'greedy')
  measured['occlusion_excluded']-=int((~presence).sum())

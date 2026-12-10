@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from src.evaluate import _measure  # noqa: E402
 from src.bgsubtract import create_mog2  # noqa: E402
-from src.detector import clean_mask, to_bboxes  # noqa: E402
+from src.detector import Detector, clean_mask, to_bboxes  # noqa: E402
 from src.people import HogPeople, HybridDetector, ShadowFreeMog2, person_like  # noqa: E402
 
 spec = importlib.util.spec_from_file_location('eb', ROOT / 'scripts/evaluate_benchmark.py')
@@ -73,7 +73,7 @@ def run(job):
         f, k = int(f) - 1, col[int(i)]
         truth[f, k] = [(x + w / 2) * s, (y + h / 2) * s]; occl[f, k] = 1 - v; present[f, k] = True
     hogp, shadow_det, hyb = HogPeople(), ShadowFreeMog2(), HybridDetector()
-    mog_a = create_mog2()
+    mog_a = Detector()
     stab = Stabilized()
     dets = {v: [] for v in variants}; times = {v: 0.0 for v in variants}
     need_hog = any(v in ('hog', 'hybrid') for v in variants)
@@ -82,7 +82,7 @@ def run(job):
         gray = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
         hyb.observe(im)  # 카메라 판정(앞 60프레임) — src/people.py 와 같은 코드
         t = time.perf_counter()
-        base = [tuple(b[:4]) for b in to_bboxes(clean_mask(mog_a.apply(im)))]
+        base = [tuple(b[:4]) for b in mog_a(im)]
         times['base'] = times.get('base', 0) + time.perf_counter() - t
         t = time.perf_counter(); shadow = shadow_det(im); t_sh = time.perf_counter() - t
         t = time.perf_counter()

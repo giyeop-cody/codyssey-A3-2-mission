@@ -109,7 +109,7 @@ def matching_chart():
 
 def gallery(frame_no=300):
     from src.bgsubtract import create_mog2
-    from src.detector import clean_mask, to_bboxes
+    from src.detector import Detector
     from src.tracker import Tracker
     from src.appearance import FingerprintTracker
     from src.people import HybridDetector
@@ -120,12 +120,12 @@ def gallery(frame_no=300):
     for seq, label in vids:
         paths, gt, fps, (W, H), _ = eb.load_mot17(seq)
         s = 960 / W
-        mog, tr_a = create_mog2(), Tracker()
+        mog, tr_a = Detector(), Tracker()
         hyb = HybridDetector()
         tr_c = FingerprintTracker(hold=True, w_app=0.0, app_gate=1.0, reid_gate=1.0, reid_dist=50)
         for p in paths[:frame_no]:
             im = cv2.resize(cv2.imread(str(p)), (960, round(H * s)))
-            ta = tr_a.update(to_bboxes(clean_mask(mog.apply(im))))
+            ta = tr_a.update(mog(im))
             tc = tr_c.update([(*b, 1.0) for b in hyb(im)], im)
         g = gt[gt[:, 0] == frame_no]
         for key, ts in (('A', ta), ('C3', tc)):

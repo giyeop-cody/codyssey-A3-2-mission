@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from src.evaluate import score_tracks, FAIL_RUN, SW_HOLD, OCCL_EXCL  # noqa: E402
 from src.bgsubtract import create_mog2  # noqa: E402
-from src.detector import clean_mask, to_bboxes  # noqa: E402
+from src.detector import Detector, clean_mask, to_bboxes  # noqa: E402,F401
 from src.tracker import Tracker  # noqa: E402
 from src.appearance import FingerprintTracker  # noqa: E402
 from src.people import HogPeople, HybridDetector, ShadowFreeMog2  # noqa: E402
@@ -105,13 +105,13 @@ def run(job):
     for f, i, x, y, w, h, v in gt:
         f, k = int(f) - 1, col[int(i)]
         truth[f, k] = [(x + w / 2) * s, (y + h / 2) * s]; occl[f, k] = 1 - v; present[f, k] = True
-    mog, shadow_det, hogp, hyb = create_mog2(), ShadowFreeMog2(), HogPeople(), HybridDetector(rules=True)
+    mog, shadow_det, hogp, hyb = Detector(), ShadowFreeMog2(), HogPeople(), HybridDetector(rules=True)
     trackers = {c: make_tracker(k) for c, (_, k) in COMBOS.items()}
     cur = {c: [] for c in COMBOS}; nbox = {c: 0 for c in COMBOS}; nfalse = {c: 0 for c in COMBOS}
     for fi, p in enumerate(paths):
         im = cv2.imread(str(p)); im = cv2.resize(im, size) if s < 1 else im
         hyb.observe(im)
-        base = [tuple(b[:4]) for b in to_bboxes(clean_mask(mog.apply(im)))]
+        base = [tuple(b[:4]) for b in mog(im)]
         shadow = shadow_det(im); hb = hogp(im)
         streams = {'base': base, 'hyb': hyb.combine(hb, shadow), 'hyb_r': hyb.combine_rules(hb, shadow)}
         gts = truth[fi][present[fi]]

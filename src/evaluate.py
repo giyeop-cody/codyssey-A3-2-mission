@@ -31,7 +31,7 @@ sys.path.insert(0, str(ROOT))
 
 from src import reid as reid_mod
 from src.bgsubtract import ManualEMA, create_mog2
-from src.detector import clean_mask, to_bboxes
+from src.detector import PERSPECTIVE_FRAC, Detector
 from src.tracker import Tracker
 
 CONDITIONS = {"single": 10, "cross": 10, "pause": 5, "light": 5}   # 원문 표의 테스트 횟수(영상당)
@@ -99,13 +99,15 @@ def frames(seq, gains=None):
         yield im
 
 
-def detect(seq, gains=None, model="mog2", history=500, var=16, alpha=None, kernel=None, shadows=True):
-    """프레임별 검출 박스 목록. model='mog2'(앱 기본 500/16) 또는 'ema'(수동 EMA, alpha).
-    기본 마스크 정리는 그림자 제거 + 3×3 열기 + 11×25 세로 타원 닫기(kernel=None).
-    이전 기본값은 kernel=5, shadows=False."""
-    sub = ManualEMA(alpha=alpha) if model == "ema" else create_mog2(history=history, var_threshold=var,
-                                                                   detect_shadows=shadows)
-    return [[tuple(b[:4]) for b in to_bboxes(clean_mask(sub.apply(im), kernel=kernel))]
+def detect(seq, gains=None, model="mog2", history=500, var=16, alpha=None, kernel=None, shadows=True,
+           perspective=PERSPECTIVE_FRAC):
+    """프레임별 검출 박스 목록 — 앱과 같은 src.detector.Detector.
+    model='mog2'(앱 기본 500/16) 또는 'ema'(수동 EMA, alpha).
+    기본: 그림자 제거 + 3×3 열기 + 11×25 세로 타원 닫기 + 원근 크기 거르기(0.5).
+    이전 기본값은 kernel=5, shadows=False, perspective=None."""
+    d = Detector(history=history, var_threshold=var, shadows=shadows, kernel=kernel, perspective=perspective,
+                 subtractor=ManualEMA(alpha=alpha) if model == "ema" else None)
+    return [[tuple(b[:4]) for b in d(im)]
             for im in frames(seq, gains)]
 
 
@@ -324,15 +326,18 @@ def background_learning_rate_sweep(seqs=SEQS):
     return out
 
 
-KERNEL_SWEEP = (("5x5 square, shadows kept (previous default)", dict(kernel=5, shadows=False)),
-                ("3x3 square", dict(kernel=3)), ("5x5 square", dict(kernel=5)), ("7x7 square", dict(kernel=7)),
-                ("9x9 square", dict(kernel=9)), ("11x11 square", dict(kernel=11)),
-                ("open 3x3 + close 11x25 tall ellipse (default)", dict(kernel=None)))
+_NP = dict(perspective=None)
+KERNEL_SWEEP = (("5x5 square, shadows kept (previous default)", dict(kernel=5, shadows=False, **_NP)),
+                ("3x3 square", dict(kernel=3, **_NP)), ("5x5 square", dict(kernel=5, **_NP)),
+                ("7x7 square", dict(kernel=7, **_NP)), ("9x9 square", dict(kernel=9, **_NP)),
+                ("11x11 square", dict(kernel=11, **_NP)),
+                ("open 3x3 + close 11x25 tall ellipse", dict(kernel=None, **_NP)),
+                ("open 3x3 + close 11x25 tall ellipse + perspective size filter (default)", dict()))
 
 
 def morphology_kernel_sweep(seqs=SEQS, kernels=KERNEL_SWEEP):
     """원문 §4.3: 커널 크기에 따른 박스 수·놓친 비율·엉뚱한 곳 박스·ID Switch.
-    '이전 기본값' 행 외에는 모두 그림자를 지운 마스크다."""
+    '이전 기본값' 행 외에는 모두 그림자를 지운 마스크다. 마지막 행만 원근 크기 거르기까지 켠 기본값이다."""
     out = []
     from scripts.experiment_fragmentation import gt_boxes, score as frag_score
     for k, kw in kernels:

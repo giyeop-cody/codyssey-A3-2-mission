@@ -1,9 +1,9 @@
 {
   "input": "videos/MOT17-11-FRCNN_960x540_20s.mp4",
   "frames": 600,
-  "detections": 10812,
+  "detections": 7094,
   "match": "hungarian_manual",
-  "tracks_created": 578,
-  "elapsed_seconds": 42.2245,
-  "ms_per_frame": 70.374
+  "tracks_created": 495,
+  "elapsed_seconds": 35.2109,
+  "ms_per_frame": 58.685
 }

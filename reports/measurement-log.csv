@@ -18,17 +18,17 @@ MOT17-04,cross-06,cross,115-130,greedy,0,1,32,16,MOG2 500/16
 MOT17-04,cross-07,cross,115-130,greedy,0,1,32,15,MOG2 500/16
 MOT17-04,cross-08,cross,130-145,greedy,0,0,32,15,MOG2 500/16
 MOT17-04,cross-09,cross,145-160,greedy,0,1,32,24,MOG2 500/16
-MOT17-04,cross-10,cross,160-175,greedy,0,1,32,29,MOG2 500/16
-MOT17-04,pause-01,pause,181-196,greedy,0,1,16,15,MOG2 500/16
+MOT17-04,cross-10,cross,160-175,greedy,0,2,32,30,MOG2 500/16
+MOT17-04,pause-01,pause,181-196,greedy,0,1,16,16,MOG2 500/16
 MOT17-04,pause-02,pause,406-421,greedy,0,1,16,16,MOG2 500/16
-MOT17-04,pause-03,pause,306-321,greedy,0,0,16,10,MOG2 500/16
+MOT17-04,pause-03,pause,306-321,greedy,0,1,16,16,MOG2 500/16
 MOT17-04,pause-04,pause,461-476,greedy,0,0,16,0,MOG2 500/16
 MOT17-04,pause-05,pause,186-201,greedy,0,1,16,16,MOG2 500/16
 MOT17-04,light-01,light,95-110,greedy,0,0,16,0,"MOG2 500/16, 밝기 변화 구간"
 MOT17-04,light-02,light,195-210,greedy,0,1,16,16,"MOG2 500/16, 밝기 변화 구간"
 MOT17-04,light-03,light,295-310,greedy,0,0,16,0,"MOG2 500/16, 밝기 변화 구간"
-MOT17-04,light-04,light,395-410,greedy,0,0,16,0,"MOG2 500/16, 밝기 변화 구간"
-MOT17-04,light-05,light,495-510,greedy,0,0,16,2,"MOG2 500/16, 밝기 변화 구간"
+MOT17-04,light-04,light,395-410,greedy,1,0,16,0,"MOG2 500/16, 밝기 변화 구간"
+MOT17-04,light-05,light,495-510,greedy,0,1,16,13,"MOG2 500/16, 밝기 변화 구간"
 MOT17-02,single-01,single,40-55,greedy,0,1,16,16,MOG2 500/16
 MOT17-02,single-02,single,100-115,greedy,0,1,16,15,MOG2 500/16
 MOT17-02,single-03,single,180-195,greedy,0,0,16,0,MOG2 500/16
@@ -40,17 +40,17 @@ MOT17-02,single-08,single,340-355,greedy,0,0,16,0,MOG2 500/16
 MOT17-02,single-09,single,360-375,greedy,1,0,16,0,MOG2 500/16
 MOT17-02,single-10,single,380-395,greedy,0,0,16,3,MOG2 500/16
 MOT17-02,cross-01,cross,40-55,greedy,0,1,32,18,MOG2 500/16
-MOT17-02,cross-02,cross,55-70,greedy,0,0,18,5,MOG2 500/16
+MOT17-02,cross-02,cross,55-70,greedy,0,0,18,12,MOG2 500/16
 MOT17-02,cross-03,cross,70-85,greedy,0,1,32,15,MOG2 500/16
-MOT17-02,cross-04,cross,85-100,greedy,0,0,22,10,MOG2 500/16
+MOT17-02,cross-04,cross,85-100,greedy,0,1,22,15,MOG2 500/16
 MOT17-02,cross-05,cross,100-115,greedy,0,1,20,15,MOG2 500/16
-MOT17-02,cross-06,cross,145-160,greedy,0,0,31,15,MOG2 500/16
+MOT17-02,cross-06,cross,145-160,greedy,0,0,31,16,MOG2 500/16
 MOT17-02,cross-07,cross,160-175,greedy,0,0,22,6,MOG2 500/16
 MOT17-02,cross-08,cross,190-205,greedy,0,0,10,10,MOG2 500/16
 MOT17-02,cross-09,cross,205-220,greedy,0,0,3,1,MOG2 500/16
-MOT17-02,cross-10,cross,220-235,greedy,0,1,32,16,MOG2 500/16
+MOT17-02,cross-10,cross,220-235,greedy,0,1,32,17,MOG2 500/16
 MOT17-02,pause-01,pause,321-336,greedy,0,0,16,0,MOG2 500/16
-MOT17-02,pause-02,pause,321-336,greedy,0,1,16,12,MOG2 500/16
+MOT17-02,pause-02,pause,321-336,greedy,0,1,16,16,MOG2 500/16
 MOT17-02,pause-03,pause,541-556,greedy,0,1,16,16,MOG2 500/16
 MOT17-02,pause-04,pause,71-86,greedy,0,1,16,14,MOG2 500/16
 MOT17-02,pause-05,pause,151-166,greedy,0,1,16,16,MOG2 500/16
@@ -59,29 +59,29 @@ MOT17-02,light-02,light,195-210,greedy,1,0,16,5,"MOG2 500/16, 밝기 변화 구�
 MOT17-02,light-03,light,295-310,greedy,1,0,16,1,"MOG2 500/16, 밝기 변화 구간"
 MOT17-02,light-04,light,395-410,greedy,0,1,16,16,"MOG2 500/16, 밝기 변화 구간"
 MOT17-02,light-05,light,495-510,greedy,0,1,16,12,"MOG2 500/16, 밝기 변화 구간"
-MOT17-09,single-01,single,40-55,greedy,0,0,16,3,MOG2 500/16
+MOT17-09,single-01,single,40-55,greedy,0,0,16,4,MOG2 500/16
 MOT17-09,single-02,single,60-75,greedy,0,0,16,0,MOG2 500/16
 MOT17-09,single-03,single,60-75,greedy,0,0,16,0,MOG2 500/16
 MOT17-09,single-04,single,70-85,greedy,0,0,16,0,MOG2 500/16
-MOT17-09,single-05,single,80-95,greedy,0,0,16,13,MOG2 500/16
+MOT17-09,single-05,single,80-95,greedy,0,0,16,14,MOG2 500/16
 MOT17-09,single-06,single,150-165,greedy,0,0,16,0,MOG2 500/16
 MOT17-09,single-07,single,210-225,greedy,0,1,16,16,MOG2 500/16
 MOT17-09,single-08,single,220-235,greedy,0,1,16,13,MOG2 500/16
-MOT17-09,single-09,single,260-275,greedy,0,0,16,13,MOG2 500/16
-MOT17-09,single-10,single,260-275,greedy,0,0,16,0,MOG2 500/16
+MOT17-09,single-09,single,260-275,greedy,0,1,16,14,MOG2 500/16
+MOT17-09,single-10,single,260-275,greedy,0,0,16,3,MOG2 500/16
 MOT17-09,cross-01,cross,160-175,greedy,0,0,14,6,MOG2 500/16
 MOT17-09,cross-02,cross,175-190,greedy,0,1,32,25,MOG2 500/16
 MOT17-09,cross-03,cross,220-235,greedy,0,1,32,24,MOG2 500/16
 MOT17-09,cross-04,cross,235-250,greedy,0,0,26,16,MOG2 500/16
 MOT17-09,cross-05,cross,250-265,greedy,0,1,20,20,MOG2 500/16
-MOT17-09,cross-06,cross,265-280,greedy,0,0,32,22,MOG2 500/16
+MOT17-09,cross-06,cross,265-280,greedy,0,0,32,23,MOG2 500/16
 MOT17-09,cross-07,cross,280-295,greedy,0,0,20,7,MOG2 500/16
 MOT17-09,cross-08,cross,325-340,greedy,0,1,32,16,MOG2 500/16
-MOT17-09,cross-09,cross,340-355,greedy,0,2,32,26,MOG2 500/16
-MOT17-09,cross-10,cross,445-460,greedy,1,0,19,0,MOG2 500/16
+MOT17-09,cross-09,cross,340-355,greedy,0,2,32,32,MOG2 500/16
+MOT17-09,cross-10,cross,445-460,greedy,0,0,19,3,MOG2 500/16
 MOT17-09,pause-01,pause,111-126,greedy,0,0,16,0,MOG2 500/16
 MOT17-09,pause-02,pause,251-266,greedy,0,0,16,5,MOG2 500/16
-MOT17-09,pause-03,pause,291-306,greedy,0,1,16,15,MOG2 500/16
+MOT17-09,pause-03,pause,291-306,greedy,0,1,16,16,MOG2 500/16
 MOT17-09,pause-04,pause,291-306,greedy,0,0,16,0,MOG2 500/16
 MOT17-09,pause-05,pause,131-146,greedy,0,0,16,9,MOG2 500/16
 MOT17-09,light-01,light,95-110,greedy,0,0,16,0,"MOG2 500/16, 밝기 변화 구간"
@@ -108,17 +108,17 @@ MOT17-04,cross-06,cross,115-130,hungarian_manual,0,1,32,16,MOG2 500/16
 MOT17-04,cross-07,cross,115-130,hungarian_manual,0,1,32,15,MOG2 500/16
 MOT17-04,cross-08,cross,130-145,hungarian_manual,0,0,32,15,MOG2 500/16
 MOT17-04,cross-09,cross,145-160,hungarian_manual,0,1,32,24,MOG2 500/16
-MOT17-04,cross-10,cross,160-175,hungarian_manual,0,1,32,29,MOG2 500/16
-MOT17-04,pause-01,pause,181-196,hungarian_manual,0,1,16,15,MOG2 500/16
+MOT17-04,cross-10,cross,160-175,hungarian_manual,0,2,32,30,MOG2 500/16
+MOT17-04,pause-01,pause,181-196,hungarian_manual,0,1,16,16,MOG2 500/16
 MOT17-04,pause-02,pause,406-421,hungarian_manual,0,1,16,16,MOG2 500/16
-MOT17-04,pause-03,pause,306-321,hungarian_manual,0,0,16,10,MOG2 500/16
+MOT17-04,pause-03,pause,306-321,hungarian_manual,0,1,16,16,MOG2 500/16
 MOT17-04,pause-04,pause,461-476,hungarian_manual,0,0,16,0,MOG2 500/16
 MOT17-04,pause-05,pause,186-201,hungarian_manual,0,1,16,16,MOG2 500/16
 MOT17-04,light-01,light,95-110,hungarian_manual,0,0,16,0,"MOG2 500/16, 밝기 변화 구간"
 MOT17-04,light-02,light,195-210,hungarian_manual,0,1,16,16,"MOG2 500/16, 밝기 변화 구간"
-MOT17-04,light-03,light,295-310,hungarian_manual,1,0,16,0,"MOG2 500/16, 밝기 변화 구간"
-MOT17-04,light-04,light,395-410,hungarian_manual,0,0,16,0,"MOG2 500/16, 밝기 변화 구간"
-MOT17-04,light-05,light,495-510,hungarian_manual,0,0,16,2,"MOG2 500/16, 밝기 변화 구간"
+MOT17-04,light-03,light,295-310,hungarian_manual,0,0,16,0,"MOG2 500/16, 밝기 변화 구간"
+MOT17-04,light-04,light,395-410,hungarian_manual,1,0,16,0,"MOG2 500/16, 밝기 변화 구간"
+MOT17-04,light-05,light,495-510,hungarian_manual,0,1,16,13,"MOG2 500/16, 밝기 변화 구간"
 MOT17-02,single-01,single,40-55,hungarian_manual,0,1,16,16,MOG2 500/16
 MOT17-02,single-02,single,100-115,hungarian_manual,0,1,16,15,MOG2 500/16
 MOT17-02,single-03,single,180-195,hungarian_manual,0,0,16,0,MOG2 500/16
@@ -130,17 +130,17 @@ MOT17-02,single-08,single,340-355,hungarian_manual,0,0,16,0,MOG2 500/16
 MOT17-02,single-09,single,360-375,hungarian_manual,1,0,16,0,MOG2 500/16
 MOT17-02,single-10,single,380-395,hungarian_manual,0,0,16,3,MOG2 500/16
 MOT17-02,cross-01,cross,40-55,hungarian_manual,0,1,32,18,MOG2 500/16
-MOT17-02,cross-02,cross,55-70,hungarian_manual,0,0,18,5,MOG2 500/16
+MOT17-02,cross-02,cross,55-70,hungarian_manual,0,0,18,12,MOG2 500/16
 MOT17-02,cross-03,cross,70-85,hungarian_manual,0,1,32,15,MOG2 500/16
-MOT17-02,cross-04,cross,85-100,hungarian_manual,0,0,22,10,MOG2 500/16
+MOT17-02,cross-04,cross,85-100,hungarian_manual,0,1,22,15,MOG2 500/16
 MOT17-02,cross-05,cross,100-115,hungarian_manual,0,1,20,15,MOG2 500/16
-MOT17-02,cross-06,cross,145-160,hungarian_manual,0,0,31,15,MOG2 500/16
+MOT17-02,cross-06,cross,145-160,hungarian_manual,0,0,31,16,MOG2 500/16
 MOT17-02,cross-07,cross,160-175,hungarian_manual,0,0,22,6,MOG2 500/16
 MOT17-02,cross-08,cross,190-205,hungarian_manual,0,0,10,10,MOG2 500/16
 MOT17-02,cross-09,cross,205-220,hungarian_manual,0,0,3,1,MOG2 500/16
-MOT17-02,cross-10,cross,220-235,hungarian_manual,0,1,32,16,MOG2 500/16
+MOT17-02,cross-10,cross,220-235,hungarian_manual,0,1,32,17,MOG2 500/16
 MOT17-02,pause-01,pause,321-336,hungarian_manual,0,0,16,0,MOG2 500/16
-MOT17-02,pause-02,pause,321-336,hungarian_manual,0,1,16,12,MOG2 500/16
+MOT17-02,pause-02,pause,321-336,hungarian_manual,0,1,16,16,MOG2 500/16
 MOT17-02,pause-03,pause,541-556,hungarian_manual,0,1,16,16,MOG2 500/16
 MOT17-02,pause-04,pause,71-86,hungarian_manual,0,1,16,14,MOG2 500/16
 MOT17-02,pause-05,pause,151-166,hungarian_manual,0,1,16,16,MOG2 500/16
@@ -149,29 +149,29 @@ MOT17-02,light-02,light,195-210,hungarian_manual,1,0,16,5,"MOG2 500/16, 밝기 �
 MOT17-02,light-03,light,295-310,hungarian_manual,1,0,16,1,"MOG2 500/16, 밝기 변화 구간"
 MOT17-02,light-04,light,395-410,hungarian_manual,0,1,16,16,"MOG2 500/16, 밝기 변화 구간"
 MOT17-02,light-05,light,495-510,hungarian_manual,0,1,16,12,"MOG2 500/16, 밝기 변화 구간"
-MOT17-09,single-01,single,40-55,hungarian_manual,0,0,16,3,MOG2 500/16
+MOT17-09,single-01,single,40-55,hungarian_manual,0,0,16,4,MOG2 500/16
 MOT17-09,single-02,single,60-75,hungarian_manual,0,0,16,0,MOG2 500/16
 MOT17-09,single-03,single,60-75,hungarian_manual,0,0,16,0,MOG2 500/16
 MOT17-09,single-04,single,70-85,hungarian_manual,0,0,16,0,MOG2 500/16
-MOT17-09,single-05,single,80-95,hungarian_manual,0,0,16,13,MOG2 500/16
+MOT17-09,single-05,single,80-95,hungarian_manual,0,0,16,14,MOG2 500/16
 MOT17-09,single-06,single,150-165,hungarian_manual,0,0,16,0,MOG2 500/16
 MOT17-09,single-07,single,210-225,hungarian_manual,0,1,16,16,MOG2 500/16
 MOT17-09,single-08,single,220-235,hungarian_manual,0,1,16,13,MOG2 500/16
-MOT17-09,single-09,single,260-275,hungarian_manual,0,0,16,13,MOG2 500/16
-MOT17-09,single-10,single,260-275,hungarian_manual,0,0,16,0,MOG2 500/16
+MOT17-09,single-09,single,260-275,hungarian_manual,0,1,16,14,MOG2 500/16
+MOT17-09,single-10,single,260-275,hungarian_manual,0,0,16,3,MOG2 500/16
 MOT17-09,cross-01,cross,160-175,hungarian_manual,0,0,14,6,MOG2 500/16
 MOT17-09,cross-02,cross,175-190,hungarian_manual,0,1,32,25,MOG2 500/16
 MOT17-09,cross-03,cross,220-235,hungarian_manual,0,1,32,24,MOG2 500/16
 MOT17-09,cross-04,cross,235-250,hungarian_manual,0,0,26,16,MOG2 500/16
 MOT17-09,cross-05,cross,250-265,hungarian_manual,0,1,20,20,MOG2 500/16
-MOT17-09,cross-06,cross,265-280,hungarian_manual,0,0,32,22,MOG2 500/16
+MOT17-09,cross-06,cross,265-280,hungarian_manual,0,0,32,23,MOG2 500/16
 MOT17-09,cross-07,cross,280-295,hungarian_manual,0,0,20,7,MOG2 500/16
 MOT17-09,cross-08,cross,325-340,hungarian_manual,0,1,32,16,MOG2 500/16
-MOT17-09,cross-09,cross,340-355,hungarian_manual,0,2,32,26,MOG2 500/16
-MOT17-09,cross-10,cross,445-460,hungarian_manual,1,0,19,0,MOG2 500/16
+MOT17-09,cross-09,cross,340-355,hungarian_manual,0,2,32,32,MOG2 500/16
+MOT17-09,cross-10,cross,445-460,hungarian_manual,0,0,19,3,MOG2 500/16
 MOT17-09,pause-01,pause,111-126,hungarian_manual,0,0,16,0,MOG2 500/16
 MOT17-09,pause-02,pause,251-266,hungarian_manual,0,0,16,5,MOG2 500/16
-MOT17-09,pause-03,pause,291-306,hungarian_manual,0,1,16,15,MOG2 500/16
+MOT17-09,pause-03,pause,291-306,hungarian_manual,0,1,16,16,MOG2 500/16
 MOT17-09,pause-04,pause,291-306,hungarian_manual,0,0,16,0,MOG2 500/16
 MOT17-09,pause-05,pause,131-146,hungarian_manual,0,0,16,9,MOG2 500/16
 MOT17-09,light-01,light,95-110,hungarian_manual,0,0,16,0,"MOG2 500/16, 밝기 변화 구간"
